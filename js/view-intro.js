@@ -45,13 +45,13 @@ window.AurisDossier.renderIntroView = function renderIntroView(container, { intr
         <div class="intro-tavern-thumb">
           <picture>
             <source srcset="Design/kocsmai_kavalkad.webp" type="image/webp">
-            <img src="Design/kocsmai_kavalkad.png" alt="Kocsmai kavalkád az Öreg Tengerésznél">
+            <img src="Design/kocsmai_kavalkad.png" alt="A Vörös Horgony kocsma">
           </picture>
         </div>
         <div class="intro-tavern-info">
-          <div class="intro-tavern-pill">🍺 SZINGAPÚRI TABLÓ · EXKLUZÍV REJTŐ ÉLETKÉP</div>
-          <h4>Kocsmai kavalkád az Öreg Tengerésznél</h4>
-          <p>„A repülő söröskorsókért és a tévedésből kiosztott pofonokért a vezetőség semmiféle felelősséget nem vállal.” Kattints ide a monumentális jelenet megnyitásához!</p>
+          <div class="intro-tavern-pill">🍺 SZINGAPÚR · A VÖRÖS HORGONY</div>
+          <h4>Kocsmai kavalkád a Vörös Horgonyban</h4>
+          <p>„A repülő söröskorsókért és a tévedésből kiosztott pofonokért a vezetőség semmiféle felelősséget nem vállal.” Kattints ide az életkép megtekintéséhez!</p>
         </div>
         <div class="intro-tavern-cta">
           <span>MEGTEKINTÉS ↗</span>
