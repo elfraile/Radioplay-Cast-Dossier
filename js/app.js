@@ -98,6 +98,27 @@ function setupSingleAudioPlayback() {
   );
 }
 
+const TAB_HEADER_DATA = {
+  intro: {
+    eyebrow: "Irodalmi hang- és karakterkutatás",
+    title: "Hogyan születnek a hangok?",
+    subtitle: "A regények sorai mögött rejtőző valódi beszédhangok és arcok nyomában.",
+    titleFontMeddon: false,
+  },
+  rejto: {
+    eyebrow: "A kikötőből, a fedélzetről, az alvilágból",
+    title: "A szereplők dossziéja",
+    subtitle: "Ismerős csirkefogók. Gyanús úriemberek. Felejthetetlen hangok.",
+    titleFontMeddon: true,
+  },
+  studio: {
+    eyebrow: "Auris Hangstúdió Repertoár",
+    title: "Általános Színésztár",
+    subtitle: "Az Auris Audio Engine 46 fős állandó szinkrontársulata.",
+    titleFontMeddon: false,
+  },
+};
+
 function switchTab(tabId) {
   document.querySelectorAll(".main-nav-btn").forEach((btn) => {
     btn.classList.toggle("active", btn.dataset.tab === tabId);
@@ -105,6 +126,27 @@ function switchTab(tabId) {
   document.querySelectorAll(".tab-panel").forEach((panel) => {
     panel.classList.toggle("active", panel.id === `panel-${tabId}`);
   });
+
+  // Dynamically update masthead text and typography according to the active tab
+  const headerData = TAB_HEADER_DATA[tabId];
+  if (headerData) {
+    const eye = document.getElementById("mastEyebrow");
+    const tit = document.getElementById("mastTitle");
+    const sub = document.getElementById("mastSubtitle");
+    if (eye) eye.textContent = headerData.eyebrow;
+    if (tit) {
+      tit.textContent = headerData.title;
+      if (headerData.titleFontMeddon) {
+        tit.style.fontFamily = "'Meddon', cursive";
+        tit.style.letterSpacing = "1px";
+      } else {
+        tit.style.fontFamily = "Georgia, 'Times New Roman', serif";
+        tit.style.letterSpacing = "-2px";
+      }
+    }
+    if (sub) sub.textContent = headerData.subtitle;
+  }
+
   window.scrollTo({ top: 0, behavior: "smooth" });
 }
 
