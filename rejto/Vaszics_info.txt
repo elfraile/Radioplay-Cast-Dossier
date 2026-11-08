@@ -7,12 +7,12 @@ Regény: Piszkos Fred közbelép
 Nem: Férfi
 Kategória: Tier 1 Főszereplő
 Szerep: Deck Master / Sailor
-Demográfia: Male, Adult
+Demográfia: Male, Mature Adult (45–55)
 Modell: gemini-3.8-flash-tts (Google Voice Design + Interactions API)
-Voice ID: voice_qjcdg2ocd2ac
+Voice ID: voice_z4gu5ju2d6lo
 
 Voice Description:
-Native Hungarian. Adult male with low-mid bass register, weathered timbre, back-set formants, chest-dominant resonance with light pharyngeal grit, firm glottal onset, clipped consonants, coarse dental friction, forward-driving articulation; dry close-mic studio, zero reverb.
+Native Hungarian. Male, weathered mature adult 45–55. Deep gravelly bass-baritone register with low fundamental pitch, heavy chest-pharyngeal resonance, dark masculine timbre scarred by maritime weather, firm glottal onset, coarse consonants and heavy forward acoustic drive; direct dry close-mic studio, zero reverb.
 
 ----------------------------------------------------------------------
 Tervezési Indoklás (OpenAI gpt-5.4):
@@ -27,12 +27,12 @@ Vaszics íve a kérlelhetetlen szakmai tekintély és a babonás végzetérzet �
 ----------------------------------------------------------------------
 Transzkripció (Audio Tagekkel és Instrukciókkal):
 ----------------------------------------------------------------------
-[scornful clipped brisk] – Mit bámulsz a képembe? <breath> – A hajó nem attól úszik, hogy egy finom úr szépen kéri. [grim warning measured] – Mondtam már: ez a hajó rossz csillagzattal indult. <short pause> – Ki ért itt a kötélhez, he? [hard factual driving] – Két ember már a vízben végezte a héten, mert sokat ugrált. <sigh> – Ha senki, akkor kuss legyen, és dolgozz! [explosive command urgent] – ÁLLJ el a lépcsőtől, de azonnal! <gasp> – Mert amikor baj jön, nem a duma tart fenn benneteket.
+[harsh scornful low gravelly bark] – Mit bámulsz a képembe? <breath> – A hajó nem attól úszik, hogy egy finom úr szépen kéri. [dark grim ominous bass warning] – Mondtam már: ez a hajó rossz csillagzattal indult. <short pause> – Ki ért itt a kötélhez, he? [rough callous matter-of-fact command] – Két ember már a vízben végezte a héten, mert sokat ugrált. <sigh> – Ha senki, akkor kuss legyen, és dolgozz! [thunderous commanding deep nautical roar] – ÁLLJ el a lépcsőtől, de azonnal! <gasp> – Mert amikor baj jön, nem a duma tart fenn benneteket.
 
 ----------------------------------------------------------------------
 Generált Variációk:
 ----------------------------------------------------------------------
-Variáció 1: Voice ID = voice_qjcdg2ocd2ac (V21_06_VASZICS_var1_voice_qjcdg2ocd2ac.wav)
+Variáció 1: Voice ID = voice_z4gu5ju2d6lo (Vaszics.wav)
 
 
 ==================================================

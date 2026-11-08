@@ -82,6 +82,84 @@ function setupModal() {
   return { openModal, closeModal };
 }
 
+function setupIntroPopup() {
+  const modal = document.getElementById("introPopupModal");
+  const closeBtn = document.getElementById("introPopupCloseBtn");
+  const backdrop = document.getElementById("introPopupBackdrop");
+  const dossierBtn = document.getElementById("introPopupDossierBtn");
+  const storyBtn = document.getElementById("introPopupStoryBtn");
+  const openBtn = document.getElementById("openIntroPopupBtn");
+  const dismissCheck = document.getElementById("introPopupDismissCheck");
+
+  if (!modal) return { openIntroPopup: () => {}, closeIntroPopup: () => {} };
+
+  function openIntroPopup() {
+    modal.classList.add("active");
+  }
+
+  function closeIntroPopup() {
+    modal.classList.remove("active");
+    if (dismissCheck && dismissCheck.checked) {
+      try {
+        localStorage.setItem("rejto_hide_intro_popup", "1");
+      } catch (e) {}
+    }
+  }
+
+  if (closeBtn) closeBtn.addEventListener("click", closeIntroPopup);
+  if (backdrop) backdrop.addEventListener("click", closeIntroPopup);
+  if (openBtn) openBtn.addEventListener("click", openIntroPopup);
+
+  if (dossierBtn) {
+    dossierBtn.addEventListener("click", () => {
+      closeIntroPopup();
+      switchTab("rejto");
+    });
+  }
+
+  if (storyBtn) {
+    storyBtn.addEventListener("click", () => {
+      closeIntroPopup();
+      switchTab("intro");
+    });
+  }
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && modal.classList.contains("active")) {
+      closeIntroPopup();
+    }
+  });
+
+  if (dismissCheck) {
+    try {
+      if (localStorage.getItem("rejto_hide_intro_popup") === "1") {
+        dismissCheck.checked = true;
+      }
+    } catch (e) {}
+    dismissCheck.addEventListener("change", () => {
+      try {
+        if (dismissCheck.checked) {
+          localStorage.setItem("rejto_hide_intro_popup", "1");
+        } else {
+          localStorage.removeItem("rejto_hide_intro_popup");
+        }
+      } catch (e) {}
+    });
+  }
+
+  // Auto show on load if not explicitly opted out
+  try {
+    const isHidden = localStorage.getItem("rejto_hide_intro_popup") === "1";
+    if (!isHidden) {
+      setTimeout(openIntroPopup, 250);
+    }
+  } catch (e) {
+    setTimeout(openIntroPopup, 250);
+  }
+
+  return { openIntroPopup, closeIntroPopup };
+}
+
 function setupSingleAudioPlayback() {
   document.addEventListener(
     "play",
@@ -153,6 +231,7 @@ function switchTab(tabId) {
 async function initApp() {
   setupSingleAudioPlayback();
   const { openModal } = setupModal();
+  const { openIntroPopup } = setupIntroPopup();
   const { renderIntroView, renderRejtoDossierView, renderStudioActorsView } = window.AurisDossier;
 
   document.querySelectorAll(".main-nav-btn").forEach((btn) => {
@@ -188,6 +267,7 @@ async function initApp() {
       manifest: data.manifest,
       onOpenDossier: () => switchTab("rejto"),
       onOpenModal: openModal,
+      onOpenIntroPopup: openIntroPopup,
     });
 
     // 2. Render Rejtő Character Dossier (59 characters)

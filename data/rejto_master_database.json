@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-08T16:14:07",
+  "generated_at": "2026-11-08T16:34:24",
   "scope": "Rejtő Jenő regényei — kizárólag Rejtő-művekhez használható karakterbázis",
   "novels": {
     "piszkos_fred_a_kapitany": {
@@ -3578,10 +3578,12 @@
         "social_style": "Blunt/Direct"
       },
       "voice": {
-        "type": "elevenlabs_master",
+        "type": "google_gemini_master",
         "status": "final",
         "file": "I:/COMMON/XTTS/Voices/Rejto/Vaszics.wav",
-        "elevenlabs_v3_prompt": null
+        "model": "gemini-3.8-flash-tts",
+        "google_voice_id": "voice_z4gu5ju2d6lo",
+        "prompt": "Native Hungarian. Male, weathered mature adult 45–55. Deep gravelly bass-baritone register with low fundamental pitch, heavy chest-pharyngeal resonance, dark masculine timbre scarred by maritime weather, firm glottal onset, coarse consonants and heavy forward acoustic drive; direct dry close-mic studio, zero reverb."
       },
       "visual": {
         "age_appearance": null,

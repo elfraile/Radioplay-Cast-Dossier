@@ -8,7 +8,7 @@
 
 window.AurisDossier = window.AurisDossier || {};
 
-window.AurisDossier.renderIntroView = function renderIntroView(container, { introMd, masterDb, manifest, onOpenDossier, onOpenModal }) {
+window.AurisDossier.renderIntroView = function renderIntroView(container, { introMd, masterDb, manifest, onOpenDossier, onOpenModal, onOpenIntroPopup }) {
   const fullHtml = window.AurisDossier.renderMarkdownToHtml(introMd);
   const characters = masterDb?.characters || {};
 
@@ -37,6 +37,24 @@ window.AurisDossier.renderIntroView = function renderIntroView(container, { intr
         <div class="intro-stamp-badge">✦ REJTŐ JENŐ EMLÉKÉRE ÉS TISZTELETÉRE • IRODALMI HANG- ÉS KARAKTERKUTATÁS ✦</div>
         <div class="markdown-story" id="introLetterBox">
           ${letterHtml}
+        </div>
+      </div>
+
+      <!-- Kocsmai kavalkád életkép kedvcsináló -->
+      <div class="intro-tavern-callout" id="introTavernCalloutBtn" role="button" tabindex="0" title="Kattints a monumentális életkép megnyitásához!">
+        <div class="intro-tavern-thumb">
+          <picture>
+            <source srcset="Design/kocsmai_kavalkad.webp" type="image/webp">
+            <img src="Design/kocsmai_kavalkad.png" alt="Kocsmai kavalkád az Öreg Tengerésznél">
+          </picture>
+        </div>
+        <div class="intro-tavern-info">
+          <div class="intro-tavern-pill">🍺 SZINGAPÚRI TABLÓ · EXKLUZÍV REJTŐ ÉLETKÉP</div>
+          <h4>Kocsmai kavalkád az Öreg Tengerésznél</h4>
+          <p>„A repülő söröskorsókért és a tévedésből kiosztott pofonokért a vezetőség semmiféle felelősséget nem vállal.” Kattints ide a monumentális jelenet megnyitásához!</p>
+        </div>
+        <div class="intro-tavern-cta">
+          <span>MEGTEKINTÉS ↗</span>
         </div>
       </div>
 
@@ -126,6 +144,17 @@ window.AurisDossier.renderIntroView = function renderIntroView(container, { intr
   const pImg = container.querySelector("#labPortraitImg");
   if (pImg && onOpenModal) {
     pImg.addEventListener("click", () => onOpenModal(imgSrc, name, contra));
+  }
+
+  const tavernCallout = container.querySelector("#introTavernCalloutBtn");
+  if (tavernCallout && onOpenIntroPopup) {
+    tavernCallout.addEventListener("click", onOpenIntroPopup);
+    tavernCallout.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        onOpenIntroPopup();
+      }
+    });
   }
 
   const ctaBtn = container.querySelector("#openFullDossierBtn");

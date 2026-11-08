@@ -15,7 +15,12 @@
     <div class="top">
       <a class="brand" href="./">REJTŐ.</a>
       <span>ARCOK ÉS HANGOK A REGÉNYEK MÖGÖTT</span>
-      <a href="#gallery" id="navDirectLink">SZEREPLŐ DOSSZIÉK ↗</a>
+      <div class="top-actions">
+        <button type="button" class="top-kavalkad-btn" id="openIntroPopupBtn" title="Kocsmai kavalkád életkép megtekintése">
+          🍺 AZ ÖREG TENGERÉSZ
+        </button>
+        <a href="#gallery" id="navDirectLink">SZEREPLŐ DOSSZIÉK ↗</a>
+      </div>
     </div>
 
     <div class="mast">
@@ -54,6 +59,52 @@
     <span>REJTŐ VOICE DESIGN · ILLUSZTRÁLT SZEREPLŐARCHÍVUM</span>
     <span>AURIS HANGSTÚDIÓ · REJTŐ JENŐ EMLÉKÉRE</span>
   </footer>
+
+  <!-- Intro Popup Modal: Kocsmai kavalkád az Öreg Tengerésznél -->
+  <div class="intro-popup-modal" id="introPopupModal" role="dialog" aria-modal="true" aria-labelledby="introPopupTitle">
+    <div class="intro-popup-backdrop" id="introPopupBackdrop"></div>
+    <div class="intro-popup-frame">
+      <button type="button" class="intro-popup-close-btn" id="introPopupCloseBtn" title="Bezárás">✕</button>
+
+      <div class="intro-popup-header-bar">
+        <span class="intro-popup-tag">✦ EXKLUZÍV REJTŐ ÉLETKÉP ✦</span>
+        <span class="intro-popup-loc">SZINGAPÚR · „AZ ÖREG TENGERÉSZ” KOCSMA</span>
+      </div>
+
+      <div class="intro-popup-media-box">
+        <picture>
+          <source srcset="Design/kocsmai_kavalkad.webp" type="image/webp">
+          <img src="Design/kocsmai_kavalkad.png" alt="Kocsmai kavalkád az Öreg Tengerésznél" class="intro-popup-art">
+        </picture>
+      </div>
+
+      <div class="intro-popup-body">
+        <div class="intro-popup-meta">
+          <span class="intro-popup-badge">KIKÖTŐI HANGULATJELENTÉS</span>
+          <h2 id="introPopupTitle" class="intro-popup-title">Kocsmai kavalkád az Öreg Tengerésznél</h2>
+        </div>
+
+        <div class="intro-popup-quote">
+          „A verekedés nem rendbontás nálunk, hanem a társadalmi érintkezés legősibb, legtermészetesebb formája. Aki nem kapott még repülő széket a tarkójára az Öreg Tengerészben, az aligha mondhatja el magáról, hogy ismeri a szingapúri éjszakát.”
+        </div>
+
+        <div class="intro-popup-footer">
+          <div class="intro-popup-btns">
+            <button type="button" class="intro-btn-primary" id="introPopupDossierBtn">
+              📖 TOVÁBB A KARAKTERDOSSZIÉHOZ ➔
+            </button>
+            <button type="button" class="intro-btn-secondary" id="introPopupStoryBtn">
+              🧭 BELÉPÉS A NYITÓLAPRA (FÜLIG JIMMY LEVELE)
+            </button>
+          </div>
+          <label class="intro-popup-dontshow">
+            <input type="checkbox" id="introPopupDismissCheck">
+            <span>Ne ugorjon fel automatikusan a legközelebbi látogatáskor</span>
+          </label>
+        </div>
+      </div>
+    </div>
+  </div>
 
   <!-- Lightbox Modal -->
   <div class="portrait-modal" id="portraitModal" role="dialog" aria-modal="true">

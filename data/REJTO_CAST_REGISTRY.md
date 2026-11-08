@@ -33,7 +33,7 @@
 | **Tom Leven** | mérnök / feltaláló | ✅ | ✅ | `DryDR0189nVHjKa1XCeJ` |
 | **Trebitsch** | brit titkosügynök / alvilági közvetítő („Buzgó Mócsing”) | ✅ | ✅ | `elevenlabs_master` |
 | **Tulipán** | embercsempész és alvilági kereskedő | ✅ | ✅ | `elevenlabs_master` |
-| **Vaszics** | volt fedélzetmester, matróz; egy időre állás nélküli tengerész | ✅ | ✅ | `elevenlabs_master` |
+| **Vaszics** | volt fedélzetmester, matróz; egy időre állás nélküli tengerész | ✅ | ✅ | `gemini-3.8-flash-tts` (`voice_z4gu5ju2d6lo`) |
 | **Vöröskarom** | alvilági vezér, parancsnoki tekintéllyel | ✅ | ✅ | `elevenlabs_master` |
 | **Wagner úr** | kikötői körökben ismert csavargó és alkalmi üzletelő, a „Wagner Corporation” névhez kötődő hajótulajdonos figura | ✅ | ✅ | `elevenlabs_master` |
 | **Watson kapitány** | hajóskapitány, az expedíció fedélzeti irányítója | ✅ | ✅ | `elevenlabs_master` |
