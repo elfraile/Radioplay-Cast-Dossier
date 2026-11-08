@@ -119,6 +119,18 @@ window.AurisDossier.renderMarkdownToHtml = function renderMarkdownToHtml(mdText)
       continue;
     }
 
+    if (line === "Igen tisztelt Olvasó úr, Szőr József és kedves macskája!") {
+      closeList();
+      html += `<div class="jimmy-salutation">${formatInline(line)}</div>\n`;
+      continue;
+    }
+
+    if (line.includes("Fülig Jimmy, sajátulag.")) {
+      closeList();
+      html += `<div class="jimmy-signature">${formatInline(line)}</div>\n`;
+      continue;
+    }
+
     const ulMatch = line.match(/^[*+-]\s+(.+)$/);
     if (ulMatch) {
       if (!inList || listType !== "ul") {
