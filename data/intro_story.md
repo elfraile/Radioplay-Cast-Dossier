@@ -1,10 +1,19 @@
-# Miért szól másképp Piszkos Fred a fejünkben, mint egy szokásos hangoskönyvben?
+**Kelt mint itt az Applikáció bejáratánál, magamkezűleg.**
 
-Aki igazán szereti Rejtő Jenő regényeit, az olvasás közben nem pusztán betűket lát: **hallja is a szereplőket**. Hallja Piszkos Fred rekedt, pipafüsttől és sós tengeri széltől cserzett dünnyögését; hallja Fülig Jimmy pimasz, mégis sértődötten arisztokratikus hanglejtését, ahogy a nyeles pápaszemét igazgatja; és hallja Buzgó Mócsing behízelgő, kenetteljes szabadkozását.
+Igen tisztelt Olvasó úr, Szőr József és kedves macskája!
 
-Éppen ezért okoznak gyakran csalódást a hagyományos hangoskönyvek. Amikor egyetlen – mégoly kiváló – színész próbál eljátszani negyven-ötven különböző kikötői csirkefogót, admirálisokat, szélhámosokat és álruhás hercegeket, a varázs megtörik: **a hang nem egyezik azzal, amit Rejtő a sorok között megrajzolt, és amit az olvasó a saját képzeletében felépített.**
+Ezennel felelek tisztelettel értesíteni mindenkit arról a tényállásról, hogy mért is szól másképp a Piszkos Fred a fejükben, mint egy olyan szokásos, úgymondott hangoskönyvben!
 
-> „Nem felolvasni szerettük volna Rejtő regényeit, hanem megkeresni azt a valódi hangot és arcot, amit maga az író rejtett el a mondataiban.”
+Aki ikazán ketfeli Rejtő úr regényeit, az olvasás közben nem pusztán a betűket bámulja, mint Vanek úr a vizespoharat, hanem hajja is az illetőket! Biszonyára hajják annak a vén csirkefogó Piszog Frednek a pipafüstös, sós tengeri széltől cserzett, rekedtes dünnyögését. Osztán hajják asz én pimasz... akarom mondani, *kifejezetten arisztokratikus* és kissé sértődött hanglejtésemet, amidőn nyeles pápaszememet a szalonetikett fojtán ikazgatom. És még asz a Buzgó Mócsink is ott nyavajog a maga behízelgő, kenetteljes szabadkozásával (pedig egy uralkodó nem csinál adósságot, neki mégis lógnak két és fél dollárral).
+
+Éppen eszért van asz a nagy csalódás a hagyománybeli hangoskönyvekkel. Mer gondolják csak mek! Amikor etyetlenety színész úr – legyen az bármily kiváló és jóravaló – próbál eljáccani negyven-ötven kikötői huligánt, almirálisokat, szélhámosokat és egyép álruhás hercegeket, hát ott bizony megtörik a varázs meg az illuzijjó. A hang egyáltalában nem egyezik aszhoz, amit Rejtő úr a sorok közé belekevert, és amit a T. Olvasó az ő saját fejibin hallik.
+
+Ebbül kifolyólag hoztuk aszt a határozatot, amit szó szerint ide is írok:
+> *„Mi kérem szépen nem csak úgy felolvasni akartuk Rejtő úr rekényeit, hanem kinyomoszni aszt a natyon is valódi hangot és arczot, amit őmaga az író úr rejtett el a mondatai mögött.”*
+
+Eszel zárom soraimat, jó szórakozást kívánva alanti tisztelettel:
+
+**Fülig Jimmy, sajátulag.**
 
 ---
 
