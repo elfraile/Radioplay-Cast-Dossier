@@ -1,0 +1,116 @@
+/**
+ * Renders Tab 1: "Hogyan kelnek életre Rejtő hősei?"
+ * Shows ONLY Piszkos Fred as an illustrative teaser of the method (no audio player here),
+ * and provides a prominent headline-styled CTA button to explore the full 59-character dossier!
+ */
+
+window.AurisDossier = window.AurisDossier || {};
+
+window.AurisDossier.renderIntroView = function renderIntroView(container, { introMd, masterDb, manifest, onOpenDossier, onOpenModal }) {
+  const storyHtml = window.AurisDossier.renderMarkdownToHtml(introMd);
+  const characters = masterDb?.characters || {};
+
+  // Specifically show Piszkos Fred only as the archetype example
+  const fred = characters["piszkos_fred"] || Object.values(characters)[0] || {};
+  const name = fred.canonical_name || "Piszkos Fred";
+  const stemKey = name.toLowerCase();
+  const imgSrc = manifest?.webp?.[stemKey] || `rejto/${name}.webp`;
+  const scriptObj = manifest?.scripts?.[name] || {};
+
+  const lore = fred.narrative_lore || {};
+  const evidenceList = (lore.literary_evidence || fred.sample_quotes || []).slice(0, 2);
+  const contra = lore.signature_contradiction || fred.psychology?.signature_contradiction || "";
+  const speech = fred.speech || {};
+  const bio = lore.ki_o_valojaban || fred.role?.narrative_function || "";
+
+  container.innerHTML = `
+    <div class="intro-layout">
+      <div class="intro-hero-banner">
+        <div class="intro-stamp-badge">✦ REJTŐ JENŐ EMLÉKÉRE ÉS TISZTELETÉRE • IRODALMI HANG- ÉS KARAKTERKUTATÁS ✦</div>
+        <div class="markdown-story" id="introMarkdownTop">
+          ${storyHtml}
+        </div>
+      </div>
+
+      <div class="lab-showcase-box" id="liveLabSection">
+        <div class="lab-header">
+          <div class="lab-title-group">
+            <h3>🔬 A Módszer a Gyakorlatban: Hogyan lesz a regényszövegből élő figura?</h3>
+            <p>Példa: Piszkos Fred karakterének, hangszínének és portréjának felépítése a regény lapjairól:</p>
+          </div>
+        </div>
+
+        <div class="lab-pipeline-grid">
+          <div class="lab-step-card">
+            <div class="lab-step-num">1. LÉPÉS • AZ IRODALMI NYOMOK</div>
+            <div class="lab-step-title">Mit írt le róla Rejtő a regényben?</div>
+            <p style="font-size:0.92rem;color:var(--ink);line-height:1.6;">${bio}</p>
+            ${evidenceList
+              .map((q) => `<div class="lab-quote-item">${q}</div>`)
+              .join("")}
+          </div>
+
+          <div class="lab-step-card">
+            <div class="lab-step-num">2. LÉPÉS • JELLEM ÉS BESZÉDPROFIL</div>
+            <div class="lab-step-title">A „Rejtői Ellentmondás” és a hangszín</div>
+            <div class="dossier-kv">
+              <span class="detail-label" style="font-weight:bold;">Fő belső ellentmondás:</span>
+              <p style="font-size:0.92rem;color:var(--ink);line-height:1.6;margin-bottom:10px;">${contra}</p>
+            </div>
+            <div class="dossier-kv">
+              <span class="detail-label" style="font-weight:bold;">Beszédmodor és tempó:</span>
+              <p style="font-size:0.92rem;color:var(--ink);line-height:1.6;margin-bottom:10px;">${speech.register || ""} — <em>${speech.syntax_rhythm || ""}</em></p>
+            </div>
+            <div class="dossier-kv">
+              <span class="detail-label" style="font-weight:bold;">Humor és irónia:</span>
+              <p style="font-size:0.92rem;color:var(--ink);line-height:1.6;">${speech.wit_and_sarcasm || ""}</p>
+            </div>
+          </div>
+
+          <div class="lab-step-card">
+            <div class="lab-step-num">3. LÉPÉS • A MEGSZÜLETETT KARAKTER</div>
+            <div class="lab-step-title">${name} arcképe és színpadi jelenete</div>
+            <div class="lab-result-portrait-row">
+              <img src="${imgSrc}" alt="${name}" class="lab-result-img" title="Kattints a nagyításhoz!" id="labPortraitImg">
+              <div style="flex:1;">
+                <div style="font:11px monospace;color:var(--red);font-weight:bold;margin-bottom:4px;letter-spacing:1px;">
+                  ✦ EGYEDI MESTERHANG REKONSTRUKCIÓ
+                </div>
+                <p style="font-size:0.85rem;color:#6b604f;line-height:1.5;margin:0;">
+                  A hangminta és a többi 58 szereplő meghallgatható a teljes dossziéban!
+                </p>
+              </div>
+            </div>
+            ${
+              scriptObj.reference_text
+                ? `<div class="lab-script-box">
+                    <strong style="font:10px monospace;color:var(--red);display:block;margin-bottom:4px;letter-spacing:1px;">
+                      📜 ELHANGZÓ MINI-JELENET:
+                    </strong>
+                    <em>„${scriptObj.reference_text}”</em>
+                  </div>`
+                : ""
+            }
+          </div>
+        </div>
+      </div>
+
+      <div class="intro-cta-wrap">
+        <button type="button" class="intro-cta-btn" id="openFullDossierBtn">
+          <span>📖 BELÉPÉS A TELJES REJTŐ KARAKTERDOSSZIÉBA (59 SZEREPLŐ)</span>
+          <span>→</span>
+        </button>
+      </div>
+    </div>
+  `;
+
+  const pImg = container.querySelector("#labPortraitImg");
+  if (pImg && onOpenModal) {
+    pImg.addEventListener("click", () => onOpenModal(imgSrc, name, contra));
+  }
+
+  const ctaBtn = container.querySelector("#openFullDossierBtn");
+  if (ctaBtn && onOpenDossier) {
+    ctaBtn.addEventListener("click", onOpenDossier);
+  }
+};

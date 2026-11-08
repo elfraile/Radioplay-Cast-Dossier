@@ -1,0 +1,727 @@
+/* ==========================================================================
+   REJTŐ — A SZEREPLŐK DOSSZIÉJA
+   Exact Design Match to Design/Rejto_Szereplok_dosszieja
+   ========================================================================== */
+
+:root {
+  --paper: #f4eddd;
+  --ink: #302c26;
+  --red: #803b30;
+  --muted: #797060;
+  --line: #cbbda4;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background: #e7ddc7;
+  font-family: Georgia, 'Times New Roman', serif;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 160 160' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.7' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath fill='%23725832' opacity='.055' filter='url(%23n)' d='M0 0h160v160H0z'/%3E%3C/svg%3E");
+}
+
+button, input, select {
+  font: inherit;
+}
+
+button, select {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+}
+
+/* ==========================================================================
+   HEADER & MASTHEAD
+   ========================================================================== */
+
+header {
+  max-width: 1460px;
+  margin: auto;
+  padding: 24px 42px 0;
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--ink);
+  padding-bottom: 18px;
+  font: 11px monospace;
+  letter-spacing: 2px;
+}
+
+.brand {
+  font: bold 24px Georgia;
+  letter-spacing: 4px;
+  text-decoration: none;
+}
+
+.top a {
+  text-decoration: none;
+}
+
+.mast {
+  position: relative;
+  text-align: center;
+  padding: 46px 0 34px;
+  border-bottom: 4px double var(--ink);
+}
+
+.eyebrow {
+  font: 11px monospace;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--red);
+}
+
+h1 {
+  font-size: clamp(38px, 5vw, 76px);
+  font-weight: normal;
+  letter-spacing: -3px;
+  margin: 13px 0 16px;
+}
+
+.mast p {
+  font-style: italic;
+  font-size: 18px;
+  margin: 0;
+  color: #6b604f;
+}
+
+.stamp {
+  position: absolute;
+  right: 12px;
+  top: 53px;
+  transform: rotate(9deg);
+  border: 2px solid var(--red);
+  padding: 9px 14px;
+  color: var(--red);
+  font: 11px monospace;
+  letter-spacing: 2px;
+  line-height: 1.6;
+}
+
+/* Navigation Tabs (Intro / Rejtő / Stúdió) */
+.main-nav-strip {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  border-bottom: 1px solid var(--line);
+  padding: 16px 0;
+  margin-top: 10px;
+  font: 12px monospace;
+}
+
+.main-nav-btn {
+  background: transparent;
+  border: 1px solid transparent;
+  padding: 10px 18px;
+  color: #695e4e;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  border-radius: 4px;
+  transition: all 0.2s;
+}
+
+.main-nav-btn:hover {
+  color: var(--red);
+  background: rgba(255, 255, 255, 0.4);
+}
+
+.main-nav-btn.active {
+  color: var(--red);
+  border-color: var(--red);
+  background: rgba(255, 255, 255, 0.65);
+  font-weight: bold;
+}
+
+/* ==========================================================================
+   CONTROLS BAR
+   ========================================================================== */
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  padding: 24px 0 18px;
+  font: 12px monospace;
+}
+
+.tabs {
+  display: flex;
+  gap: 6px;
+}
+
+.tabs button {
+  background: transparent;
+  border: 1px solid transparent;
+  padding: 10px 16px;
+  color: #695e4e;
+  letter-spacing: 1px;
+}
+
+.tabs button.active {
+  color: var(--red);
+  border-color: var(--red);
+  background: #fff5;
+  font-weight: bold;
+}
+
+.search {
+  margin-left: auto;
+  display: flex;
+  gap: 9px;
+  border-bottom: 1px solid #9c8c72;
+  padding: 7px;
+  align-items: center;
+}
+
+.search input {
+  border: 0;
+  background: none;
+  outline: 0;
+  width: 200px;
+  font: 12px monospace;
+  color: var(--ink);
+}
+
+select {
+  background: none;
+  border: 1px solid #c6b89b;
+  padding: 6px 10px;
+  border-radius: 4px;
+  font: 12px monospace;
+  color: #695e4e;
+}
+
+/* ==========================================================================
+   MAIN GALLERY & CARD GRID
+   ========================================================================== */
+
+main {
+  max-width: 1460px;
+  margin: auto;
+  padding: 0 42px 40px;
+}
+
+.tab-panel {
+  display: none;
+}
+
+.tab-panel.active {
+  display: block;
+}
+
+.indexline {
+  display: flex;
+  justify-content: space-between;
+  font: 10px monospace;
+  letter-spacing: 1.5px;
+  margin: 3px 0 17px;
+  color: #81725a;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+}
+
+/* ==========================================================================
+   THE EXACT DOSSIER CARD
+   ========================================================================== */
+
+.dossier {
+  background: var(--paper);
+  border: 1px solid #c6b89b;
+  box-shadow: 2px 4px 0 #b9a78633, 0 8px 20px #50452c0c;
+  position: relative;
+  padding: 22px 23px 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.cardtop {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--line);
+  gap: 16px;
+}
+
+.cardtop-left {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.char-title-top {
+  font-size: 32px;
+  letter-spacing: -1px;
+  margin: 0;
+  font-weight: normal;
+  line-height: 1.15;
+  color: var(--ink);
+  white-space: normal;
+}
+
+.card-aliases {
+  font: 10px monospace;
+  color: var(--muted);
+  letter-spacing: 0.5px;
+  margin-top: 6px;
+  line-height: 1.5;
+  word-break: normal;
+  overflow-wrap: break-word;
+}
+
+.cardtop-right-meta {
+  flex: 0 0 135px;
+  width: 135px;
+  font: 10px monospace;
+  color: #87765c;
+  text-align: right;
+  padding-top: 4px;
+  line-height: 1.45;
+  letter-spacing: 0.5px;
+  word-break: normal;
+  overflow-wrap: break-word;
+}
+
+.char-short-role {
+  font: 11px monospace;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: var(--red);
+  margin: 6px 0 12px;
+  font-weight: bold;
+}
+
+.portrait {
+  position: relative;
+  margin: 19px 0 19px;
+  padding: 8px;
+  background: #ece0c6;
+  box-shadow: 0 2px 6px #352c2425;
+  transform: rotate(-0.8deg);
+  width: 100%;
+  cursor: zoom-in;
+  transition: transform 0.2s ease;
+}
+
+.dossier:nth-child(2n) .portrait {
+  transform: rotate(0.7deg);
+}
+
+.dossier:nth-child(3n) .portrait {
+  transform: rotate(-0.4deg);
+}
+
+.portrait:hover {
+  transform: rotate(0deg) scale(1.01);
+}
+
+.portrait img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  object-position: center 25%;
+  display: block;
+  filter: saturate(0.92);
+}
+
+.portrait:before {
+  content: '';
+  position: absolute;
+  width: 58px;
+  height: 20px;
+  top: -8px;
+  left: 40%;
+  background: #d5bc8370;
+  transform: rotate(-7deg);
+  pointer-events: none;
+  z-index: 2;
+}
+
+.portrait figcaption {
+  padding: 10px 3px 3px;
+  font: 9px monospace;
+  text-align: center;
+  letter-spacing: 1.3px;
+  color: #7d6a4e;
+  text-transform: uppercase;
+}
+
+.portrait-placeholder-box {
+  height: 320px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #8c7d66;
+  font: 11px monospace;
+  background: #e4d8be;
+}
+
+h2 {
+  font-size: 34px;
+  letter-spacing: -1px;
+  margin: 0 0 9px;
+  font-weight: normal;
+  line-height: 1.15;
+}
+
+.novel {
+  font: 10px monospace;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--red);
+  margin-bottom: 13px;
+}
+
+.meta {
+  font: 11px monospace;
+  color: #87765c;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 17px;
+}
+
+.bio {
+  font-size: 16px;
+  line-height: 1.65;
+  margin: 17px 0 21px;
+  min-height: 140px;
+}
+
+.bio:first-letter {
+  font-size: 36px;
+  float: left;
+  margin: 4px 5px 0 0;
+  line-height: 1;
+  color: var(--red);
+}
+
+/* ==========================================================================
+   SOUND SECTION (PLAYABLE WAVEFORM AUDIO)
+   ========================================================================== */
+
+.sound {
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  padding: 15px 0;
+  margin-bottom: 10px;
+}
+
+.soundtitle {
+  display: flex;
+  justify-content: space-between;
+  font: 9px monospace;
+  letter-spacing: 1.5px;
+  margin-bottom: 12px;
+}
+
+.soundtitle span {
+  color: var(--red);
+}
+
+.player {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.play {
+  border: 1px solid #b5a184;
+  border-radius: 50%;
+  background: transparent;
+  width: 36px;
+  height: 36px;
+  color: var(--red);
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-left: 2px;
+  transition: all 0.2s;
+  flex-shrink: 0;
+}
+
+.play:hover {
+  background: #ecdcc1;
+  border-color: var(--red);
+  transform: scale(1.05);
+}
+
+.play.playing {
+  background: var(--red);
+  color: #fff;
+  border-color: var(--red);
+}
+
+.wave {
+  display: flex;
+  height: 28px;
+  align-items: center;
+  gap: 3px;
+  flex: 1;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.wave i {
+  display: block;
+  width: 3px;
+  background: #a89473;
+  height: var(--h);
+  border-radius: 1px;
+  transition: background 0.15s;
+}
+
+.wave.active i {
+  background: var(--red);
+  animation: wavePulse 1.2s ease-in-out infinite alternate;
+}
+
+@keyframes wavePulse {
+  0% { transform: scaleY(0.7); }
+  100% { transform: scaleY(1.3); }
+}
+
+.duration {
+  font: 10px monospace;
+  color: #89785f;
+  min-width: 36px;
+  text-align: right;
+}
+
+.audio-note {
+  font: 10px monospace;
+  color: #8c7d66;
+  margin: 8px 0 0;
+}
+
+/* Performed script dropdown inside sound box */
+.script-toggle {
+  margin-top: 10px;
+  font: 10px monospace;
+  color: #695e4e;
+}
+
+.script-toggle summary {
+  padding: 6px 0;
+  font-size: 11px;
+  color: #796850;
+}
+
+.script-toggle p {
+  font-style: italic;
+  font-size: 13px;
+  color: var(--ink);
+  background: rgba(255, 255, 255, 0.4);
+  padding: 8px 10px;
+  border-radius: 3px;
+  line-height: 1.5;
+  margin: 6px 0;
+}
+
+/* ==========================================================================
+   DETAILS ACCORDIONS (+ / −)
+   ========================================================================== */
+
+details {
+  border-bottom: 1px solid var(--line);
+}
+
+summary {
+  list-style: none;
+  cursor: pointer;
+  font-size: 14px;
+  padding: 16px 0;
+  display: flex;
+  justify-content: space-between;
+  user-select: none;
+}
+
+summary::-webkit-details-marker {
+  display: none;
+}
+
+summary:after {
+  content: '+';
+  color: var(--red);
+  font-size: 19px;
+  line-height: 14px;
+}
+
+details[open] summary:after {
+  content: '−';
+}
+
+details p, details ul {
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0 0 16px;
+  color: #6c604f;
+}
+
+details ul {
+  padding-left: 20px;
+}
+
+details li {
+  margin-bottom: 6px;
+}
+
+.detail-label {
+  font: 10px monospace;
+  text-transform: uppercase;
+  color: var(--red);
+  display: block;
+  margin-top: 8px;
+  margin-bottom: 2px;
+}
+
+/* Card Foot */
+.foot {
+  margin: auto -23px 0;
+  padding: 15px 23px;
+  background: #e9dfca80;
+  display: flex;
+  justify-content: space-between;
+  font: 9px monospace;
+  letter-spacing: 1px;
+  color: #7c6e57;
+  border-top: 1px solid var(--line);
+}
+
+.foot b {
+  font-weight: normal;
+  color: var(--red);
+}
+
+/* ==========================================================================
+   FOOTER
+   ========================================================================== */
+
+footer {
+  max-width: 1376px;
+  margin: 0 auto 30px;
+  display: flex;
+  justify-content: space-between;
+  border-top: 3px double #9c8b6e;
+  padding: 20px 0;
+  font: 10px monospace;
+  letter-spacing: 1px;
+  color: #7c6e57;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.empty {
+  text-align: center;
+  padding: 60px;
+  grid-column: 1 / -1;
+  font: 14px monospace;
+  color: #7c6e57;
+}
+
+/* Focus styles */
+button:focus-visible, summary:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible {
+  outline: 2px solid var(--red);
+  outline-offset: 4px;
+}
+
+/* ==========================================================================
+   PORTRAIT LIGHTBOX MODAL
+   ========================================================================== */
+
+.portrait-modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(30, 26, 20, 0.88);
+  backdrop-filter: blur(4px);
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.portrait-modal.active {
+  display: flex;
+}
+
+.modal-frame {
+  background: var(--paper);
+  border: 1px solid #c6b89b;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+  max-width: 620px;
+  width: 100%;
+  position: relative;
+  padding: 16px;
+}
+
+.modal-close-btn {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  width: 32px;
+  height: 32px;
+  border: 1px solid #9c8c72;
+  background: #ece0c6;
+  color: var(--ink);
+  cursor: pointer;
+  font: 16px monospace;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-frame img {
+  width: 100%;
+  max-height: 70vh;
+  object-fit: contain;
+  display: block;
+  background: #ece0c6;
+}
+
+.modal-caption {
+  padding: 14px 4px 4px;
+}
+
+.modal-caption h4 {
+  font-size: 22px;
+  font-weight: normal;
+  margin: 0 0 6px;
+}
+
+.modal-caption p {
+  font-size: 14px;
+  color: #6c604f;
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Responsive */
+@media (max-width: 1100px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .stamp { display: none; }
+}
+
+@media (max-width: 780px) {
+  header { padding: 20px 20px 0; }
+  main { padding: 0 20px 30px; }
+  .grid { grid-template-columns: 1fr; }
+  .controls { flex-wrap: wrap; gap: 12px; }
+  .search { margin-left: 0; width: 100%; }
+  .search input { width: 100%; }
+  h1 { font-size: 38px; }
+}

@@ -1,0 +1,279 @@
+/* ==========================================================================
+   INTRO STORY & CHARACTER LAB STYLES
+   Harmonized with the authentic Rejtő Dossier design (var(--paper), var(--red), etc.)
+   ========================================================================== */
+
+.intro-layout {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 10px 0 30px;
+}
+
+.intro-hero-banner {
+  background: var(--paper);
+  border: 1px solid #c6b89b;
+  box-shadow: 2px 4px 0 #b9a78633, 0 8px 20px #50452c0c;
+  padding: 38px 46px;
+  margin-bottom: 30px;
+  position: relative;
+}
+
+.intro-stamp-badge {
+  display: inline-block;
+  font: 11px monospace;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--red);
+  border: 2px solid var(--red);
+  padding: 6px 14px;
+  margin-bottom: 24px;
+  transform: rotate(-1deg);
+  background: rgba(128, 59, 48, 0.05);
+}
+
+/* Typography for Rendered Markdown */
+.markdown-story h1 {
+  font-size: clamp(30px, 3.8vw, 44px);
+  font-weight: normal;
+  letter-spacing: -1.5px;
+  color: var(--ink);
+  line-height: 1.25;
+  margin: 0 0 20px 0;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 14px;
+}
+
+.markdown-story h2 {
+  font-size: 26px;
+  font-weight: normal;
+  letter-spacing: -0.5px;
+  color: var(--red);
+  border-bottom: 1px dashed var(--line);
+  padding-bottom: 8px;
+  margin: 32px 0 16px 0;
+}
+
+.markdown-story h3 {
+  font-size: 20px;
+  font-weight: normal;
+  color: var(--ink);
+  margin: 22px 0 10px 0;
+}
+
+.markdown-story p {
+  font-size: 16px;
+  line-height: 1.72;
+  color: var(--ink);
+  margin-bottom: 16px;
+}
+
+.markdown-story ul,
+.markdown-story ol {
+  margin: 12px 0 18px 26px;
+}
+
+.markdown-story li {
+  font-size: 15px;
+  line-height: 1.68;
+  color: #4f473c;
+  margin-bottom: 8px;
+}
+
+.markdown-story li strong {
+  color: var(--ink);
+}
+
+.markdown-story blockquote {
+  margin: 22px 0;
+  padding: 16px 22px;
+  background: #ece0c6;
+  border-left: 4px solid var(--red);
+  font-style: italic;
+  font-size: 18px;
+  color: var(--ink);
+  line-height: 1.6;
+}
+
+.markdown-story hr {
+  border: none;
+  border-top: 1px dashed var(--line);
+  margin: 28px 0;
+}
+
+/* ==========================================================================
+   INTERACTIVE LAB SHOWCASE
+   ========================================================================== */
+
+.lab-showcase-box {
+  background: var(--paper);
+  border: 1px solid #c6b89b;
+  box-shadow: 2px 4px 0 #b9a78633, 0 8px 20px #50452c0c;
+  padding: 28px 32px;
+  margin: 28px 0;
+}
+
+.lab-header {
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 18px;
+  margin-bottom: 22px;
+}
+
+.lab-title-group h3 {
+  font-size: 24px;
+  font-weight: normal;
+  color: var(--ink);
+  margin: 0 0 6px 0;
+}
+
+.lab-title-group p {
+  font: 12px monospace;
+  color: var(--muted);
+  margin: 0 0 16px 0;
+}
+
+.lab-selector-btns {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.lab-char-btn {
+  background: #ece0c6;
+  border: 1px solid #b5a184;
+  color: #554a3b;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font: 12px monospace;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.lab-char-btn:hover {
+  border-color: var(--red);
+  color: var(--red);
+}
+
+.lab-char-btn.active {
+  background: var(--red);
+  border-color: var(--red);
+  color: #fff;
+  font-weight: bold;
+}
+
+.lab-pipeline-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  align-items: stretch;
+}
+
+.lab-step-card {
+  background: #efe5cf;
+  border: 1px solid var(--line);
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.lab-step-num {
+  font: 10px monospace;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--red);
+  font-weight: bold;
+}
+
+.lab-step-title {
+  font-size: 18px;
+  color: var(--ink);
+  margin-bottom: 4px;
+}
+
+.lab-quote-item {
+  font-style: italic;
+  font-size: 14px;
+  background: rgba(255, 255, 255, 0.55);
+  border-left: 3px solid var(--red);
+  padding: 10px 12px;
+  color: #4a4034;
+  line-height: 1.5;
+}
+
+.lab-result-portrait-row {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+
+.lab-result-img {
+  width: 95px;
+  height: 130px;
+  object-fit: cover;
+  border: 1px solid var(--line);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+  cursor: zoom-in;
+  flex-shrink: 0;
+  background: #ece0c6;
+}
+
+.lab-script-box {
+  font-size: 13px;
+  background: rgba(255, 255, 255, 0.65);
+  border: 1px dashed var(--line);
+  padding: 10px 12px;
+  color: var(--ink);
+  line-height: 1.55;
+  font-style: italic;
+}
+
+/* Big Headline Action Button */
+.intro-cta-wrap {
+  text-align: center;
+  margin: 48px 0 20px 0;
+}
+
+.intro-cta-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  background: var(--red);
+  color: #fff;
+  border: 2px solid #4a1e17;
+  padding: 22px 48px;
+  border-radius: 6px;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(20px, 2.5vw, 28px);
+  font-weight: normal;
+  letter-spacing: -0.5px;
+  cursor: pointer;
+  box-shadow: 0 10px 28px rgba(128, 59, 48, 0.35), 0 2px 6px rgba(0, 0, 0, 0.15);
+  transition: all 0.25s ease;
+  max-width: 95%;
+}
+
+.intro-cta-btn:hover {
+  background: #964236;
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 16px 36px rgba(128, 59, 48, 0.48), 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.intro-cta-btn span:last-child {
+  font-family: monospace;
+  font-size: 30px;
+  transition: transform 0.2s ease;
+}
+
+.intro-cta-btn:hover span:last-child {
+  transform: translateX(6px);
+}
+
+@media (max-width: 780px) {
+  .intro-hero-banner {
+    padding: 24px 20px;
+  }
+  .lab-showcase-box {
+    padding: 20px 16px;
+  }
+}

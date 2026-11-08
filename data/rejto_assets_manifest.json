@@ -1,0 +1,187 @@
+{
+  "webp": {
+    "a bunkó": "rejto/A Bunkó.webp",
+    "a főorvos úr": "rejto/A Főorvos Úr.webp",
+    "amerikai admirális": "rejto/Amerikai admirális.webp",
+    "anna alvarez": "rejto/Anna Alvarez.webp",
+    "baruch t. livingstone": "rejto/Baruch T. Livingstone.webp",
+    "borck": "rejto/Borck.webp",
+    "bradford": "rejto/Bradford.webp",
+    "brogles": "rejto/Brogles.webp",
+    "earl of sudessex": "rejto/Earl of Sudessex.webp",
+    "edit leven": "rejto/Edit Leven.webp",
+    "fülig jimmy": "rejto/Fülig Jimmy.webp",
+    "főszerkesztő": "rejto/Főszerkesztő.webp",
+    "gombperec hidegló": "rejto/Gombperec hidegló.webp",
+    "gustav bahr": "rejto/Gustav Bahr.webp",
+    "kegyelmes úr": "rejto/Kegyelmes úr.webp",
+    "kvang generális": "rejto/Kvang generális.webp",
+    "lilian": "rejto/Lilian.webp",
+    "maláj óriás": "rejto/Maláj óriás.webp",
+    "maxbell": "rejto/Maxbell.webp",
+    "mellwill százados": "rejto/Mellwill százados.webp",
+    "morrison snyder": "rejto/Morrison Snyder.webp",
+    "mr. irving": "rejto/Mr. Irving.webp",
+    "mr. theo": "rejto/Mr. Theo.webp",
+    "nagy bivaly": "rejto/Nagy Bivaly.webp",
+    "palmerston tanár": "rejto/Palmerston tanár.webp",
+    "pepita ofélia": "rejto/Pepita Ofélia.webp",
+    "petters": "rejto/Petters.webp",
+    "piszkos fred": "rejto/Piszkos Fred.webp",
+    "rendőr": "rejto/Rendőr.webp",
+    "roland sigorszki": "rejto/Roland Sigorszki.webp",
+    "rozsdás": "rejto/Rozsdás.webp",
+    "rézgróf": "rejto/Rézgróf.webp",
+    "sir egmont": "rejto/Sir Egmont.webp",
+    "szwachta szókratész": "rejto/Szwachta Szókratész.webp",
+    "szállásmester": "rejto/Szállásmester.webp",
+    "the football referee": "rejto/The Football Referee.webp",
+    "tom leven": "rejto/Tom Leven.webp",
+    "trebitsch": "rejto/Trebitsch.webp",
+    "tulipán": "rejto/Tulipán.webp",
+    "tüskés vanek": "rejto/Tüskés Vanek.webp",
+    "vaszics": "rejto/Vaszics.webp",
+    "velő": "rejto/Velő.webp",
+    "vendéglős": "rejto/Vendéglős.webp",
+    "vöröskarom": "rejto/Vöröskarom.webp",
+    "wagner úr": "rejto/Wagner úr.webp",
+    "watson kapitány": "rejto/Watson kapitány.webp",
+    "winter úr": "rejto/Winter úr.webp",
+    "wirth kapitány": "rejto/Wirth kapitány.webp",
+    "ödön": "rejto/Ödön.webp",
+    "ördög will": "rejto/Ördög Will.webp"
+  },
+  "wav": {
+    "a bunkó": "rejto/A Bunkó.wav",
+    "a főorvos úr": "rejto/A Főorvos Úr.wav",
+    "anna alvarez": "rejto/Anna Alvarez.wav",
+    "bradford": "rejto/Bradford.wav",
+    "earl of sudessex": "rejto/Earl of Sudessex.wav",
+    "edit leven": "rejto/Edit Leven.wav",
+    "fülig jimmy": "rejto/Fülig Jimmy.wav",
+    "gustav bahr": "rejto/Gustav Bahr.wav",
+    "kegyelmes úr": "rejto/Kegyelmes úr.wav",
+    "kvang generális": "rejto/Kvang generális.wav",
+    "lilian": "rejto/Lilian.wav",
+    "maxbell": "rejto/Maxbell.wav",
+    "mr. irving": "rejto/Mr. Irving.wav",
+    "mr. theo": "rejto/Mr. Theo.wav",
+    "nagy bivaly": "rejto/Nagy Bivaly.wav",
+    "pepita ofélia": "rejto/Pepita Ofélia.wav",
+    "piszkos fred": "rejto/Piszkos Fred.wav",
+    "rozsdás": "rejto/Rozsdás.wav",
+    "sir egmont": "rejto/Sir Egmont.wav",
+    "szwachta szókratész": "rejto/Szwachta Szókratész.wav",
+    "szállásmester": "rejto/Szállásmester.wav",
+    "tom leven": "rejto/Tom Leven.wav",
+    "trebitsch": "rejto/Trebitsch.wav",
+    "tulipán": "rejto/Tulipán.wav",
+    "vaszics": "rejto/Vaszics.wav",
+    "vöröskarom": "rejto/Vöröskarom.wav",
+    "wagner úr": "rejto/Wagner úr.wav",
+    "watson kapitány": "rejto/Watson kapitány.wav",
+    "wirth kapitány": "rejto/Wirth kapitány.wav"
+  },
+  "scripts": {
+    "A Bunkó": {
+      "reference_text": "[matter-of-fact] – Helytelen álláspont – jegyezte meg a Bunkó lomhán a pultnak dőlve. [breath] [somber] – A Hóhérok sokan vannak, de a sodronykötelem vasnehezéke mégiscsak nehezebb! [tense] – Minek vitatkoztok ilyen hevesen ezért a nyeszlett alakért? [commanding] – ÁLLJATOK FÉLRE AZONNAL, vagy mindenkinek betöröm a koponyáját!"
+    },
+    "A Főorvos Úr": {
+      "reference_text": "– Tisztában van vele, mi vár magára öt perc múlva? – Azt hiszi, nekem mindegy? A Főorvos az ajtófélfának támasztja a vállát. – Fogja be a pofáját, amíg nem kérdezem. – De ha a fiúra szükség van, akkor nincs több durvaság, ÉRTI?! – Ördög, add oda a ruháját! – Mi nem vagyunk úriemberek, de rend azért legyen.",
+      "tagged_scene": "[firm] – Tisztában van vele, mi vár magára öt perc múlva? [breath] – Azt hiszi, nekem mindegy? A Főorvos az ajtófélfának támasztja a vállát. [matter-of-fact] – Fogja be a pofáját, amíg nem kérdezem. [tense] – De ha a fiúra szükség van, akkor nincs több durvaság, ÉRTI?! [commanding] – Ördög, add oda a ruháját! [somber] – Mi nem vagyunk úriemberek, de rend azért legyen."
+    },
+    "Anna Alvarez": {
+      "reference_text": "– Tehát jobb elhatározásra jutott? – Nem fontos az ön felfogása; engem az érdekel, engedelmeskedik-e. Anna lassan végighúzta vörösre lakkozott körmét az asztal szélén. – Most menjünk a Hidegek elé, és feleljen egyenesen. – Hiszi, hogy még mindig játszhat velem? – ELÉG volt ebből az utálatos játékból! – Főorvos, ki ez az ember, és miért hallgat?",
+      "tagged_scene": "[firm] – Tehát jobb elhatározásra jutott? [matter-of-fact] – Nem fontos az ön felfogása; engem az érdekel, engedelmeskedik-e. Anna lassan végighúzta vörösre lakkozott körmét az asztal szélén. [inhales] [tense] – Most menjünk a Hidegek elé, és feleljen egyenesen. [indignant] – Hiszi, hogy még mindig játszhat velem? [shouts] – ELÉG volt ebből az utálatos játékból! [firm] – Főorvos, ki ez az ember, és miért hallgat?"
+    },
+    "Bradford": {
+      "reference_text": "[matter-of-fact] – Magánéletemben szenvedélyem a mikroszkóp – jegyezte meg a százados hűvösen. [breath] [curious] – Meg tudná nekem magyarázni, mi az a trypanosoma? [tense] – Ha nem felel azonnal, örökre kitiltatom az egész gyarmatról! [firm] – Tudom, hogy kémkedni jött ide! [commanding] – AZONNAL HORDJA EL magát, vagy katonákkal vitetem el innen!"
+    },
+    "Earl of Sudessex": {
+      "reference_text": "[amused] – Ön először utazik a trópusra, uram? [breath] – kérdezte a herceg derűsen, és megigazította a monokliját. [matter-of-fact] – Ha Kvang elfogad engem királynak, készséggel elfogadom őt partnernek! [wry] – Hanem van-e elég szivarunk a fedélzeten a háborúhoz? [commanding] – HÁT NEM CSODÁLATOS ez a hajóút, kedves barátom!"
+    },
+    "Edit Leven": {
+      "reference_text": "[anxious] – Miért néz rám így? [breath] – kérdezte a lány halkan, és hátrált egy lépést. [tense] – Azt mondták a kikötőben, hogy Rozsdás úr megszökött a légióból! [melancholic] – Tom Leven az én testvérem, és egyedül maradtam a világban... [firm] – Segíteni akarok rajta, bármi áron! [commanding] – ERESSZEN EL MOST, vagy menten segítségért kiáltok!"
+    },
+    "Fülig Jimmy": {
+      "reference_text": "– Uraim, én igazán nem szeretnék kellemetlenséget okozni! – Tudják, én alapjában véve békés természetű ember vagyok. Csak valahogy mindig másoknak van ezzel bajuk. – Hogy én félek-e maguktól? Nahát, ilyet se kérdeztek még tőlem! – Most azonban szépen leteszik azt a kést, és elállnak az ajtóból. – A VEREKEDÉSNEK EZENNEL VÉGE! – A következő pillanatban két matróz repült át az asztal fölött. Jimmy megigazította a gallérját, és szélesen elvigyorodott. – Hiába, uraim... a jó modor mindenekelőtt!",
+      "tagged_scene": "[playful] – Uraim, én igazán nem szeretnék kellemetlenséget okozni!\n[amused] – Tudják, én alapjában véve békés természetű ember vagyok. [mischeviously] Csak valahogy mindig másoknak van ezzel bajuk.\n[curious] – Hogy én félek-e maguktól? [inhales] Nahát, ilyet se kérdeztek még tőlem!\n[firm] – Most azonban szépen leteszik azt a kést, és elállnak az ajtóból.\n[shouts] – A VEREKEDÉSNEK EZENNEL VÉGE!\n[narrating] – A következő pillanatban két matróz repült át az asztal fölött. Jimmy megigazította a gallérját, és szélesen elvigyorodott.\n[wry] – Hiába, uraim... a jó modor mindenekelőtt!"
+    },
+    "Gustav Bahr": {
+      "reference_text": "– Természetesen nem akárkit méltóztatott felkeresni egy Gustav Bahrt kell megtalálni, és ez, uram, nem ugyanaz, mint benyitni egy gardróbszekrénybe. – Egy Gustav Bahrt megtalálni úri kiváltság, nem holmi utcai alku mert az efféle keresés nem sikátor, hanem egész kontinens, és magának úgy látszik, térképe sincs hozzá. – Talán valami nyomra akadt vagy azt hitte, a hátam mögött kijátszhatja a megállapodást, mintha én volnék az egyetlen ember ezen a földrészen, aki nem látja előre a kerülőutakat? – Mondja, tréfál velem ha meghallom az asszony szájharmonikáját, VÉGE mindennek én onnan ki nem jövök!"
+    },
+    "Kegyelmes úr": {
+      "reference_text": "– Ki ez az ember? – Rakjon ki mindent a zsebéből; a tények érdekelnek, nem a zűrzavar. Az óralánca megcsillan, ahogy kissé előrehajol. – Mi van a kabátjában, és kinek dolgozik? – Hallgassanak, ennek nincs semmi értelme. Inkább arról beszéljünk, mi a tennivaló! – MOST eldől, ki marad hasznos, és ki tűnik el.",
+      "tagged_scene": "[firm] – Ki ez az ember? [matter-of-fact] – Rakjon ki mindent a zsebéből; a tények érdekelnek, nem a zűrzavar. [narrating] Az óralánca megcsillan, ahogy kissé előrehajol. [inhales] [curious] – Mi van a kabátjában, és kinek dolgozik? [tense] – Hallgassanak, ennek nincs semmi értelme. Inkább arról beszéljünk, mi a tennivaló! [commanding] – MOST eldől, ki marad hasznos, és ki tűnik el."
+    },
+    "Kvang generális": {
+      "reference_text": "[firm] – Kik vagytok, és hová igyekeztek? [breath] – kérdezte a generális ridegen az asztal mögül. [matter-of-fact] – Az én erődombe idegen nem teheti be a lábát engedély nélkül! [tense] – Mondd meg őszintén, miért kíméljem meg a nyomorult életedet? [commanding] – TÉRDELJETEK LE AZONNAL a seregem előtt, ha élni akartok!"
+    },
+    "Lilian": {
+      "reference_text": "– Igen, én vagyok A. Winter. Maga kezdte ezt az egészet, most ne nézzen rám úgy! – Azt hitte, majd szépen eltűnöm? – A komédiát maga rendezte, én csupán illusztráltam a valóságot. – Jó éjszakát, adjon kölcsön egy könyvet, mert rosszul alszom. – Most pedig szedje össze magát, Theo, nem azért mentettem ki, hogy feladja. – Ne kényszerítsen hazudni tovább... – MONDJA, most már ért engem?!"
+    },
+    "Maxbell": {
+      "reference_text": "– Mit tudnak maguk a tudományról? – A számítás csalhatatlan, uraim, nem a maguk ostoba megérzései számítanak! – Gustav Bahr tévedett, én pedig korrigáltam a fokokat, és most még engem oktatnak ki? – Adjanak le vészjeleket, AZONNAL!!"
+    },
+    "Mr. Irving": {
+      "reference_text": "– Jóember, mondja meg nekem: mi történik, ha új csavargó érkezik a kikötőbe? – Nem helyes, hogy mindent eltitkolnak előlem! A fiú megigazítja a kesztyűjét, és egyenesebbre húzza magát. – Hogy juthat el az ember a klubországba? – Uram, mellőzzük a tréfát; én MOST azonnal Tüskés Vaneket keresem!",
+      "tagged_scene": "[firm] – Jóember, mondja meg nekem: mi történik, ha új csavargó érkezik a kikötőbe? [inhales] – Nem helyes, hogy mindent eltitkolnak előlem! A fiú megigazítja a kesztyűjét, és egyenesebbre húzza magát. [curious] – Hogy juthat el az ember a klubországba? [commanding] – Uram, mellőzzük a tréfát; én MOST azonnal Tüskés Vaneket keresem!"
+    },
+    "Mr. Theo": {
+      "reference_text": "– Nem jönne velem ebédelni valahová? – Mert ha mindenkit meg akart előzni a hirdetéssel, bizonyára remek terve van! – Nézze, barátom: engem a pénz nem izgat, de a semmittevéstől falra mászom. – Szóval ki maga, és mit akar tőlem? – FELELJEN egyenesen, különben azonnal kidobatom a személyzettel!"
+    },
+    "Nagy Bivaly": {
+      "reference_text": "– Mit akartok a kölyöktől? A kopasz óriás előrelépett, és árnyéka ráborult az ajtóra. – Semmi közöd hozzá? De most már van. – Két nap múlva csónakba ülsz velem, érted? – Egy haja szála se görbüljön meg. – Aki a fiúhoz nyúl, annak VÉGE!",
+      "tagged_scene": "[firm] – Mit akartok a kölyöktől? [narrating] A kopasz óriás előrelépett, és árnyéka ráborult az ajtóra. [tense] – Semmi közöd hozzá? De most már van. [inhales] – Két nap múlva csónakba ülsz velem, érted? [matter-of-fact] – Egy haja szála se görbüljön meg. [shouts] – Aki a fiúhoz nyúl, annak VÉGE!"
+    },
+    "Pepita Ofélia": {
+      "reference_text": "– Maga hisz ebben? Azt mondják, ha az ember sokáig néz egy csillagot, teljesül valami. – Válasszunk csillagot... én már választottam. – Pardon, talán velem van valakinek baja? – Ne higgye, hogy szívbajos vagyok! – Csak ne nézzen úgy, mintha INGYEN volna a szívem!"
+    },
+    "Piszkos Fred": {
+      "reference_text": "– Sokat locsogsz! Mi van? – Tehát azt hiszed, hogy túljártál az eszemen? Ez igazán mulatságos... Az öreg hátratolta kapitányi sapkáját, és zsebre dugta a kezét. – Ide hallgasson, fiam Én nem szoktam társulni. Különben sem neked való ügy. Ész kell hozzá... – ÁLLJ! Vissza! Lassíts! – Na látod! Most már legalább tudod, hogy ki itt a kapitány.",
+      "tagged_scene": "[annoyed] – Sokat locsogsz! Mi van?\n[amused] – Tehát azt hiszed, hogy túljártál az eszemen?\n[ironical]Ez igazán mulatságos...\n[neutral] Az öreg hátratolta kapitányi sapkáját, és zsebre dugta a kezét.\n[firm] – Ide hallgasson, fiam [breath] Én nem szoktam társulni. [dismissively] Különben sem neked való ügy. [short pause] [explain] [slowly] Ész kell hozzá...\n[shouts] – ÁLLJ! Vissza! Lassíts!\n[wry] – Na látod! Most már legalább tudod, hogy ki itt a kapitány."
+    },
+    "Rozsdás": {
+      "reference_text": "Hé, mit akartok attól a kölyöktől? – kérdezte Rozsdás, miközben hátralépett. – Elismerem, hogy mindenkinek tiszteletre méltó magánügye, kit fojt meg, de ez a fiú a mi asztalunkhoz indult! – Nem látjátok a bikacsukát a kezemben? – Most azonnal álljatok félre, mielőtt odaverek!"
+    },
+    "Sir Egmont": {
+      "reference_text": "– Felség, attól vagyunk itt, hogy beszámoljunk: a sziget rendje nem tréfa. – Ugyebár érti, hogy a törvény az első? Sir Egmont ujjával egyszer a trón karfájára üt. – Ha ön ma nem hozza meg a szükséges rendelkezést, a tanács kötelessége lesz eljárni. – Ez nem fenyegetés, hanem ÁLLAMÉRDEK!",
+      "tagged_scene": "[firm] – Felség, attól vagyunk itt, hogy beszámoljunk: a sziget rendje nem tréfa. [inhales] – Ugyebár érti, hogy a törvény az első? Sir Egmont ujjával egyszer a trón karfájára üt. [tense] – Ha ön ma nem hozza meg a szükséges rendelkezést, a tanács kötelessége lesz eljárni. [indignant] – Ez nem fenyegetés, hanem ÁLLAMÉRDEK!"
+    },
+    "Szwachta Szókratész": {
+      "reference_text": "– Uram, nevem Szwachta Szókratész vagy Knapp, ahogy tetszik; rendelkezésére állok. – Apropó felvillanyoz: itt éppen van két szék, nem ülnénk le? – Kötelességem megjegyezni, hogy a kötél minősége mindent eldönt a szakmában, és nincs visszataszítóbb az udvariatlan eljárásnál. – Úgy van, azt hiszik az ostobák, és sajnos igazuk van: VÉGZETESEN józan vagyok!"
+    },
+    "Szállásmester": {
+      "reference_text": "– Hé, maga tudja, mi vár ránk, ha ez kitudódik? – Két ember hiányzik, a kapitány engem dob ki, magát meg vasra verik! A szállásmester az ajtófélfára szorítja a tenyerét. – Ne okoskodjon, hanem mondja meg: csak ópiumot adott neki? – Ember, VESSEN véget ennek, mielőtt mind odaveszünk!",
+      "tagged_scene": "[firm] – Hé, maga tudja, mi vár ránk, ha ez kitudódik? [breath] – Két ember hiányzik, a kapitány engem dob ki, magát meg vasra verik! A szállásmester az ajtófélfára szorítja a tenyerét. [tense] – Ne okoskodjon, hanem mondja meg: csak ópiumot adott neki? [shouts] – Ember, VESSEN véget ennek, mielőtt mind odaveszünk!"
+    },
+    "Tom Leven": {
+      "reference_text": "[matter-of-fact] – És... és azt hiszed, nem engednek majd partra szállni? [breath] – kérdezte Leven remegő hangon. [anxious] – A találmányomat ellopták, engem meg bűnözőként üldöznek a világ végéig! [melancholic] – Semmit sem tudok bizonyítani... [furious] – HAGYJANAK VÉGRE BÉKÉN, nem vagyok sem kém, sem áruló!"
+    },
+    "Trebitsch": {
+      "reference_text": "– Felséged átutazóban van? – Miért ne hinné el, hogy én vagyok az igazi Trebitsch? Kérem, ez maradjon köztünk! Ujjával gondosan előhúzza a mandzsettáját. – Borneón a Fahéj Tanya intézője voltam, uram, s ha kételkedik, fogjunk össze! – Jöjjön, MOST már követelnem kell, hogy megbizonyosodjék!",
+      "tagged_scene": "[curious] – Felséged átutazóban van? [inhales] [matter-of-fact] – Miért ne hinné el, hogy én vagyok az igazi Trebitsch? Kérem, ez maradjon köztünk! [narrating] Ujjával gondosan előhúzza a mandzsettáját. [wry] – Borneón a Fahéj Tanya intézője voltam, uram, s ha kételkedik, fogjunk össze! [firm] – Jöjjön, MOST már követelnem kell, hogy megbizonyosodjék!"
+    },
+    "Tulipán": {
+      "reference_text": "– Piszkos Fred, mit szól az ügyhöz? – Előbb a pénzt nézem, aztán az embert. Tulipán megigazítja a sapkája szélét. – Jöjjön velem, de ide figyeljen: ha most hazudott, maga kerül mínuszba. – Két és fél dollárért ilyen árut? – ELÉG! Vagy dolgozik, vagy kidobják!",
+      "tagged_scene": "[matter-of-fact] – Piszkos Fred, mit szól az ügyhöz? [firm] – Előbb a pénzt nézem, aztán az embert. Tulipán megigazítja a sapkája szélét. [tense] – Jöjjön velem, de ide figyeljen: ha most hazudott, maga kerül mínuszba. [inhales] – Két és fél dollárért ilyen árut? [shouts] – ELÉG! Vagy dolgozik, vagy kidobják!"
+    },
+    "Vaszics": {
+      "reference_text": "– Mit bámulsz a képembe? – A hajó nem attól úszik, hogy egy finom úr szépen kéri. – Mondtam már: ez a hajó rossz csillagzattal indult. – Ki ért itt a kötélhez, he? – Két ember már a vízben végezte a héten, mert sokat ugrált. – Ha senki, akkor kuss legyen, és dolgozz! – ÁLLJ el a lépcsőtől, de azonnal! – Mert amikor baj jön, nem a duma tart fenn benneteket."
+    },
+    "Vöröskarom": {
+      "reference_text": "– Beszéljünk okosan. Tudja, miért hozattam ide? – Egyetlen rossz szó, és minden ajtó bezárul maga előtt. Vöröskarom lassan végighúzta vörös körmét a korláton. – Azt hitte, a bátorság majd megmenti? Nem itt! – Ne nézzen így rám; én rendet tartok, amikor mások reszketnek. – Feleljen VILÁGOSAN: megöletne, ha most szabad volna?",
+      "tagged_scene": "[firm] – Beszéljünk okosan. Tudja, miért hozattam ide? [curious] – Egyetlen rossz szó, és minden ajtó bezárul maga előtt. Vöröskarom lassan végighúzta vörös körmét a korláton. [breath] [tense] – Azt hitte, a bátorság majd megmenti? Nem itt! [indignant] – Ne nézzen így rám; én rendet tartok, amikor mások reszketnek. [shouts] – Feleljen VILÁGOSAN: megöletne, ha most szabad volna?"
+    },
+    "Wagner úr": {
+      "reference_text": "– Na, mi újság, öreg matróz, hát nem ismer meg? – Oda nézzen: az ott majdnem az én hajóm volt, csak a múzsák elpártoltak tőlem! – Egy költeményért bárhol adnak egy tál levest, de maguk érzéketlenek a művészetre. – Tehát nincs köze a nagy zeneszerzőhöz? – Négyszemközt akarok önnel beszélni. – POMPÁS üzlet lesz, ha nem keverik bele megint azt a létrát! – Két dollárt kérek kölcsön a megélhetéshez!"
+    },
+    "Watson kapitány": {
+      "reference_text": "– Hölgyeim és uraim, a fedélzeten rend lesz. – Ki terjeszt itt rémhíreket? – Itt nem bújhat el senki; úgy intéztem a rakodást, hogy erre ne legyen mód. – A vesztegzár és a járvány nem vita tárgya ezen a gőzösön. – Ha Mr. Theo megőrült, visszafordulunk. – AZONNAL zárják le a harmadik rakteret, és duplázzák meg az őrséget. – Aki ellenszegül a parancsnak, azt még ma este vasra veretem."
+    },
+    "Wirth kapitány": {
+      "reference_text": "A kapitány mozdulatlanul állt a hídon. – Mr. Irving, már közöltem: a vesztegzár nem vita tárgya. – A halottat azonnal eltemetjük, rangra való tekintet nélkül. – Magát nem érdekli, mi lesz, ha pánik tör ki? – Vigyázzon: itt nem lesz kísértethajó-legenda! – És aki beszél az éjszakáról, HALLGAT, értette?",
+      "tagged_scene": "[firm] A kapitány mozdulatlanul állt a hídon. – Mr. Irving, már közöltem: a vesztegzár nem vita tárgya. [matter-of-fact] – A halottat azonnal eltemetjük, rangra való tekintet nélkül. [breath] – Magát nem érdekli, mi lesz, ha pánik tör ki? [tense] – Vigyázzon: itt nem lesz kísértethajó-legenda! [commanding] – És aki beszél az éjszakáról, HALLGAT, értette?"
+    }
+  }
+}

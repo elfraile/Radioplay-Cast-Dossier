@@ -1,0 +1,604 @@
+/* ==========================================================================
+   DOSSIER CONTROLS, CHARACTER CARDS, ACCORDIONS & LIGHTBOX MODAL
+   ========================================================================== */
+
+.controls-panel {
+  background: var(--card-paper);
+  border: 1.5px solid var(--border-brass);
+  border-radius: 8px;
+  padding: 1.25rem 1.4rem;
+  margin-bottom: 1.75rem;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.controls-top-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.search-field {
+  flex: 1;
+  min-width: 280px;
+  position: relative;
+}
+
+.search-field input {
+  width: 100%;
+  background: #fffdf8;
+  border: 1.5px solid var(--border-strong);
+  border-radius: 6px;
+  padding: 0.72rem 1rem 0.72rem 2.4rem;
+  color: var(--ink-primary);
+  font-family: var(--font-serif);
+  font-size: 0.98rem;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.search-field input:focus {
+  border-color: var(--navy-petrol);
+  box-shadow: 0 0 0 3px rgba(29, 67, 88, 0.12);
+}
+
+.search-icon {
+  position: absolute;
+  left: 0.85rem;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 0.95rem;
+  opacity: 0.65;
+  pointer-events: none;
+}
+
+.filter-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.filter-label {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ink-muted);
+  font-weight: 700;
+  margin-right: 0.25rem;
+}
+
+.filter-chip {
+  background: var(--card-inner-tint);
+  border: 1px solid var(--border-ink);
+  color: var(--ink-secondary);
+  padding: 0.45rem 0.95rem;
+  border-radius: 5px;
+  font-family: var(--font-sans);
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+.filter-chip:hover {
+  border-color: var(--brass-dark);
+  color: var(--ink-primary);
+  background: #f7efde;
+}
+
+.filter-chip.active {
+  background: var(--navy-petrol);
+  border-color: var(--navy-petrol);
+  color: #fff;
+}
+
+.results-summary-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+  font-family: var(--font-mono);
+  font-size: 0.86rem;
+  color: var(--ink-secondary);
+  padding: 0 0.25rem;
+}
+
+/* ==========================================================================
+   CHARACTER DOSSIER GRID & CARDS
+   ========================================================================== */
+
+.dossier-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(440px, 1fr));
+  gap: 1.75rem;
+}
+
+@media (max-width: 560px) {
+  .dossier-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.dossier-card {
+  background: var(--card-paper);
+  border: 1.5px solid var(--border-brass);
+  border-radius: 8px;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+  position: relative;
+}
+
+.dossier-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--brass-dark);
+  box-shadow: var(--shadow-card-hover);
+}
+
+.dossier-card.tier-1-card {
+  border-top: 4px solid var(--brass-gold);
+}
+
+.dossier-card.tier-2-card {
+  border-top: 4px solid var(--navy-petrol);
+}
+
+.card-header {
+  display: flex;
+  gap: 1.25rem;
+  padding: 1.35rem 1.35rem 0.9rem 1.35rem;
+  align-items: flex-start;
+  background: linear-gradient(180deg, rgba(237, 225, 199, 0.55) 0%, transparent 100%);
+}
+
+.portrait-box {
+  width: 155px;
+  height: 215px;
+  border-radius: 6px;
+  border: 2px solid var(--border-strong);
+  box-shadow: 0 5px 15px rgba(34, 26, 19, 0.22);
+  overflow: hidden;
+  flex-shrink: 0;
+  position: relative;
+  background: var(--card-inner-alt);
+  cursor: zoom-in;
+  transition: transform 0.22s ease, border-color 0.22s ease;
+}
+
+.portrait-box:hover {
+  transform: scale(1.025);
+  border-color: var(--burgundy-stamp);
+}
+
+.portrait-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.portrait-zoom-badge {
+  position: absolute;
+  bottom: 5px;
+  right: 5px;
+  background: rgba(34, 26, 19, 0.8);
+  color: #faf5e8;
+  font-family: var(--font-sans);
+  font-size: 0.68rem;
+  padding: 2px 6px;
+  border-radius: 4px;
+  opacity: 0;
+  transition: opacity 0.2s;
+  pointer-events: none;
+}
+
+.portrait-box:hover .portrait-zoom-badge {
+  opacity: 1;
+}
+
+.portrait-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0.75rem;
+  color: var(--ink-muted);
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  background: repeating-linear-gradient(
+    -45deg,
+    #efe3c8,
+    #efe3c8 8px,
+    #e6d7b6 8px,
+    #e6d7b6 16px
+  );
+}
+
+.header-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.char-title {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--ink-primary);
+  line-height: 1.2;
+}
+
+.char-aliases {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+  line-height: 1.4;
+}
+
+.char-aliases strong {
+  color: var(--brass-dark);
+}
+
+.char-role-line {
+  font-size: 0.94rem;
+  font-style: italic;
+  color: var(--ink-secondary);
+  line-height: 1.45;
+}
+
+.badge-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.15rem;
+}
+
+.v-badge {
+  font-family: var(--font-sans);
+  font-size: 0.73rem;
+  font-weight: 700;
+  padding: 0.22rem 0.6rem;
+  border-radius: 4px;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.v-badge-tier1 {
+  background: rgba(181, 124, 40, 0.18);
+  color: #78480b;
+  border: 1px solid rgba(181, 124, 40, 0.45);
+}
+
+.v-badge-tier2 {
+  background: rgba(29, 67, 88, 0.12);
+  color: var(--navy-petrol);
+  border: 1px solid rgba(29, 67, 88, 0.3);
+}
+
+.v-badge-book {
+  background: rgba(140, 39, 39, 0.10);
+  color: var(--burgundy-stamp);
+  border: 1px solid rgba(140, 39, 39, 0.28);
+}
+
+.v-badge-demo {
+  background: var(--card-inner-tint);
+  color: var(--ink-secondary);
+  border: 1px solid var(--border-ink);
+}
+
+/* ==========================================================================
+   BIO ("KI Ő VALÓJÁBAN?") & CONTRADICTION CALLOUT
+   ========================================================================== */
+
+.bio-callout {
+  margin: 0.25rem 1.35rem 0.95rem 1.35rem;
+  padding: 0.95rem 1.15rem;
+  background: var(--card-inner-tint);
+  border-left: 3.5px solid var(--brass-gold);
+  border-radius: 0 6px 6px 0;
+  font-size: 0.96rem;
+  line-height: 1.66;
+  color: var(--ink-primary);
+}
+
+/* ==========================================================================
+   AUDIO PLAYER & PERFORMED MINI-SCENE BOX
+   ========================================================================== */
+
+.voice-box {
+  margin: 0 1.35rem 0.95rem 1.35rem;
+  padding: 0.85rem 1.05rem;
+  background: #f2e7cf;
+  border: 1.5px solid var(--border-brass);
+  border-radius: 6px;
+}
+
+.voice-box-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: 0.5rem;
+}
+
+.voice-box-title {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--navy-petrol);
+}
+
+.voice-actor-link {
+  font-family: var(--font-sans);
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--burgundy-stamp);
+  background: rgba(140, 39, 39, 0.09);
+  padding: 0.15rem 0.55rem;
+  border-radius: 4px;
+  border: 1px solid rgba(140, 39, 39, 0.25);
+}
+
+.voice-box audio {
+  width: 100%;
+  height: 36px;
+}
+
+.performed-script-details {
+  margin-top: 0.55rem;
+  border-top: 1px dashed var(--border-brass);
+  padding-top: 0.45rem;
+}
+
+.performed-script-details summary {
+  font-family: var(--font-sans);
+  font-size: 0.79rem;
+  font-weight: 600;
+  color: var(--brass-dark);
+  cursor: pointer;
+  user-select: none;
+}
+
+.performed-script-text {
+  margin-top: 0.45rem;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 0.9rem;
+  line-height: 1.58;
+  color: var(--ink-primary);
+  background: rgba(255, 255, 255, 0.65);
+  padding: 0.65rem 0.85rem;
+  border-radius: 4px;
+}
+
+/* ==========================================================================
+   COLLAPSIBLE DOSSIER FOLDERS (ACCORDIONS)
+   ========================================================================== */
+
+.dossier-folder {
+  margin: 0 1.35rem 0.6rem 1.35rem;
+  border: 1px solid var(--border-ink);
+  border-radius: 6px;
+  background: #fdfaf2;
+  overflow: hidden;
+}
+
+.dossier-folder summary {
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.7rem 1rem;
+  cursor: pointer;
+  font-family: var(--font-display);
+  font-size: 0.96rem;
+  font-weight: 700;
+  color: var(--ink-primary);
+  background: rgba(239, 229, 207, 0.45);
+  user-select: none;
+  transition: background 0.18s;
+}
+
+.dossier-folder summary::-webkit-details-marker {
+  display: none;
+}
+
+.dossier-folder summary:hover {
+  background: rgba(228, 214, 184, 0.7);
+}
+
+.folder-chevron {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--brass-dark);
+  transition: transform 0.2s ease;
+}
+
+.dossier-folder[open] .folder-chevron {
+  transform: rotate(180deg);
+}
+
+.dossier-folder-body {
+  padding: 0.85rem 1rem;
+  border-top: 1px solid var(--border-ink);
+  font-size: 0.92rem;
+  color: var(--ink-secondary);
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.dossier-kv {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.dossier-k {
+  font-family: var(--font-mono);
+  font-size: 0.73rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--brass-dark);
+  font-weight: 700;
+}
+
+.dossier-v {
+  color: var(--ink-primary);
+  line-height: 1.55;
+}
+
+.dossier-v-contra {
+  background: rgba(140, 39, 39, 0.07);
+  border-left: 3px solid var(--burgundy-stamp);
+  padding: 0.45rem 0.7rem;
+  border-radius: 0 4px 4px 0;
+}
+
+.dossier-list {
+  margin-left: 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.dossier-list li {
+  line-height: 1.55;
+  color: var(--ink-primary);
+}
+
+.quote-pill {
+  font-style: italic;
+  background: var(--card-inner-tint);
+  border-left: 3px solid var(--navy-petrol);
+  padding: 0.5rem 0.75rem;
+  border-radius: 0 4px 4px 0;
+  color: var(--ink-primary);
+  line-height: 1.5;
+}
+
+/* Technical / Behind-the-scenes subtle folder */
+.dossier-folder.tech-folder summary {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--ink-muted);
+  background: rgba(228, 214, 184, 0.25);
+}
+
+.code-prompt-box {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  background: var(--card-inner-tint);
+  padding: 0.65rem;
+  border-radius: 4px;
+  border: 1px solid var(--border-ink);
+  color: var(--ink-secondary);
+  line-height: 1.5;
+  white-space: pre-wrap;
+}
+
+/* Card Footer */
+.card-footer-meta {
+  margin-top: auto;
+  padding: 0.7rem 1.35rem;
+  border-top: 1px dashed var(--border-ink);
+  background: rgba(239, 229, 207, 0.3);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--ink-muted);
+}
+
+/* ==========================================================================
+   LIGHTBOX MODAL FOR PORTRAITS
+   ========================================================================== */
+
+.portrait-modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(24, 18, 12, 0.88);
+  backdrop-filter: blur(5px);
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+}
+
+.portrait-modal.active {
+  display: flex;
+}
+
+.modal-frame {
+  background: var(--card-paper);
+  border: 3px solid var(--brass-gold);
+  border-radius: 8px;
+  max-width: 620px;
+  width: 100%;
+  overflow: hidden;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.65);
+  position: relative;
+  text-align: center;
+}
+
+.modal-close-btn {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1.5px solid var(--border-brass);
+  background: rgba(34, 26, 19, 0.82);
+  color: #fff;
+  font-size: 1.2rem;
+  cursor: pointer;
+  z-index: 2;
+}
+
+.modal-frame img {
+  width: 100%;
+  max-height: 72vh;
+  object-fit: contain;
+  background: #1a140e;
+  display: block;
+}
+
+.modal-caption {
+  padding: 1rem 1.5rem;
+  border-top: 2px solid var(--border-brass);
+}
+
+.modal-caption h4 {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  color: var(--ink-primary);
+  margin-bottom: 0.25rem;
+}
+
+.modal-caption p {
+  font-size: 0.92rem;
+  color: var(--ink-secondary);
+  font-style: italic;
+}

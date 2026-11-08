@@ -1,0 +1,266 @@
+/* ==========================================================================
+   REJTŐ JENŐ 1920s–1930s VINTAGE ILLUSTRATED DOSSIER THEME
+   Inspired by classic Hungarian adventure novel typography & Korcsmáros art
+   ========================================================================== */
+
+:root {
+  /* Paper & Parchment Surfaces */
+  --bg-parchment: #efe5cf;
+  --bg-parchment-deep: #e4d6b8;
+  --card-paper: #faf5e8;
+  --card-paper-hover: #fffdf7;
+  --card-inner-tint: #f3ead6;
+  --card-inner-alt: #ede1c7;
+
+  /* Ink & Typography Colors */
+  --ink-primary: #221a13;
+  --ink-secondary: #4a3b2c;
+  --ink-muted: #75624e;
+  --ink-light: #96826b;
+
+  /* Vintage Accent Palette (from Portrait Color Bible) */
+  --brass-dark: #8c5a1b;
+  --brass-gold: #b57c28;
+  --brass-light: #d9a74a;
+  --navy-petrol: #1d4358;
+  --navy-light: #2b5f7a;
+  --burgundy-stamp: #8c2727;
+  --burgundy-soft: rgba(140, 39, 39, 0.1);
+  --olive-ink: #3c5233;
+
+  /* Borders & Shadows */
+  --border-ink: #cbbba0;
+  --border-brass: #bfa06a;
+  --border-strong: #8c6f44;
+  --shadow-card: 0 6px 22px rgba(45, 32, 18, 0.10), 0 1px 4px rgba(45, 32, 18, 0.08);
+  --shadow-card-hover: 0 14px 34px rgba(45, 32, 18, 0.18), 0 2px 8px rgba(45, 32, 18, 0.12);
+
+  /* Fonts */
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-serif: 'Lora', Georgia, serif;
+  --font-mono: 'Courier Prime', 'Courier New', monospace;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-parchment);
+  background-image:
+    radial-gradient(ellipse at top, rgba(255, 251, 240, 0.65) 0%, transparent 70%),
+    radial-gradient(ellipse at bottom, rgba(180, 150, 105, 0.18) 0%, transparent 70%),
+    repeating-linear-gradient(0deg, rgba(120, 95, 60, 0.018) 0px, rgba(120, 95, 60, 0.018) 1px, transparent 1px, transparent 3px);
+  color: var(--ink-primary);
+  font-family: var(--font-serif);
+  line-height: 1.65;
+  padding: 1.75rem 1.25rem 4rem 1.25rem;
+  min-height: 100vh;
+}
+
+.page-frame {
+  max-width: 1460px;
+  margin: 0 auto;
+  border: 2px solid var(--border-strong);
+  outline: 1px solid var(--border-ink);
+  outline-offset: -6px;
+  background: rgba(250, 245, 232, 0.65);
+  box-shadow: 0 12px 45px rgba(34, 26, 19, 0.14);
+  border-radius: 6px;
+  padding: 2.25rem 2rem 3rem 2rem;
+  position: relative;
+}
+
+@media (max-width: 768px) {
+  body {
+    padding: 0.5rem;
+  }
+  .page-frame {
+    padding: 1.25rem 1rem 2rem 1rem;
+  }
+}
+
+/* ==========================================================================
+   VINTAGE NEWSPAPER / DOSSIER HEADER
+   ========================================================================== */
+
+.vintage-header {
+  text-align: center;
+  border-bottom: 3px double var(--border-strong);
+  padding-bottom: 1.75rem;
+  margin-bottom: 1.85rem;
+  position: relative;
+}
+
+.header-top-ribbon {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid var(--border-strong);
+  border-bottom: 1px solid var(--border-strong);
+  padding: 0.35rem 0.75rem;
+  margin-bottom: 1.25rem;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.ribbon-stamp {
+  color: var(--burgundy-stamp);
+  font-weight: 700;
+}
+
+.header-kicker {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.22em;
+  color: var(--brass-dark);
+  font-weight: 700;
+  margin-bottom: 0.45rem;
+}
+
+.vintage-header h1 {
+  font-family: var(--font-display);
+  font-size: clamp(2.1rem, 4vw, 3.35rem);
+  font-weight: 800;
+  color: var(--ink-primary);
+  letter-spacing: 0.01em;
+  line-height: 1.15;
+  margin-bottom: 0.65rem;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.8);
+}
+
+.vintage-header .subtitle {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.12rem;
+  color: var(--ink-secondary);
+  max-width: 780px;
+  margin: 0 auto;
+}
+
+/* ==========================================================================
+   MAIN NAVIGATION TABS (3-TAB REJTŐ-FIRST HIERARCHY)
+   ========================================================================== */
+
+.dossier-nav {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin: 0 auto 2.25rem auto;
+  flex-wrap: wrap;
+}
+
+.dossier-tab-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  background: var(--card-paper);
+  border: 2px solid var(--border-brass);
+  color: var(--ink-secondary);
+  padding: 0.85rem 1.55rem;
+  border-radius: 6px;
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 3px 8px rgba(45, 32, 18, 0.08);
+  position: relative;
+}
+
+.dossier-tab-btn:hover {
+  background: var(--card-paper-hover);
+  border-color: var(--brass-dark);
+  color: var(--ink-primary);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(45, 32, 18, 0.14);
+}
+
+.dossier-tab-btn.active {
+  background: var(--ink-primary);
+  border-color: var(--ink-primary);
+  color: #faf5e8;
+  box-shadow: 0 6px 18px rgba(34, 26, 19, 0.25);
+}
+
+.dossier-tab-btn.tab-secondary {
+  font-family: var(--font-sans);
+  font-size: 0.92rem;
+  font-weight: 600;
+  border-style: dashed;
+  opacity: 0.88;
+}
+
+.dossier-tab-btn.tab-secondary.active {
+  border-style: solid;
+  background: var(--navy-petrol);
+  border-color: var(--navy-petrol);
+  color: #fff;
+  opacity: 1;
+}
+
+.tab-icon {
+  font-size: 1.25rem;
+}
+
+.tab-count {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  padding: 0.15rem 0.55rem;
+  border-radius: 4px;
+  background: rgba(140, 90, 27, 0.14);
+  color: var(--brass-dark);
+  font-weight: 700;
+}
+
+.dossier-tab-btn.active .tab-count {
+  background: var(--brass-gold);
+  color: #fff;
+}
+
+.tab-panel {
+  display: none;
+}
+
+.tab-panel.active {
+  display: block;
+  animation: dossierFadeIn 0.28s ease-out;
+}
+
+@keyframes dossierFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ==========================================================================
+   VINTAGE FOOTER
+   ========================================================================== */
+
+.vintage-footer {
+  margin-top: 3.5rem;
+  padding-top: 1.5rem;
+  border-top: 3px double var(--border-strong);
+  text-align: center;
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  color: var(--ink-muted);
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
