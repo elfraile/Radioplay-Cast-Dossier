@@ -95,7 +95,7 @@ function setupIntroPopup() {
   function dismissAndEnter() {
     if (!modal.classList.contains("active")) return;
     modal.classList.remove("active");
-    switchTab("rejto");
+    switchTab("intro");
   }
 
   modal.addEventListener("click", dismissAndEnter);
