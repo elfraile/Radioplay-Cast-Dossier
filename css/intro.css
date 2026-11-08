@@ -4,7 +4,7 @@
    ========================================================================== */
 
 .intro-layout {
-  max-width: 1040px;
+  max-width: 1460px;
   margin: 0 auto;
   padding: 10px 0 30px;
 }
@@ -33,12 +33,12 @@
 
 /* Typography for Rendered Markdown */
 .markdown-story h1 {
-  font-family: 'Meddon', cursive;
-  font-size: clamp(28px, 3.5vw, 42px);
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(32px, 4vw, 48px);
   font-weight: normal;
-  letter-spacing: 0.5px;
+  letter-spacing: -1px;
   color: var(--ink);
-  line-height: 1.45;
+  line-height: 1.25;
   margin: 0 0 20px 0;
   border-bottom: 1px solid var(--line);
   padding-bottom: 14px;
