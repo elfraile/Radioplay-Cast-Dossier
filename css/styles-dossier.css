@@ -265,12 +265,13 @@ main {
 }
 
 .char-title-top {
-  font-size: 32px;
-  letter-spacing: -1px;
+  font-family: 'Meddon', cursive;
+  font-size: 30px;
+  letter-spacing: 0.5px;
   margin: 0;
   font-weight: normal;
-  line-height: 1.15;
-  color: var(--ink);
+  line-height: 1.35;
+  color: #631d1d;
   white-space: normal;
 }
 
@@ -373,11 +374,13 @@ main {
 }
 
 h2 {
-  font-size: 34px;
-  letter-spacing: -1px;
+  font-family: 'Meddon', cursive;
+  font-size: 32px;
+  letter-spacing: 0.5px;
   margin: 0 0 9px;
   font-weight: normal;
-  line-height: 1.15;
+  line-height: 1.35;
+  color: #631d1d;
 }
 
 .novel {
