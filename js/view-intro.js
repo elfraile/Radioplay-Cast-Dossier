@@ -32,69 +32,6 @@ window.AurisDossier.renderIntroView = function renderIntroView(container, { intr
         </div>
       </div>
 
-      <div class="lab-showcase-box" id="liveLabSection">
-        <div class="lab-header">
-          <div class="lab-title-group">
-            <h3>🔬 A Módszer a Gyakorlatban: Hogyan lesz a regényszövegből élő figura?</h3>
-            <p>Példa: Piszkos Fred karakterének, hangszínének és portréjának felépítése a regény lapjairól:</p>
-          </div>
-        </div>
-
-        <div class="lab-pipeline-grid">
-          <div class="lab-step-card">
-            <div class="lab-step-num">1. LÉPÉS • AZ IRODALMI NYOMOK</div>
-            <div class="lab-step-title">Mit írt le róla Rejtő a regényben?</div>
-            <p style="font-size:0.92rem;color:var(--ink);line-height:1.6;">${bio}</p>
-            ${evidenceList
-              .map((q) => `<div class="lab-quote-item">${q}</div>`)
-              .join("")}
-          </div>
-
-          <div class="lab-step-card">
-            <div class="lab-step-num">2. LÉPÉS • JELLEM ÉS BESZÉDPROFIL</div>
-            <div class="lab-step-title">A „Rejtői Ellentmondás” és a hangszín</div>
-            <div class="dossier-kv">
-              <span class="detail-label" style="font-weight:bold;">Fő belső ellentmondás:</span>
-              <p style="font-size:0.92rem;color:var(--ink);line-height:1.6;margin-bottom:10px;">${contra}</p>
-            </div>
-            <div class="dossier-kv">
-              <span class="detail-label" style="font-weight:bold;">Beszédmodor és tempó:</span>
-              <p style="font-size:0.92rem;color:var(--ink);line-height:1.6;margin-bottom:10px;">${speech.register || ""} — <em>${speech.syntax_rhythm || ""}</em></p>
-            </div>
-            <div class="dossier-kv">
-              <span class="detail-label" style="font-weight:bold;">Humor és irónia:</span>
-              <p style="font-size:0.92rem;color:var(--ink);line-height:1.6;">${speech.wit_and_sarcasm || ""}</p>
-            </div>
-          </div>
-
-          <div class="lab-step-card">
-            <div class="lab-step-num">3. LÉPÉS • A MEGSZÜLETETT KARAKTER</div>
-            <div class="lab-step-title">${name} arcképe és színpadi jelenete</div>
-            <div class="lab-result-portrait-row">
-              <img src="${imgSrc}" alt="${name}" class="lab-result-img" title="Kattints a nagyításhoz!" id="labPortraitImg">
-              <div style="flex:1;">
-                <div style="font:11px monospace;color:var(--red);font-weight:bold;margin-bottom:4px;letter-spacing:1px;">
-                  ✦ EGYEDI MESTERHANG REKONSTRUKCIÓ
-                </div>
-                <p style="font-size:0.85rem;color:#6b604f;line-height:1.5;margin:0;">
-                  A hangminta és a többi 58 szereplő meghallgatható a teljes dossziéban!
-                </p>
-              </div>
-            </div>
-            ${
-              scriptObj.reference_text
-                ? `<div class="lab-script-box">
-                    <strong style="font:10px monospace;color:var(--red);display:block;margin-bottom:4px;letter-spacing:1px;">
-                      📜 ELHANGZÓ MINI-JELENET:
-                    </strong>
-                    <em>„${scriptObj.reference_text}”</em>
-                  </div>`
-                : ""
-            }
-          </div>
-        </div>
-      </div>
-
       <div class="intro-cta-wrap">
         <button type="button" class="intro-cta-btn" id="openFullDossierBtn">
           <span>📖 BELÉPÉS A TELJES REJTŐ KARAKTERDOSSZIÉBA (59 SZEREPLŐ)</span>
