@@ -47,12 +47,21 @@ body {
   background-image: url('../Design/karakterkartya_hatter.webp'), url('../Design/Karakterkartyaoldal_Hatter.png');
 }
 
+/* Fekete dimm réteg a háttérképekre az olvashatóságért */
+.site-bg::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(14, 11, 8, 0.42);
+  pointer-events: none;
+}
+
 /* Finom pergamen/vászon mikrotextúra a képek felett az egységes vintage hatásért */
 .site-bg::after {
   content: "";
   position: absolute;
   inset: 0;
-  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 160 160' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.7' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath fill='%23503816' opacity='.045' filter='url(%23n)' d='M0 0h160v160H0z'/%3E%3C/svg%3E");
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 160 160' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.7' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath fill='%23000000' opacity='.06' filter='url(%23n)' d='M0 0h160v160H0z'/%3E%3C/svg%3E");
   pointer-events: none;
 }
 
@@ -83,13 +92,19 @@ a {
 }
 
 /* ==========================================================================
-   HEADER & MASTHEAD
+   HEADER & MASTHEAD (Beige translucent card background)
    ========================================================================== */
 
 header {
   max-width: 1460px;
-  margin: auto;
-  padding: 24px 42px 0;
+  margin: 22px auto 26px;
+  padding: 24px 38px 12px;
+  background: rgba(244, 237, 221, 0.92);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid #c6b89b;
+  box-shadow: 2px 4px 0 rgba(185, 167, 134, 0.35), 0 10px 30px rgba(35, 28, 20, 0.14);
+  border-radius: 4px;
 }
 
 .top {
@@ -97,7 +112,7 @@ header {
   align-items: center;
   justify-content: space-between;
   border-bottom: 1px solid var(--ink);
-  padding-bottom: 18px;
+  padding-bottom: 16px;
   font: 11px monospace;
   letter-spacing: 2px;
   flex-wrap: wrap;
@@ -147,7 +162,7 @@ header {
 .mast {
   position: relative;
   text-align: center;
-  padding: 46px 0 34px;
+  padding: 36px 0 26px;
   border-bottom: 4px double var(--ink);
 }
 
@@ -166,19 +181,20 @@ h1 {
   line-height: 1.35;
   margin: 10px 0 16px;
   color: var(--ink);
+  text-shadow: 0 1px 1px rgba(255, 255, 255, 0.6);
 }
 
 .mast p {
   font-style: italic;
   font-size: 18px;
   margin: 0;
-  color: #6b604f;
+  color: #554a3c;
 }
 
 .stamp {
   position: absolute;
   right: 12px;
-  top: 53px;
+  top: 45px;
   transform: rotate(9deg);
   border: 2px solid var(--red);
   padding: 9px 14px;
@@ -194,9 +210,8 @@ h1 {
   gap: 14px;
   justify-content: center;
   align-items: center;
-  border-bottom: 1px solid var(--line);
-  padding: 16px 0;
-  margin-top: 10px;
+  padding: 16px 0 6px;
+  margin-top: 6px;
   font: 12px monospace;
   flex-wrap: wrap;
 }
@@ -264,8 +279,15 @@ h1 {
   display: flex;
   align-items: center;
   gap: 25px;
-  padding: 24px 0 18px;
+  padding: 14px 24px;
+  margin-bottom: 24px;
   font: 12px monospace;
+  background: rgba(244, 237, 221, 0.92);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid #c6b89b;
+  box-shadow: 2px 4px 0 rgba(185, 167, 134, 0.3), 0 8px 20px rgba(35, 28, 20, 0.1);
+  border-radius: 4px;
 }
 
 .tabs {
@@ -729,15 +751,20 @@ details li {
    ========================================================================== */
 
 footer {
-  max-width: 1376px;
-  margin: 0 auto 30px;
+  max-width: 1460px;
+  margin: 30px auto 30px;
   display: flex;
   justify-content: space-between;
-  border-top: 3px double #9c8b6e;
-  padding: 20px 0;
+  border: 1px solid #c6b89b;
+  background: rgba(244, 237, 221, 0.90);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  box-shadow: 2px 4px 0 rgba(185, 167, 134, 0.25);
+  border-radius: 4px;
+  padding: 16px 28px;
   font: 10px monospace;
   letter-spacing: 1px;
-  color: #7c6e57;
+  color: #695e4e;
   flex-wrap: wrap;
   gap: 12px;
 }
