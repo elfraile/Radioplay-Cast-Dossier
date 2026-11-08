@@ -112,12 +112,14 @@ h1 {
 /* Navigation Tabs (Intro / Rejtő / Stúdió) */
 .main-nav-strip {
   display: flex;
-  gap: 12px;
+  gap: 14px;
   justify-content: center;
+  align-items: center;
   border-bottom: 1px solid var(--line);
   padding: 16px 0;
   margin-top: 10px;
   font: 12px monospace;
+  flex-wrap: wrap;
 }
 
 .main-nav-btn {
@@ -128,7 +130,10 @@ h1 {
   letter-spacing: 1.5px;
   text-transform: uppercase;
   border-radius: 4px;
-  transition: all 0.2s;
+  transition: all 0.2s ease;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 12px;
 }
 
 .main-nav-btn:hover {
@@ -141,6 +146,35 @@ h1 {
   border-color: var(--red);
   background: rgba(255, 255, 255, 0.65);
   font-weight: bold;
+}
+
+/* Kiemelt fő gomb: Rejtő Karakterdosszié */
+.main-nav-btn[data-tab="rejto"] {
+  font-size: 14.5px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  padding: 12px 24px;
+  color: var(--red);
+  background: rgba(184, 51, 42, 0.08);
+  border: 2px solid var(--red);
+  box-shadow: 0 3px 10px rgba(184, 51, 42, 0.15);
+  position: relative;
+}
+
+.main-nav-btn[data-tab="rejto"]:hover {
+  background: rgba(184, 51, 42, 0.16);
+  color: #8c1d18;
+  border-color: #8c1d18;
+  box-shadow: 0 4px 14px rgba(184, 51, 42, 0.25);
+  transform: translateY(-1px);
+}
+
+.main-nav-btn[data-tab="rejto"].active {
+  background: var(--red);
+  color: #fff9f0;
+  border-color: #7d1c17;
+  box-shadow: 0 4px 16px rgba(184, 51, 42, 0.35);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
 }
 
 /* ==========================================================================
