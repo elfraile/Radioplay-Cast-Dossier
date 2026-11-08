@@ -158,6 +158,8 @@ const TAB_HEADER_DATA = {
 };
 
 function switchTab(tabId) {
+  document.body.dataset.activeTab = tabId;
+
   document.querySelectorAll(".main-nav-btn").forEach((btn) => {
     btn.classList.toggle("active", btn.dataset.tab === tabId);
   });
@@ -189,6 +191,7 @@ function switchTab(tabId) {
 }
 
 async function initApp() {
+  document.body.dataset.activeTab = "intro";
   setupSingleAudioPlayback();
   const { openModal } = setupModal();
   const { openIntroPopup } = setupIntroPopup();

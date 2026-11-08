@@ -18,9 +18,56 @@
 body {
   margin: 0;
   color: var(--ink);
-  background: #e7ddc7;
+  background-color: #d6c6a7;
   font-family: Georgia, 'Times New Roman', serif;
-  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 160 160' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.7' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath fill='%23725832' opacity='.055' filter='url(%23n)' d='M0 0h160v160H0z'/%3E%3C/svg%3E");
+  min-height: 100vh;
+  position: relative;
+}
+
+/* Atmospheric Page Background Layers (Főoldal & Karakterkártyák) */
+.site-bg {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: -10;
+  background-position: center top;
+  background-size: cover;
+  background-repeat: no-repeat;
+  opacity: 0;
+  transition: opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+  pointer-events: none;
+}
+
+.site-bg-intro {
+  background-image: url('../Design/fooldal_hatter.webp'), url('../Design/Fooldal_Hatter.png');
+}
+
+.site-bg-rejto {
+  background-image: url('../Design/karakterkartya_hatter.webp'), url('../Design/Karakterkartyaoldal_Hatter.png');
+}
+
+/* Finom pergamen/vászon mikrotextúra a képek felett az egységes vintage hatásért */
+.site-bg::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 160 160' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.7' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath fill='%23503816' opacity='.045' filter='url(%23n)' d='M0 0h160v160H0z'/%3E%3C/svg%3E");
+  pointer-events: none;
+}
+
+/* Fül-alapú háttér láthatóság (Főoldal vs Karakterkártyák) */
+body[data-active-tab="intro"] .site-bg-intro,
+body:not([data-active-tab]) .site-bg-intro {
+  opacity: 1;
+}
+
+body[data-active-tab="rejto"] .site-bg-rejto {
+  opacity: 1;
+}
+
+body[data-active-tab="studio"] .site-bg-rejto {
+  opacity: 0.9;
 }
 
 button, input, select {
