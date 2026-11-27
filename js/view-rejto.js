@@ -131,6 +131,13 @@ window.AurisDossier.renderRejtoDossierView = function renderRejtoDossierView(con
       </select>
     </div>
 
+    <div class="rejto-cover-banner" id="rejtoCoverBanner" role="button" tabindex="0" title="Kattints a teljes illusztráció megtekintéséhez!">
+      <div class="rejto-cover-overlay">
+        <span class="rejto-cover-tag">✦ FEDÉLZETI ÉLETKÉP · A NAGY KIKÖTŐI TÁRSASÁG ✦</span>
+        <span class="rejto-cover-zoom">NAGYÍTÁS ↗</span>
+      </div>
+    </div>
+
     <div class="indexline">
       <span id="rejtoDossierCountText">00 MEGNYITOTT DOSSZIÉ</span>
       <span>REJTŐ JENŐ SZEREPLŐARCHÍVUM</span>
@@ -144,6 +151,22 @@ window.AurisDossier.renderRejtoDossierView = function renderRejtoDossierView(con
   const searchInput = container.querySelector("#rejtoSearchInput");
   const bookSelect = container.querySelector("#rejtoBookSelect");
   const roleButtons = container.querySelectorAll("#rejtoRoleTabs button");
+  const coverBanner = container.querySelector("#rejtoCoverBanner");
+
+  if (coverBanner && onOpenModal) {
+    const openCover = () => onOpenModal(
+      "Design/Cover RJ-PF1-5.png",
+      "Fedélzeti életkép — Rejtő Jenő szereplői",
+      "Illusztráció a Piszkos Fred, a kapitány és a tengeri kalandok világából."
+    );
+    coverBanner.addEventListener("click", openCover);
+    coverBanner.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        openCover();
+      }
+    });
+  }
 
   let activeRole = "all";
   let activeBook = "all";
