@@ -133,9 +133,18 @@ window.AurisDossier.renderRejtoDossierView = function renderRejtoDossierView(con
 
     <div class="rejto-cover-banner" id="rejtoCoverBanner" role="button" tabindex="0" title="Kattints a teljes illusztráció megtekintéséhez!">
       <div class="rejto-cover-overlay">
-        <span class="rejto-cover-tag">✦ FEDÉLZETI ÉLETKÉP · A NAGY KIKÖTŐI TÁRSASÁG ✦</span>
+        <div class="rejto-cover-left">
+          <button type="button" class="rejto-cover-play" id="rejtoCoverPlayBtn" aria-label="Rejtő Jenő - Piszkos Fred, a kapitány - 1 fejezet lejátszása" title="Lejátszás / Szünet">
+            ▶
+          </button>
+          <div class="rejto-cover-titles">
+            <span class="rejto-cover-tag">✦ HANGOSKÖNYV ÍZELÍTŐ</span>
+            <span class="rejto-cover-title">Rejtő Jenő - Piszkos Fred, a kapitány - 1 fejezet</span>
+          </div>
+        </div>
         <span class="rejto-cover-zoom">NAGYÍTÁS ↗</span>
       </div>
+      <audio id="rejtoCoverAudio" src="Design/Piszkos_Fred_a_kapitány_SHORT_MIXED_FINAL.mp3" preload="none" style="display:none;"></audio>
     </div>
 
     <div class="indexline">
@@ -152,6 +161,37 @@ window.AurisDossier.renderRejtoDossierView = function renderRejtoDossierView(con
   const bookSelect = container.querySelector("#rejtoBookSelect");
   const roleButtons = container.querySelectorAll("#rejtoRoleTabs button");
   const coverBanner = container.querySelector("#rejtoCoverBanner");
+  const coverPlayBtn = container.querySelector("#rejtoCoverPlayBtn");
+  const coverAudio = container.querySelector("#rejtoCoverAudio");
+
+  if (coverPlayBtn && coverAudio) {
+    coverPlayBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      if (coverAudio.paused) {
+        document.querySelectorAll("audio").forEach((other) => {
+          if (other !== coverAudio && !other.paused) other.pause();
+        });
+        coverAudio.play().catch(() => {});
+      } else {
+        coverAudio.pause();
+      }
+    });
+
+    coverAudio.addEventListener("play", () => {
+      coverPlayBtn.textContent = "❚❚";
+      coverPlayBtn.classList.add("playing");
+    });
+
+    coverAudio.addEventListener("pause", () => {
+      coverPlayBtn.textContent = "▶";
+      coverPlayBtn.classList.remove("playing");
+    });
+
+    coverAudio.addEventListener("ended", () => {
+      coverPlayBtn.textContent = "▶";
+      coverPlayBtn.classList.remove("playing");
+    });
+  }
 
   if (coverBanner && onOpenModal) {
     const openCover = () => onOpenModal(

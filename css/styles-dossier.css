@@ -379,20 +379,74 @@ main {
 
 .rejto-cover-overlay {
   width: 100%;
-  padding: 26px 22px 12px;
-  background: linear-gradient(to top, rgba(24, 18, 12, 0.72) 0%, rgba(24, 18, 12, 0.25) 55%, transparent 100%);
+  padding: 36px 24px 16px;
+  background: linear-gradient(to top, rgba(20, 14, 9, 0.84) 0%, rgba(20, 14, 9, 0.36) 60%, transparent 100%);
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 12px;
+  gap: 16px;
+}
+
+.rejto-cover-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-width: 0;
+}
+
+.rejto-cover-play {
+  width: 58px;
+  height: 58px;
+  flex: 0 0 58px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(244, 237, 221, 0.85);
+  background: rgba(20, 14, 9, 0.55);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  color: #f4eddd;
+  font-size: 20px;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.18s ease, background 0.18s ease, border-color 0.18s ease;
+  padding-left: 3px;
+}
+
+.rejto-cover-play:hover {
+  transform: scale(1.06);
+  background: rgba(128, 59, 48, 0.85);
+  border-color: #fff;
+}
+
+.rejto-cover-play.playing {
+  padding-left: 0;
+  background: var(--red);
+  border-color: #fff;
+}
+
+.rejto-cover-titles {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
 }
 
 .rejto-cover-tag {
-  font: 11px monospace;
+  font: 10px monospace;
   letter-spacing: 2px;
-  color: #f4eddd;
+  color: rgba(244, 237, 221, 0.78);
   text-transform: uppercase;
   text-shadow: 0 1px 3px rgba(0, 0, 0, 0.75);
+}
+
+.rejto-cover-title {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(16px, 1.8vw, 22px);
+  color: #f4eddd;
+  letter-spacing: 0.2px;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.85);
 }
 
 .rejto-cover-zoom {
