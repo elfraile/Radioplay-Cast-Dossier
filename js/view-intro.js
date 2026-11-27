@@ -87,8 +87,8 @@ window.AurisDossier.renderIntroView = function renderIntroView(container, { intr
           </div>
 
           <div class="lab-step-card">
-            <div class="lab-step-num">2. LÉPÉS • JELLEM ÉS BESZÉDPROFIL</div>
-            <div class="lab-step-title">A „Rejtői Ellentmondás” és a hangszín</div>
+            <div class="lab-step-num">2. LÉPÉS • SZEMÉLYISÉG ÉS HANGKARAKTER</div>
+            <div class="lab-step-title">A jellemből születő beszédstílus</div>
             <div class="dossier-kv">
               <span class="detail-label" style="font-weight:bold;font-size:11px;">Fő belső ellentmondás:</span>
               <p style="font-size:15px;color:var(--ink);line-height:1.6;margin-bottom:12px;">${contra}</p>

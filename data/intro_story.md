@@ -19,29 +19,30 @@ Eszel zárom soraimat, jó szórakozást kívánva alanti tisztelettel:
 
 ## Hogyan „nyomozza ki” a rendszer egy szereplő igazi hangját és arcát?
 
-Ahelyett, hogy találomra osztanánk ki a szerepeket, egy többlépcsős **irodalmi és lélektani elemző rendszert** építettünk, amely szóról szóra végigolvassa a regényeket, és pontosan úgy rakja össze a karaktert, ahogyan egy gondos színházi rendező vagy portrérajzoló tenné.
+Ahelyett, hogy találomra osztanánk ki a szerepeket, egy többlépcsős **irodalmi és lélektani elemző rendszert** építettünk. Ez szóról szóra végigolvassa a regényeket, és pontosan úgy rakja össze a figurákat, ahogyan egy gondos színházi rendező és egy portrérajzoló tenné.
 
-### 1. Az Irodalmi Nyomozás — Mit írt le Rejtő?
-A rendszer először összegyűjt minden apró szöveges bizonyítékot a regényekből. Nemcsak azt nézi meg, mit mond az illető, hanem azt is, hogyan néz ki, hány éves, milyen a testalkata, milyen ruhát visel, és hogyan mozog a kocsmai verekedésben vagy a hajóhídon.
-* **Testalkat és kor:** Egy viharvert, köpcös vén tengerész mellkasa másképp rezonál, mint egy nyurga, ideges hivatalnoké vagy egy huszonnégy éves, bivalyerős matrózé.
-* **Árulkodó kellékek:** A rendszer észreveszi a gombhíjas sárga kabátot, a nyakban lógó *lorgnont* (nyeles pápaszemet), a füstölgő pipát vagy a mezítlábra húzott fapapucsot.
+### 1. Az Irodalmi Nyomozás — Mit rejtett el Rejtő a sorok között?
+A rendszer először összegyűjt minden apró szöveges bizonyítékot a három regényből. Nemcsak azt nézi meg, mit mond az illető, hanem azt is, hogyan reagál szorult helyzetben, milyen igékkel írja le Rejtő a megszólalásait (*dünnyögte*, *hebegte*, *mordult*, *sziszegte*), és milyen árulkodó részletek villannak fel a külsejéről.
+* **Viselkedés és észjárás:** Más tempóban jár az esze egy dörzsölt, mindenen átlátó öreg tengerésznek, egy gyermeki szívvel hadakozó óriásnak, vagy egy szalonetikettről álmodozó kikötői bunyósnak.
+* **Árulkodó kellékek a rajzhoz:** A nyomozás begyűjti a gombhíjas sárga kabátot, a nyakban lógó *lorgnont* (nyeles pápaszemet), a füstölgő pipát vagy a mezítlábra húzott fapapucsot is — ezekből később a portrérajz táplálkozik.
 
-### 2. A „Rejtői Ellentmondás” Megfejtése — A maszk és a valóság
-Rejtő Jenő világában szinte senki sem az, aminek látszik. A humor és a karakterek mélysége mindig egy **fő belső ellentmondásból** fakad:
+### 2. A Nagy Felismerés — Nem a test beszél, hanem a személyiség!
+A kísérletezés közben jöttünk rá a legfontosabb titokra: **a hang nem a testméretekből vagy az életkor számadataiból születik, hanem a jellemből és a gondolkodásmódból.** Hiába próbáltuk eleinte „mérnöki módon”, mellkasméret és hangszalag-leírások alapján kikeverni a hangokat — ettől csak merev, lélektelen bemondóhangok születtek.
+
+A valódi, élő beszédhangot a **személyiség és a belső ellentmondás** hozza létre. Rejtő világában szinte senki sem az, aminek látszik, és a humor mindig ebből a kettősségből fakad:
 * Egy kikötői bunyós, aki szentül hiszi, hogy a jobbhorog a legfelsőbb szalonetikett része (*Fülig Jimmy*).
-* Egy életveszélyes, számító vén kalóz, aki közben tyúkszemirtóként és sértődött atyai jótevőként tetszeleg (*Piszkos Fred*).
-* Egy szélhámos alvilági közvetítő, aki cilinderben és frakkban hajbókol, miközben alul mezítláb csoszog (*Buzgó Mócsing*).
+* Egy álnokul unott, mogorva vén csirkefogó, aki közben tűéles ésszel mozgat királyokat és admirálisokat (*Piszkos Fred*).
+* Egy báltermi modorban hajbókoló, cilinderes szélhámos, aki közben mezítláb csoszog az alvilágban (*Buzgó Mócsing*).
 
-A profilozó külön feltárja ezt a kettősséget, hiszen **ebből születik a beszédstílus**: a hirtelen váltások a mézesmázos udvariasság és a nyers kikötői felcsattanás között.
+Amikor a rendszer ezt a lelki alkatot, a figura **nyugalmi alapállását** és a **nyomás alatti kitöréseit** (például amikor hirtelen elszakad nála a cérna, vagy épp gúnyos fölénnyel elmosolyodik) ragadja meg, a hangszín magától életre kel — még egy apró, emberi beszédhibával vagy sajátos modorossággal együtt, hogy sose legyen gépies.
 
-### 3. Testalkatból és Jellemből — Valódi Hangszál
-Miután a rendszer megértette a szereplő korát, fizikikumát és vérmérsékletét, lefordítja azt **akusztikai tulajdonságokra**:
-* **Hangfekvés és rezonancia:** Milyen mély a hangja, mennyire telt a mellkasi zengése, van-e benne rekedtség, érdesség vagy éppen kenetteljes simaság?
-* **Beszédtempó és ritmus:** Pergő nyelvű, rögtönző szélhámosról van szó, vagy lassú, kimért, fenyegetően nyugodt parancsnokról?
-* **Színészi játék (nem gépies felolvasás):** A hanggenerátor nem egyszerű szöveget kap, hanem valódi rendezői utasításokat – mikor beszéljen száraz iróniával, hol vegyen levegőt, mikor suttogjon bizalmasan, és mikor csattanjon fel teljes erőből.
+### 3. A Próba-jelenet — Amikor a karakter saját hangján szólal meg
+Hiába jó a hangkarakter, ha száraz mondatokat vagy a regényből találomra összeollózott idézeteket adunk a szájába — attól csak darabos felolvasást kapunk. Ezért minden kiemelt szereplőhöz a saját szókincséből, szavajárásaiból és ritmusából **egyetlen összefüggő, rövid drámai kisjelenetet** írtunk.
+
+Ebben a húsz-huszonöt másodperces próbafelvételben a figura bejárja a teljes érzelmi ívét: nyugodt, hétköznapi alapból indul, majd gyanakodva kérdez, feszültségbe kerül, és egyetlen éles csúcsponton megmutatja az igazi természetét — pont úgy, mint egy színházi meghallgatáson.
 
 ### 4. A Korcsmáros-örökség Tisztelete — A Portrék Megszületése
-A hang mellé arc is jár. A szövegből kinyert külső jegyek (arcforma, orr, tekintet, öltözék, testtartás) alapján a képi profilozó az **1930-as évek klasszikus kalandregény-illusztrációinak és a legendás magyar képregényrajzolói hagyománynak** a stílusában készíti el a szereplők műtermi dosszié-portréját: meleg, öregített papíron, karakteres tusvonalakkal és finom akvarell színezéssel.
+Míg a hangot a lélek és a személyiség formálja, addig az archoz a regényekből kinyert külső jegyek (arcforma, tekintet, öltözék, testtartás) adnak alapot. Ezek alapján a képi profilozó az **1930-as évek klasszikus kalandregény-illusztrációinak és a legendás magyar képregényrajzolói hagyománynak** a stílusában készíti el a szereplők műtermi dosszié-portréját: meleg, öregített papíron, karakteres tusvonalakkal és finom akvarell színezéssel.
 
 ---
 
