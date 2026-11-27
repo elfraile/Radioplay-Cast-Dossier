@@ -106,7 +106,7 @@ window.AurisDossier.renderStudioActorsView = function renderStudioActorsView(con
 
           <div class="player">
             <button type="button" class="play" aria-label="${escapeHtml(a.name)} hangminta">
-              ▷
+              ${window.AurisDossier.ICONS.play}
             </button>
             <div class="wave" aria-hidden="true">
               ${buildWaveformBars()}
@@ -197,19 +197,19 @@ window.AurisDossier.renderStudioActorsView = function renderStudioActorsView(con
       });
 
       audio.addEventListener("play", () => {
-        playBtn.textContent = "❚❚";
+        playBtn.innerHTML = window.AurisDossier.ICONS.pause;
         playBtn.classList.add("playing");
         wave.classList.add("active");
       });
 
       audio.addEventListener("pause", () => {
-        playBtn.textContent = "▷";
+        playBtn.innerHTML = window.AurisDossier.ICONS.play;
         playBtn.classList.remove("playing");
         wave.classList.remove("active");
       });
 
       audio.addEventListener("ended", () => {
-        playBtn.textContent = "▷";
+        playBtn.innerHTML = window.AurisDossier.ICONS.play;
         playBtn.classList.remove("playing");
         wave.classList.remove("active");
       });

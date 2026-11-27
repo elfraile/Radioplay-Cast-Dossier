@@ -404,14 +404,21 @@ main {
   backdrop-filter: blur(6px);
   -webkit-backdrop-filter: blur(6px);
   color: #f4eddd;
-  font-size: 20px;
-  line-height: 1;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   cursor: pointer;
   transition: transform 0.18s ease, background 0.18s ease, border-color 0.18s ease;
-  padding-left: 3px;
+}
+
+.rejto-cover-play svg {
+  width: 22px;
+  height: 22px;
+  transform: translateX(1.5px);
+}
+
+.rejto-cover-play.playing svg {
+  transform: none;
 }
 
 .rejto-cover-play:hover {
@@ -421,7 +428,6 @@ main {
 }
 
 .rejto-cover-play.playing {
-  padding-left: 0;
   background: var(--red);
   border-color: #fff;
 }
@@ -429,8 +435,69 @@ main {
 .rejto-cover-titles {
   display: flex;
   flex-direction: column;
-  gap: 3px;
+  gap: 4px;
   min-width: 0;
+  flex: 1 1 auto;
+}
+
+.rejto-cover-seek-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 4px;
+  max-width: 420px;
+}
+
+.rejto-cover-seek {
+  -webkit-appearance: none;
+  appearance: none;
+  flex: 1 1 auto;
+  height: 3px;
+  border-radius: 2px;
+  background: linear-gradient(
+    to right,
+    #f4eddd 0%,
+    #f4eddd var(--seek-pct, 0%),
+    rgba(244, 237, 221, 0.28) var(--seek-pct, 0%),
+    rgba(244, 237, 221, 0.28) 100%
+  );
+  outline: none;
+  cursor: pointer;
+}
+
+.rejto-cover-seek::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: #f4eddd;
+  border: 1.5px solid rgba(20, 14, 9, 0.65);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.5);
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+.rejto-cover-seek::-webkit-slider-thumb:hover {
+  transform: scale(1.25);
+}
+
+.rejto-cover-seek::-moz-range-thumb {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: #f4eddd;
+  border: 1.5px solid rgba(20, 14, 9, 0.65);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.5);
+  cursor: pointer;
+}
+
+.rejto-cover-time {
+  font: 10.5px monospace;
+  letter-spacing: 0.5px;
+  color: rgba(244, 237, 221, 0.85);
+  white-space: nowrap;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.75);
 }
 
 .rejto-cover-tag {
@@ -688,13 +755,22 @@ h2 {
   width: 36px;
   height: 36px;
   color: var(--red);
-  font-size: 14px;
   display: flex;
   align-items: center;
   justify-content: center;
-  padding-left: 2px;
   transition: all 0.2s;
   flex-shrink: 0;
+  cursor: pointer;
+}
+
+.play svg {
+  width: 14px;
+  height: 14px;
+  transform: translateX(1px);
+}
+
+.play.playing svg {
+  transform: none;
 }
 
 .play:hover {

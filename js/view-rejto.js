@@ -135,16 +135,20 @@ window.AurisDossier.renderRejtoDossierView = function renderRejtoDossierView(con
       <div class="rejto-cover-overlay">
         <div class="rejto-cover-left">
           <button type="button" class="rejto-cover-play" id="rejtoCoverPlayBtn" aria-label="Rejtő Jenő - Piszkos Fred, a kapitány - 1 fejezet lejátszása" title="Lejátszás / Szünet">
-            ▶
+            ${window.AurisDossier.ICONS.play}
           </button>
           <div class="rejto-cover-titles">
             <span class="rejto-cover-tag">✦ HANGOSKÖNYV ÍZELÍTŐ</span>
             <span class="rejto-cover-title">Rejtő Jenő - Piszkos Fred, a kapitány - 1 fejezet</span>
+            <div class="rejto-cover-seek-row" id="rejtoCoverSeekRow">
+              <input type="range" class="rejto-cover-seek" id="rejtoCoverSeek" min="0" max="100" value="0" step="0.1" aria-label="Lejátszás pozíciója">
+              <span class="rejto-cover-time" id="rejtoCoverTime">0:00 / —:—</span>
+            </div>
           </div>
         </div>
         <span class="rejto-cover-zoom">NAGYÍTÁS ↗</span>
       </div>
-      <audio id="rejtoCoverAudio" src="Design/Piszkos_Fred_a_kapitány_SHORT_MIXED_FINAL.mp3" preload="none" style="display:none;"></audio>
+      <audio id="rejtoCoverAudio" src="Design/Piszkos_Fred_a_kapitány_SHORT_MIXED_FINAL.mp3" preload="metadata" style="display:none;"></audio>
     </div>
 
     <div class="indexline">
@@ -163,8 +167,65 @@ window.AurisDossier.renderRejtoDossierView = function renderRejtoDossierView(con
   const coverBanner = container.querySelector("#rejtoCoverBanner");
   const coverPlayBtn = container.querySelector("#rejtoCoverPlayBtn");
   const coverAudio = container.querySelector("#rejtoCoverAudio");
+  const coverSeekRow = container.querySelector("#rejtoCoverSeekRow");
+  const coverSeek = container.querySelector("#rejtoCoverSeek");
+  const coverTime = container.querySelector("#rejtoCoverTime");
+  const icons = window.AurisDossier.ICONS;
+
+  function fmtSec(sec) {
+    if (!sec || isNaN(sec)) return "0:00";
+    const m = Math.floor(sec / 60);
+    const s = Math.floor(sec % 60);
+    return `${m}:${String(s).padStart(2, "0")}`;
+  }
 
   if (coverPlayBtn && coverAudio) {
+    let isSeeking = false;
+
+    const updateCoverUi = () => {
+      const dur = coverAudio.duration && !isNaN(coverAudio.duration) ? coverAudio.duration : 0;
+      const cur = coverAudio.currentTime || 0;
+      if (!isSeeking && coverSeek) {
+        const pct = dur > 0 ? (cur / dur) * 100 : 0;
+        coverSeek.value = pct;
+        coverSeek.style.setProperty("--seek-pct", `${pct}%`);
+      }
+      if (coverTime) {
+        coverTime.textContent = `${fmtSec(cur)} / ${dur > 0 ? fmtSec(dur) : "—:—"}`;
+      }
+    };
+
+    coverAudio.addEventListener("loadedmetadata", updateCoverUi);
+    coverAudio.addEventListener("timeupdate", updateCoverUi);
+
+    if (coverSeekRow) {
+      ["click", "mousedown", "touchstart"].forEach((evt) => {
+        coverSeekRow.addEventListener(evt, (e) => e.stopPropagation());
+      });
+    }
+
+    if (coverSeek) {
+      coverSeek.addEventListener("input", (e) => {
+        e.stopPropagation();
+        isSeeking = true;
+        const pct = parseFloat(coverSeek.value) || 0;
+        coverSeek.style.setProperty("--seek-pct", `${pct}%`);
+        if (coverAudio.duration && !isNaN(coverAudio.duration)) {
+          const target = (pct / 100) * coverAudio.duration;
+          if (coverTime) coverTime.textContent = `${fmtSec(target)} / ${fmtSec(coverAudio.duration)}`;
+        }
+      });
+
+      coverSeek.addEventListener("change", (e) => {
+        e.stopPropagation();
+        const pct = parseFloat(coverSeek.value) || 0;
+        if (coverAudio.duration && !isNaN(coverAudio.duration)) {
+          coverAudio.currentTime = (pct / 100) * coverAudio.duration;
+        }
+        isSeeking = false;
+      });
+    }
+
     coverPlayBtn.addEventListener("click", (e) => {
       e.stopPropagation();
       if (coverAudio.paused) {
@@ -178,18 +239,19 @@ window.AurisDossier.renderRejtoDossierView = function renderRejtoDossierView(con
     });
 
     coverAudio.addEventListener("play", () => {
-      coverPlayBtn.textContent = "❚❚";
+      coverPlayBtn.innerHTML = icons.pause;
       coverPlayBtn.classList.add("playing");
     });
 
     coverAudio.addEventListener("pause", () => {
-      coverPlayBtn.textContent = "▶";
+      coverPlayBtn.innerHTML = icons.play;
       coverPlayBtn.classList.remove("playing");
     });
 
     coverAudio.addEventListener("ended", () => {
-      coverPlayBtn.textContent = "▶";
+      coverPlayBtn.innerHTML = icons.play;
       coverPlayBtn.classList.remove("playing");
+      updateCoverUi();
     });
   }
 
@@ -298,7 +360,7 @@ window.AurisDossier.renderRejtoDossierView = function renderRejtoDossierView(con
 
           <div class="player">
             <button type="button" class="play ${hasAudio ? "" : "disabled"}" aria-label="${escapeHtml(p.canonical_name)} hangminta" ${hasAudio ? "" : 'aria-disabled="true"'}>
-              ▷
+              ${window.AurisDossier.ICONS.play}
             </button>
             <div class="wave" aria-hidden="true">
               ${buildWaveformBars()}
@@ -423,19 +485,19 @@ window.AurisDossier.renderRejtoDossierView = function renderRejtoDossierView(con
       });
 
       audio.addEventListener("play", () => {
-        playBtn.textContent = "❚❚";
+        playBtn.innerHTML = icons.pause;
         playBtn.classList.add("playing");
         wave.classList.add("active");
       });
 
       audio.addEventListener("pause", () => {
-        playBtn.textContent = "▷";
+        playBtn.innerHTML = icons.play;
         playBtn.classList.remove("playing");
         wave.classList.remove("active");
       });
 
       audio.addEventListener("ended", () => {
-        playBtn.textContent = "▷";
+        playBtn.innerHTML = icons.play;
         playBtn.classList.remove("playing");
         wave.classList.remove("active");
         updateDuration();

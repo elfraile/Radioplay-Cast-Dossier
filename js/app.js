@@ -6,6 +6,11 @@
 
 window.AurisDossier = window.AurisDossier || {};
 
+window.AurisDossier.ICONS = {
+  play: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.25v13.5L19 12 8 5.25z"/></svg>',
+  pause: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1.2"/><rect x="14" y="5" width="4" height="14" rx="1.2"/></svg>',
+};
+
 async function loadAllData() {
   const { parseCastRegistryMarkdown } = window.AurisDossier;
 
