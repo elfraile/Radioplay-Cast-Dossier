@@ -1,30 +1,22 @@
-======================================================================
-   08. A BUNKÓ - HANG PROFIL (V23_REJTO_AZ_ELVESZETT_CIRKALO)
-======================================================================
+==================================================
+   REJTŐ JENŐ 3 KÖNYV - V39 VOICE DESIGN PREVIEW
+   24 kHz 16-bit Mono RIFF WAV (eleven_ttv_v3)
+==================================================
 
-Karakter: 08. A Bunkó
-Regény: 01028 Az elveszett cirkáló
-Nem: Férfi
-Kategória: Tier 1 Kiemelt Szereplő
-Szerep: A harmadik Gyóntató / Kikötői óriás
-Demográfia: Male, Adult (42-46 years old)
+Azonosító: V39_23_A_BUNKO
+Karakter neve: A Bunkó
+Demográfia: male, 42-46 éves felnőtt
 
-Voice Description:
-Native Hungarian male voice, mid-forties. Deep, cavernous bass-baritone with heavy chest resonance, thick subharmonic rumble, and blunt, deliberate articulation. Glides from a low, gravelly, monosyllabic drone into sudden terrifying, booming physical weight and blunt, earth-shaking volume peaks. Pristine dry studio vocal capture, intimate close-mic presence, zero bleed.
+Akusztikai Profil (V33 Voice Description):
+Native Hungarian. Mid-40s male, a towering, broad-shouldered giant seemingly slow to stir yet built for explosive force, with a compact mind sizing up trouble first. Deep, chest-grounded bass with thick, booming resonance, slightly smudged onsets from brief pre-speech hesitation, and clear, intelligible words. Wide dynamic range with reactive, punchy weight, breaking from phlegmatic loyalty into thunderous command under pressure. Direct close-mic dry studio presence, zero reverb.
 
-Tervezési Indoklás (OpenAI gpt-5.4 / Anthropic Sonnet):
-A Bunkó akusztikai ereje a nehéz, lassú fizikai dominanciában rejlik: a tompa, lomha tőmondatokból hirtelen zúdul át a brutális, dörmögő hangerőcsúcsba, ami azonnali tekintélyt parancsol.
+Preview Szöveg (V33 Audio-Tagelt):
+[steady] Én ma itt maradok, amíg Fred rá nem néz arra a páncélosra. [amused] Hm... szerencsétlen figura, de az ember mégis megsajnálja. [indignant] Hová megyünk innen, ha ezután ő sem mer ideállni? [inhales] [urgent] Nekem mindegy, de negyvenkét állomásról ugyanaz jött: a RADZEERT első szóra meg kell állítani! [commanding] Szólj neki rendesen, mert nem fecsegek, csak tudni akarom, kire várunk még.
 
-Transzkripció (Audio Tagekkel):
-[matter-of-fact] – Helytelen álláspont – jegyezte meg a Bunkó lomhán a pultnak dőlve. [breath] [somber] – A Hóhérok sokan vannak, de a sodronykötelem vasnehezéke mégiscsak nehezebb! [tense] – Minek vitatkoztok ilyen hevesen ezért a nyeszlett alakért? [commanding] – ÁLLJATOK FÉLRE AZONNAL, vagy mindenkinek betöröm a koponyáját!
-
-Generált Variációk:
-(ElevenLabs V3 szintézis előtt - jóváhagyásra vár)
-
-Kiválasztott Variáció: Var 1
-ElevenLabs Voice ID: zzoNTDKxJklc1GNrOYzO
-Státusz: APPROVED_MASTER
-
+Tiszta Referencia:
+Én ma itt maradok, amíg Fred rá nem néz arra a páncélosra. Hm... szerencsétlen figura, de az ember mégis megsajnálja. Hová megyünk innen, ha ezután ő sem mer ideállni? Nekem mindegy, de negyvenkét állomásról ugyanaz jött: a RADZEERT első szóra meg kell állítani! Szólj neki rendesen, mert nem fecsegek, csak tudni akarom, kire várunk még.
+Kiválasztott variáció: V3_PREVIEW_VAR3
+ElevenLabs Voice ID: U0DWvgFiXJjAGl0gcaT0
 
 ==================================================
    NARRATÍV LORE & KARAKTER-DINAMIKA (Rejtő Archívum)

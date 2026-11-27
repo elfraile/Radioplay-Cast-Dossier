@@ -1,35 +1,22 @@
 ==================================================
-   REJTŐ JENŐ - PISZKOS FRED, A KAPITÁNY
-   VÉGLEGES KARAKTER MESTERHANG (ElevenLabs v4 TTS)
-   24 kHz 16-bit Mono RIFF WAV
+   REJTŐ JENŐ 3 KÖNYV - V39 VOICE DESIGN PREVIEW
+   24 kHz 16-bit Mono RIFF WAV (eleven_ttv_v3)
 ==================================================
 
-Azonosító: V21_10_SIR_EGMONT
+Azonosító: V39_15_SIR_EGMONT
 Karakter neve: Sir Egmont
-Szerepkör / Funkció: Noble / Political Figure
-Neme: Male
-Korcsoport: Middle-aged
-Státusz: APPROVED_MASTER (ElevenLabs v4 TTS Mesterhang)
-Kiválasztott variáció: Var 1
-ElevenLabs Voice ID: dTbHgvjB3360o5s4CXMn
+Demográfia: male, older adult
 
-ElevenLabs Voice Settings:
-- Modell: eleven_v4
-- Stability: 0.4
-- Similarity Boost: 0.85
-- Style: 0.25
-- Use Speaker Boost: True
-- Speed: 1.0
+Akusztikai Profil (V33 Voice Description):
+Native Hungarian. Older adult male, 50s to 60s, a tall, greying patrician dignitary whose legalistic mind masks volatile pride behind staged rulings. Lean, resonant baritone with dry patrician polish, slightly over-clipped sentence-final consonants, and crisp, intelligible diction. Wide dynamic range with punchy, reactive shifts, tightening from solemn formality into breathless, trembling fury when order is defied. Direct close-mic dry studio presence, zero reverb.
 
-Akusztikai Profil (Voice Description Prompt):
-Native Hungarian. Male, middle-aged to older adult aristocratic political operator with ceremonial authority and controlled, submissive-seeming restraint that conceals calculation. Frail but dignified presence; deliberate posture, never timid, always procedurally dominant. Mid-range voice with light chest resonance and slightly thinned throat texture; stable fundamental pitch, careful breath economy, mild dry articulatory friction, and very precise consonants with courtly Hungarian diction. Slow, deliberate pacing and official phrasing, sustaining clarity and latent pressure rather than fatigue. Dynamic arc balances baseline composure, formal advisory tone, and contained escalation into severe constitutional insistence. Studio-quality close-mic presence, intimate and dry, zero reverberation, zero room echo. Avoid caricature, exaggerated slurring, singsong villainy, vocal laziness, apathy, exhaustion, or flattened dynamics; keep the performance natural, intelligent, and controlled.
+Preview Szöveg (V33 Audio-Tagelt):
+[explain] Én a trón körül a legkisebb formaságot is őrzöm, ezért ott még dohányozni sem szoktam. [dignified] Felség, itt nem a kedv parancsol, hanem a törvényes felhatalmazás és az udvari rend. [indignant] Ha rosszabbul a baj, miféle szót vigyek az államtanács elé, hogy a korona tekintélye csorbát ne szenvedjen? [inhales] [urgent] Holnapután tanács ül, és nekem MOST ki kell mondatnom a végzést! [commanding] Integessen, Felség, mert a halasztás már a méltóság ellen dolgozik.
 
-Elküldött Teljes Audio-Tagelt Szöveg (Vágatlan):
-[firm] – Felség, attól vagyunk itt, hogy beszámoljunk: a sziget rendje nem tréfa. [inhales] – Ugyebár érti, hogy a törvény az első? Sir Egmont ujjával egyszer a trón karfájára üt. [tense] – Ha ön ma nem hozza meg a szükséges rendelkezést, a tanács kötelessége lesz eljárni. [indignant] – Ez nem fenyegetés, hanem ÁLLAMÉRDEK!
-
-Tisztított Referencia (TTS / Kényszerített Illesztő):
-– Felség, attól vagyunk itt, hogy beszámoljunk: a sziget rendje nem tréfa. – Ugyebár érti, hogy a törvény az első? Sir Egmont ujjával egyszer a trón karfájára üt. – Ha ön ma nem hozza meg a szükséges rendelkezést, a tanács kötelessége lesz eljárni. – Ez nem fenyegetés, hanem ÁLLAMÉRDEK!
-
+Tiszta Referencia:
+Én a trón körül a legkisebb formaságot is őrzöm, ezért ott még dohányozni sem szoktam. Felség, itt nem a kedv parancsol, hanem a törvényes felhatalmazás és az udvari rend. Ha rosszabbul a baj, miféle szót vigyek az államtanács elé, hogy a korona tekintélye csorbát ne szenvedjen? Holnapután tanács ül, és nekem MOST ki kell mondatnom a végzést! Integessen, Felség, mert a halasztás már a méltóság ellen dolgozik.
+Kiválasztott variáció: V3_PREVIEW_VAR3
+ElevenLabs Voice ID: OO5MIafqH3gelPjgU0vV
 
 ==================================================
    NARRATÍV LORE & KARAKTER-DINAMIKA (Rejtő Archívum)

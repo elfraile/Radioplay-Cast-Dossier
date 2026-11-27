@@ -1,35 +1,22 @@
 ==================================================
-   REJTŐ JENŐ - PISZKOS FRED, A KAPITÁNY
-   VÉGLEGES KARAKTER MESTERHANG (ElevenLabs v4 TTS)
-   24 kHz 16-bit Mono RIFF WAV
+   REJTŐ JENŐ 3 KÖNYV - V39 VOICE DESIGN PREVIEW
+   24 kHz 16-bit Mono RIFF WAV (eleven_ttv_v3)
 ==================================================
 
-Azonosító: V21_05_WIRTH_KAPITANY
+Azonosító: V39_07_WIRTH_KAPITANY
 Karakter neve: Wirth kapitány
-Szerepkör / Funkció: Ship Captain / Authority Figure
-Neme: Male
-Korcsoport: Adult (35-50 years old)
-Státusz: APPROVED_MASTER (ElevenLabs v4 TTS Mesterhang)
-Kiválasztott variáció: Var 3
-ElevenLabs Voice ID: yYEhnYtremPJTO1PHAjU
+Demográfia: male, middle-aged adult
 
-ElevenLabs Voice Settings:
-- Modell: eleven_v4
-- Stability: 0.4
-- Similarity Boost: 0.85
-- Style: 0.25
-- Use Speaker Boost: True
-- Speed: 1.0
+Akusztikai Profil (V33 Voice Description):
+Native Hungarian. Middle-aged male, sturdy maritime commander with upright, duty-forged posture who speaks in terse declaratives to suppress panic. Firm, dry baritone with resonant low-mid weight and slightly clipped phrase endings landing early, keeping consonants crisp and clear. Wide dynamic range with punchy pacing, hardening from cool unsentimental authority into urgent, intimidating command against disorder. Direct close-mic dry studio presence, zero reverb.
 
-Akusztikai Profil (Voice Description Prompt):
-Native Hungarian. Male, 40s. A disciplined ship captain with procedural authority, stoic professional bearing, and unquestioned command presence; brief, firm, unsentimental, vigilant rather than theatrical. Deep lower-chest resonance with a controlled throat channel, stable low fundamental, dense authoritative timbre, moderate pace, dry articulatory friction, and sharply defined consonants. Sentences land like orders or official rulings: deliberate baseline composure, then precise escalation into cold command under pressure without losing control. Close-mic studio presence, intimate and immediate, high-definition speech capture, zero reverberation, no room echo. Avoid caricature, exaggerated slurring, sing-song authority, or melodramatic menace. Do not sound gritty, apathetic, sluggish, or dynamically flattened; keep the delivery alert, exact, and professionally dangerous.
+Preview Szöveg (V33 Audio-Tagelt):
+[explain] Én Wirth kapitány vagyok, és ezen a fedélzeten a rend az én dolgom. [annoyed] Ha látott valamit, nekem mondja, ne a folyosón verjen belőle ügyet. [focused] Mit látott pontosan, és miért csak most szól róla? [inhales] [urgent] Azonnal visszaáll a helyére, MOST, mielőtt ebből pánik lesz! [commanding] Amíg én viszem a hajót, itt minden szó jelentés, nem rémhír.
 
-Elküldött Teljes Audio-Tagelt Szöveg (Vágatlan):
-[firm] A kapitány mozdulatlanul állt a hídon. – Mr. Irving, már közöltem: a vesztegzár nem vita tárgya. [matter-of-fact] – A halottat azonnal eltemetjük, rangra való tekintet nélkül. [breath] – Magát nem érdekli, mi lesz, ha pánik tör ki? [tense] – Vigyázzon: itt nem lesz kísértethajó-legenda! [commanding] – És aki beszél az éjszakáról, HALLGAT, értette?
-
-Tisztított Referencia (TTS / Kényszerített Illesztő):
-A kapitány mozdulatlanul állt a hídon. – Mr. Irving, már közöltem: a vesztegzár nem vita tárgya. – A halottat azonnal eltemetjük, rangra való tekintet nélkül. – Magát nem érdekli, mi lesz, ha pánik tör ki? – Vigyázzon: itt nem lesz kísértethajó-legenda! – És aki beszél az éjszakáról, HALLGAT, értette?
-
+Tiszta Referencia:
+Én Wirth kapitány vagyok, és ezen a fedélzeten a rend az én dolgom. Ha látott valamit, nekem mondja, ne a folyosón verjen belőle ügyet. Mit látott pontosan, és miért csak most szól róla? Azonnal visszaáll a helyére, MOST, mielőtt ebből pánik lesz! Amíg én viszem a hajót, itt minden szó jelentés, nem rémhír.
+Kiválasztott variáció: V3_PREVIEW_VAR1
+ElevenLabs Voice ID: 3IDGZynks0WlVrcFRIC3
 
 ==================================================
    NARRATÍV LORE & KARAKTER-DINAMIKA (Rejtő Archívum)

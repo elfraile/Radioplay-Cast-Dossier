@@ -1,30 +1,52 @@
-======================================================================
-   02. BRADFORD - HANG PROFIL (V23_REJTO_AZ_ELVESZETT_CIRKALO)
-======================================================================
+==================================================
+   REJTŐ JENŐ - 3 KÖNYV MESTERKÖNYVTÁR (V38)
+   VÉGLEGES KARAKTER MESTERHANG (ElevenLabs v4 TTS)
+   24 kHz 16-bit Mono RIFF WAV
+==================================================
 
-Karakter: 02. Bradford
-Regény: 01028 Az elveszett cirkáló
-Nem: Férfi
-Kategória: Tier 1 Főantagonista
-Szerep: Brit vezérkari tiszt / Titkos intrikus
-Demográfia: Male, Adult (38-42 years old)
+Azonosító: V39_24_BRADFORD
+Karakter neve: Bradford
+Szerepkör / Funkció: Tier 1 Karakter
+Neme: male
+Korcsoport: 38-42 éves felnőtt
+Státusz: APPROVED_MASTER (ElevenLabs v4 TTS, v38)
+Kiválasztott variáció: Var 1
+ElevenLabs Voice ID: WWt3fGG7LbyRv0VKNAhD
 
-Voice Description:
-Native Hungarian male voice, late thirties to early forties. Cold, resonant baritone with a tight pharyngeal resonance and razor-sharp, cultivated diction. Shifts from polite, condescending aristocratic restraint into sudden clipped, menacing volume and incisive, ruthless vocal snaps. Dry direct studio recording, pristine close-mic isolation, zero room reflections.
+ElevenLabs Voice Settings:
+- Modell: eleven_v4_turbo
+- Stability: 0.4
+- Similarity Boost: 0.85
+- Style: 0.25
+- Use Speaker Boost: True
+- Speed: 1.0
 
-Tervezési Indoklás (OpenAI gpt-5.4 / Anthropic Sonnet):
-Bradford hangja a hűvös brit intellektus és az elfojtott könyörtelenség feszültségét hordozza: a precíz, távolságtartó beszédmodorból hirtelen vág át rideg, parancsoló fenyegetésekbe, jelezve a leplezett veszedelmet.
+Akusztikai Profil (Voice Description Prompt):
+Native Hungarian. Male, late 30s to early 40s, stocky upright build whose gentlemanly poise masks a guarded tactical mind that corners through questioning. Firm baritone with dry, dense resonance and a slight over-strike on initial t and k consonants, staying crisp and intelligible. Wide dynamic range with punchy drive, shifting from cool superior scrutiny into sharp punitive urgency when challenged. Direct close-mic dry studio presence, zero reverb.
 
-Transzkripció (Audio Tagekkel):
-[matter-of-fact] – Magánéletemben szenvedélyem a mikroszkóp – jegyezte meg a százados hűvösen. [breath] [curious] – Meg tudná nekem magyarázni, mi az a trypanosoma? [tense] – Ha nem felel azonnal, örökre kitiltatom az egész gyarmatról! [firm] – Tudom, hogy kémkedni jött ide! [commanding] – AZONNAL HORDJA EL magát, vagy katonákkal vitetem el innen!
+Elküldött Teljes Audio-Tagelt Szöveg (Vágatlan):
+[calm] Vezesse hozzám ezt az embert. [curious] Mit akar? [annoyed] Nem értem, mi köze lehet az ügyhöz és az ön véleményéhez őexcellenciájának? [curious] Ezt honnan tudja? [inhales] [harsh] VIGYÁZZON, uram! [serious] Katonai titkok talán mégsem képezhetik az ön magánügyeit. [firm] Mondja el, kérem, nekem, hogy mit akar, és ha alkalmasnak látom, közlöm őexcellenciájával. [indignant] Ön represszáliákkal fenyeget? [urgent] Ön erőszakosan merészel fellépni ezen a helyen?
 
-Generált Variációk:
-(ElevenLabs V3 szintézis előtt - jóváhagyásra vár)
+Tisztított Referencia (TTS / Kényszerített Illesztő):
+Vezesse hozzám ezt az embert. Mit akar? Nem értem, mi köze lehet az ügyhöz és az ön véleményéhez őexcellenciájának? Ezt honnan tudja? VIGYÁZZON, uram! Katonai titkok talán mégsem képezhetik az ön magánügyeit. Mondja el, kérem, nekem, hogy mit akar, és ha alkalmasnak látom, közlöm őexcellenciájával. Ön represszáliákkal fenyeget? Ön erőszakosan merészel fellépni ezen a helyen?
 
-Kiválasztott Variáció: Var 2
-ElevenLabs Voice ID: wFCnn5ETg2OwpbBwFNJI
-Státusz: APPROVED_MASTER
 
+==================================================
+   NARRATÍV LORE & KARAKTER-DINAMIKA (Rejtő Archívum)
+==================================================
+
+Ki ő valójában (Narratív profil):
+Egy nagy formátumú nemzetközi mesterkém, aki tizennyolc esztendőn át bitorolta az igazi, Bokharában nyomtalanul eltűnt Bradford angol tiszt személyazonosságát. Hibátlan tiszti modorával, vezérkari papírjaival és műszaki képzettségével egészen a brit hadvezetés csúcsáig kúszott fel, miközben titokban a japán hírszerzésnek szállította a katonai titkokat; a feddhetetlen brit úriember hűvös teájának felszíne alatt egy rideg fejű áruló lapul, aki habozás nélkül lángba borítana egy kontinenst.
+
+Fő ellentmondás (Komikus / Pszichológiai mag):
+A feddhetetlen, pedáns brit tiszti kar eleven szobra, akinek a teája mindig forró, a modora pedig hűvös. E makulátlan birodalmi reprezentáció mögött azonban tizennyolc esztendeje hidegvérrel árulja az érdekeltségeket és szervezi a háborút Hátsó-Indiában, mint aki egy kissé elhúzódó tőzsdei tranzakciót koordinál.
+
+Főbb cselekedetek a regényben:
+  • A "Radzeer" elsüllyedése után tovább játszotta a makulátlan vezérkari századost, irataival és fellépésével mindenkit megtévesztve, sőt még a parancsnok előtt is hitelesen igazolta magát.
+  • Foglyul ejtett helyzetében a hercegnek feltárta igazi történetét: hogyan bitorolta az eredeti Bradford nevét, miként épült be az angol hadseregbe, és hogyan dolgozott Snyder Morrisonnal egy titkos hálózatban.
+  • A háttérből részt vett a Hátsó-Indiát lángba borítani képes fegyverszállítmány és háborús összeesküvés szervezésében, ezért Kvang már bizonyított gazemberként kezelte, és ellene fordult.
+  • Jellegzetes fölénnyel, szemrehányó angol úri modorban viselkedett még a legkétesebb pillanatokban is: széket állított a foglyok elé, lovaglóülésben telepedett rá, és úgy vallott, mintha csak egy klubban panaszkodna a rossz teára.
+  • A végső összecsapások után nyoma veszett egy időre, miközben Snyder hulláját megtalálták, s ez csak még jobban kiemelte róla azt a kellemetlen igazságot, hogy az efféle kémek ritkán ott vannak, ahol az ember legszívesebben elszámoltatná őket.
 
 ==================================================
    NARRATÍV LORE & KARAKTER-DINAMIKA (Rejtő Archívum)

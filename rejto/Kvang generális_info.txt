@@ -1,30 +1,52 @@
-======================================================================
-   09. KVANG GENERÁLIS - HANG PROFIL (V23_REJTO_AZ_ELVESZETT_CIRKALO)
-======================================================================
+==================================================
+   REJTŐ JENŐ - 3 KÖNYV MESTERKÖNYVTÁR (V38)
+   VÉGLEGES KARAKTER MESTERHANG (ElevenLabs v4 TTS)
+   24 kHz 16-bit Mono RIFF WAV
+==================================================
 
-Karakter: 09. Kvang generális
-Regény: 01028 Az elveszett cirkáló
-Nem: Férfi
-Kategória: Tier 1 Kiemelt Szereplő
-Szerep: Keleti hadúr / Erődparancsnok
-Demográfia: Male, Mature Adult (50-55 years old)
+Azonosító: V39_27_KVANG_GENERALIS
+Karakter neve: Kvang generális
+Szerepkör / Funkció: Tier 1 Karakter
+Neme: male
+Korcsoport: 50-55
+Státusz: APPROVED_MASTER (ElevenLabs v4 TTS, v38)
+Kiválasztott variáció: Var 3
+ElevenLabs Voice ID: uj3GdbTNP8Un8BC3Dmb9
 
-Voice Description:
-Native Hungarian male voice, early fifties. Austere, gravelly bass-baritone with an icy, guttural core and clipped, authoritative pacing. Shifts from hushed, low-amplitude stillness into sharp, piercing, imperious explosive commands with absolute dynamic dominance. Direct close-mic capture, pure dry studio acoustic, zero reverb.
+ElevenLabs Voice Settings:
+- Modell: eleven_v4_turbo
+- Stability: 0.4
+- Similarity Boost: 0.85
+- Style: 0.25
+- Use Speaker Boost: True
+- Speed: 1.0
 
-Tervezési Indoklás (OpenAI gpt-5.4 / Anthropic Sonnet):
-Kvang a könyörtelen keleti hadúr archetípusa: fagyos, szűkszavú, kimért tónusát hirtelen robbanó, kíméletlen imperatívuszok és feltétlen tekintélyt követelő parancsszavak törik meg.
+Akusztikai Profil (Voice Description Prompt):
+Native Hungarian. Senior male, early 50s, an imposing, iron-spined warlord and fortress commander whose stern gaze demands absolute obedience. Commanding, booming bass-baritone with heavy chest resonance, metallic authority, and slightly clipped final consonants, keeping diction crisp and clear. Wide dynamic range with forceful drive, surging from cold martial superiority into thunderous, terrifying command. Direct close-mic dry studio presence, zero reverb.
 
-Transzkripció (Audio Tagekkel):
-[firm] – Kik vagytok, és hová igyekeztek? [breath] – kérdezte a generális ridegen az asztal mögül. [matter-of-fact] – Az én erődombe idegen nem teheti be a lábát engedély nélkül! [tense] – Mondd meg őszintén, miért kíméljem meg a nyomorult életedet? [commanding] – TÉRDELJETEK LE AZONNAL a seregem előtt, ha élni akartok!
+Elküldött Teljes Audio-Tagelt Szöveg (Vágatlan):
+[steady] Reménytelen a helyzet... [curious] Az emberei nem jöhetnek le az Irrawaddyn? [assertive] Hallyburton, magára igen nehéz feladat vár. [urgent] Innen ötvenlépésnyire van a folyó, néhány csónakot kötöttem ott ki. [firm] Elviszi innen a húgomat. [tense] Érti, ugye? [inhales] [shouts] Nem kérdez semmit, csak fölkapja Edithet, és viszi MOST! [calm] Ha lefelé mennek, az apadó árral hajnalra biztonságban lehetnek.
 
-Generált Variációk:
-(ElevenLabs V3 szintézis előtt - jóváhagyásra vár)
+Tisztított Referencia (TTS / Kényszerített Illesztő):
+Reménytelen a helyzet... Az emberei nem jöhetnek le az Irrawaddyn? Hallyburton, magára igen nehéz feladat vár. Innen ötvenlépésnyire van a folyó, néhány csónakot kötöttem ott ki. Elviszi innen a húgomat. Érti, ugye? Nem kérdez semmit, csak fölkapja Edithet, és viszi MOST! Ha lefelé mennek, az apadó árral hajnalra biztonságban lehetnek.
 
-Kiválasztott Variáció: Var 3
-ElevenLabs Voice ID: HVypdhRxCdRV6SyVfNAH
-Státusz: APPROVED_MASTER
 
+==================================================
+   NARRATÍV LORE & KARAKTER-DINAMIKA (Rejtő Archívum)
+==================================================
+
+Ki ő valójában (Narratív profil):
+Önerőből felkapaszkodott hátsó-indiai hadúr: egykori kikötői pecsenyesütő és csempész, aki bandavezérből emelkedett kőkemény erődparancsnokká. A tábornoki rangot nem császártól kapta, hanem maga akasztotta a nyakába, de olyan mozdulatlan, rideg tekintettel és vasfegyelemmel viseli, hogy a brit tisztek és a zsoldosok egyaránt kénytelenek meghajolni előtte; nem vágyik királyi trónra, csupán azt nem tűri, hogy a határvidékén bárki más rendelkezzen a fegyverek és a rizs felett.
+
+Fő ellentmondás (Komikus / Pszichológiai mag):
+Egykor közönséges kikötői pecsenyesütő és csempész, ma viszont kőkemény arcú, császári méltóságot öltő hadúr. Hadseregekkel sakkozik az ázsiai hadszíntéren, s a legvéresebb ütközeteket is azzal a rezzenéstelen, távol-keleti bürokratizmussal szemléli, amellyel hajdanán a fűszeres rizs számláját állította ki a gyanútlan tengerészeknek.
+
+Főbb cselekedetek a regényben:
+  • Hitegette Morrison Snyder követeit, hogy a fegyverszállítmányt és az amerikai gerillákat a határra csalja, majd egyszerre elvágja az útjukat, kézre kerítse őket és megsemmisítse a muníciót.
+  • Kvang táboránál döntő ütközet zajlott, ahol végül a herceg vette át a parancsnokságot, az ágyúkkal lövette a szorost, és ezzel Kvang hadereje a menekülési útvonal lezárásával győzelemhez jutott.
+  • Az Earl embereivel tárgyalófélként lépett fel: visszautasította, hogy pénzért vagy koronáért bárki zsoldjába álljon, ugyanakkor világossá tette, hogy a maga módján rendet tud tartani a határvidéken.
+  • Nála volt a két hiányzó rajz, amelyeket Helena Aldington lakásáról hozott el; ezzel fontos bizonyíték és a találmány sorsa is az ő kezén futott át, miközben már sejtette, hogy Bradford gazember.
+  • A végjáték után az Earllal együtt intézte a helyzetet a parton, ahol a halottak és sebesültek ügye közben már az is kiderült, hogy Snydernek befellegzett, Bradford pedig megszökött, Kvang pedig egyszerűen talpon maradt.
 
 ==================================================
    NARRATÍV LORE & KARAKTER-DINAMIKA (Rejtő Archívum)

@@ -96,10 +96,10 @@ a {
    ========================================================================== */
 
 header {
-  max-width: 1460px;
+  max-width: 1380px;
   margin: 22px auto 26px;
   padding: 24px 38px 12px;
-  background: rgba(244, 237, 221, 0.92);
+  background: rgba(244, 237, 221, 0.42);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
   border: 1px solid #c6b89b;
@@ -180,7 +180,7 @@ h1 {
   letter-spacing: 1px;
   line-height: 1.35;
   margin: 10px 0 16px;
-  color: var(--ink);
+  color: #8c1d18;
   text-shadow: 0 1px 1px rgba(255, 255, 255, 0.6);
 }
 

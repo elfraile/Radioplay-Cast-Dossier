@@ -1,20 +1,20 @@
 ==================================================
-   REJTŐ JENŐ - PISZKOS FRED, A KAPITÁNY
+   REJTŐ JENŐ - 3 KÖNYV MESTERKÖNYVTÁR (V38)
    VÉGLEGES KARAKTER MESTERHANG (ElevenLabs v4 TTS)
    24 kHz 16-bit Mono RIFF WAV
 ==================================================
 
-Azonosító: V21_09_VOROSKAROM
+Azonosító: V39_11_VOROSKAROM
 Karakter neve: Vöröskarom
 Szerepkör / Funkció: Underworld Leader
 Neme: Female
 Korcsoport: Adult (35-50 years old)
-Státusz: APPROVED_MASTER (ElevenLabs v4 TTS Mesterhang)
-Kiválasztott variáció: Var 1
-ElevenLabs Voice ID: l77ig1907QiFoqAZZXvB
+Státusz: APPROVED_MASTER (ElevenLabs v4 TTS, v38)
+Kiválasztott variáció: Var 3
+ElevenLabs Voice ID: 8DY6AHVuYqbZyEB4qrLZ
 
 ElevenLabs Voice Settings:
-- Modell: eleven_v4
+- Modell: eleven_v4_turbo
 - Stability: 0.4
 - Similarity Boost: 0.85
 - Style: 0.25
@@ -22,14 +22,31 @@ ElevenLabs Voice Settings:
 - Speed: 1.0
 
 Akusztikai Profil (Voice Description Prompt):
-Native Hungarian. Female, 35–45. A poised underworld leader with aristocratic polish: socially superior, strategic, emotionally contained, quietly dangerous. High-frequency melodic timbre with controlled upper resonance supported by a firm chest core; stable pitch center, clean breath management, lightly sharpened articulatory edge, precise consonants, and quick, incisive diction at a deliberate pace. Baseline delivery is serene, elegant, and poised, yet capable of sudden cutting authority and intimate personal vulnerability without losing control. Close-mic studio presence, dry recording, zero reverberation, highly detailed vocal texture. Avoid fatigue, apathy, sluggishness, flattening, caricature, exaggerated slurring, sing-song villainy, or any unnatural theatrical habits.
+Native Hungarian. Adult female, early 30s, a formidable, razor-sharp pirate queen and femme fatale whose poised elegance carries cold lethal authority. Deep, smoky contralto with dark chest resonance, a slightly over-sharp initial consonant attack, and crisp, menacingly clear diction. Wide dynamic range with an agile, commanding cadence, snapping from icy disdain into fierce, intimidating dominance when defied. Direct close-mic dry studio presence, zero reverb.
 
 Elküldött Teljes Audio-Tagelt Szöveg (Vágatlan):
-[firm] – Beszéljünk okosan. Tudja, miért hozattam ide? [curious] – Egyetlen rossz szó, és minden ajtó bezárul maga előtt. Vöröskarom lassan végighúzta vörös körmét a korláton. [breath] [tense] – Azt hitte, a bátorság majd megmenti? Nem itt! [indignant] – Ne nézzen így rám; én rendet tartok, amikor mások reszketnek. [shouts] – Feleljen VILÁGOSAN: megöletne, ha most szabad volna?
+[steady] Maga idejött kémkedni, mert tudta, honnan fenyeget a veszély. [indignant] Bob Warins, ez a kirándulás halomra döntötte a számítását. [curious] Maga azért készült visszatérni, hogy uralkodjék a Boldogság Szigeteken? [firm] Tudni akarok mindent. [annoyed] Micsoda aljasság. [inhales] [shouts] HALLGASSON! [tense] Itt van a régens keze írása, és a magáé is. [firm] Világos. [indignant] Megölték a herceget, és Fülig Jimmy a régens segítségével átvette az uralkodó szerepét.
 
 Tisztított Referencia (TTS / Kényszerített Illesztő):
-– Beszéljünk okosan. Tudja, miért hozattam ide? – Egyetlen rossz szó, és minden ajtó bezárul maga előtt. Vöröskarom lassan végighúzta vörös körmét a korláton. – Azt hitte, a bátorság majd megmenti? Nem itt! – Ne nézzen így rám; én rendet tartok, amikor mások reszketnek. – Feleljen VILÁGOSAN: megöletne, ha most szabad volna?
+Maga idejött kémkedni, mert tudta, honnan fenyeget a veszély. Bob Warins, ez a kirándulás halomra döntötte a számítását. Maga azért készült visszatérni, hogy uralkodjék a Boldogság Szigeteken? Tudni akarok mindent. Micsoda aljasság. HALLGASSON! Itt van a régens keze írása, és a magáé is. Világos. Megölték a herceget, és Fülig Jimmy a régens segítségével átvette az uralkodó szerepét.
 
+
+==================================================
+   NARRATÍV LORE & KARAKTER-DINAMIKA (Rejtő Archívum)
+==================================================
+
+Ki ő valójában (Narratív profil):
+Alvarez kisasszony, a száműzött elnök leánya, aki ahelyett, hogy a zongoraleckékkel vesződne, komplett zsoldoscsapatokat és késelőket igazgat egyetlen szemöldökrándítással. Harci fedőneve nem holmi költői metafora, hanem operatív tényközlés; ám a jéghideg hadvezéri attitűd mögött a legképtelenebb pillanatokban felbukkan a női szív komoly veszélyforrása, ami egy arisztokratikus főherceg jelenlétében azonnali zárlatot okoz a forradalmi stratégiában.
+
+Fő ellentmondás (Komikus / Pszichológiai mag):
+A kikötői bűnözés vezérkari főnöknője, aki a legkeményebb bérgyilkosokat is egyetlen szemöldökrezdüléssel állítja vigyázzba, ám a lakkozott karmok alatt egy meglehetősen labilis, romantikus komplikációkra hajlamos női szív dobog. A parancsnoki szigor nála csupán selyemkendő, mellyel a szerelmi bánat okozta zavarodottságát igyekszik elfedni a beosztottak előtt.
+
+Főbb cselekedetek a regényben:
+  • Felgöngyölítette a herceg körüli csalás szálait, és kimondta a gyanút, hogy a herceget megölték, míg Fülig Jimmy a régens segítségével átvette az uralkodó szerepét.
+  • Határozottan elrendelte egy fogoly kiszabadítását, mert kijelentette, hogy hozzá megy feleségül; vagyis a szívügyeit is hadműveleti pontossággal intézte, ami ritka és veszedelmes tulajdonság.
+  • Apjával, a Kegyelmessel és az admirálissal együtt részt vett az almirai és angol hajón zajló tanácskozásokon, vagyis a nagyobb szabású hatalmi játszmákban is az események első vonalában mozgott.
+  • A hajón összetűzésbe került a kadétruhás, csúfondáros fiatalemberrel, akinek mutatványai és kihívó viselkedése annyira felbosszantották, hogy dühösen a kajütjébe vonult; később azonban már vele sétált és beszélgetett a korlátnál.
+  • Amikor kiderült, hogy szükség van rá, a Főorvos felszólítására ismét átvette a parancsnokságot, bizonyítva, hogy nemcsak névleg Vöröskarom, hanem valóban olyan ember, akihez baj esetén visszafut a fedélzet rendje.
 
 ==================================================
    NARRATÍV LORE & KARAKTER-DINAMIKA (Rejtő Archívum)

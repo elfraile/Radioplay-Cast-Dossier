@@ -1,30 +1,52 @@
-======================================================================
-   05. EARL OF SUDESSEX - HANG PROFIL (V23_REJTO_AZ_ELVESZETT_CIRKALO)
-======================================================================
+==================================================
+   REJTŐ JENŐ - 3 KÖNYV MESTERKÖNYVTÁR (V38)
+   VÉGLEGES KARAKTER MESTERHANG (ElevenLabs v4 TTS)
+   24 kHz 16-bit Mono RIFF WAV
+==================================================
 
-Karakter: 05. Earl of Sudessex
-Regény: 01028 Az elveszett cirkáló
-Nem: Férfi
-Kategória: Tier 1 Kiemelt Szereplő
-Szerep: Angol főnemes / Kalandvágyó világutazó
-Demográfia: Male, Adult (42-48 years old)
+Azonosító: V39_25_EARL_OF_SUDESSEX
+Karakter neve: Earl of Sudessex
+Szerepkör / Funkció: Tier 1 Karakter
+Neme: male
+Korcsoport: 22–26 éves fiatal felnőtt
+Státusz: APPROVED_MASTER (ElevenLabs v4 TTS, v38)
+Kiválasztott variáció: Var 3
+ElevenLabs Voice ID: bk4OFCcTeKFaSJfDv6l0
 
-Voice Description:
-Native Hungarian male voice, mid-forties. Polished, airy baritone with a relaxed pharyngeal cavity, languid drawl, and sparkling ironic nuance. Shifts effortlessly from leisurely, amused, low-energy storytelling into bright, buoyant, theatrical declarations with wide melodic variance. Clean dry studio capture, intimate close-mic proximity, zero room reflections.
+ElevenLabs Voice Settings:
+- Modell: eleven_v4_turbo
+- Stability: 0.4
+- Similarity Boost: 0.85
+- Style: 0.25
+- Use Speaker Boost: True
+- Speed: 1.0
 
-Tervezési Indoklás (OpenAI gpt-5.4 / Anthropic Sonnet):
-Sudessex hercegének lényege a rendíthetetlen brit arisztokratikus flegma: a könnyed, társasági csevegés finom eleganciájából bármikor teátrális, szórakoztatott felkiáltásokba csap át a legnagyobb veszedelem közepén is.
+Akusztikai Profil (Voice Description Prompt):
+Native Hungarian. Male, early-to-mid 20s, slim fine-featured build with poised aristocratic bearing and a fast-orienting mind hiding brisk resolve beneath effortless charm. Supple tenor with bright, airy resonance and a slight half-launched sentence onset, remaining clear and crisp. Wide dynamic range with agile drive, pivoting from buoyant reassuring grace into incisive urgency under sudden disruption. Direct close-mic dry studio presence, zero reverb.
 
-Transzkripció (Audio Tagekkel):
-[amused] – Ön először utazik a trópusra, uram? [breath] – kérdezte a herceg derűsen, és megigazította a monokliját. [matter-of-fact] – Ha Kvang elfogad engem királynak, készséggel elfogadom őt partnernek! [wry] – Hanem van-e elég szivarunk a fedélzeten a háborúhoz? [commanding] – HÁT NEM CSODÁLATOS ez a hajóút, kedves barátom!
+Elküldött Teljes Audio-Tagelt Szöveg (Vágatlan):
+[explain] Azt hiszem, némi hazaárulás történt. [curious] De hogy kerül maga ide? [tense] Hiszen az Indiai-óceán felé indultak. [firm] Csirkefogók legföljebb megölhetnek, de nem parancsolhatnak nekem. [wry] Igaza van. [inhales] [indignant] Nem tagadom, sokszor imponált az ügyességük, és természetesen sokkal többre becsülöm a kikötői szegénylegényeket, ha törvénytelen úton is járnak el, mint egy angol vezérkari századost, ha HAZAÁRULÓ!
 
-Generált Variációk:
-(ElevenLabs V3 szintézis előtt - jóváhagyásra vár)
+Tisztított Referencia (TTS / Kényszerített Illesztő):
+Azt hiszem, némi hazaárulás történt. De hogy kerül maga ide? Hiszen az Indiai-óceán felé indultak. Csirkefogók legföljebb megölhetnek, de nem parancsolhatnak nekem. Igaza van. Nem tagadom, sokszor imponált az ügyességük, és természetesen sokkal többre becsülöm a kikötői szegénylegényeket, ha törvénytelen úton is járnak el, mint egy angol vezérkari századost, ha HAZAÁRULÓ!
 
-Kiválasztott Variáció: Var 1
-ElevenLabs Voice ID: lm9A0TjEnJH52PyHgISO
-Státusz: APPROVED_MASTER
 
+==================================================
+   NARRATÍV LORE & KARAKTER-DINAMIKA (Rejtő Archívum)
+==================================================
+
+Ki ő valójában (Narratív profil):
+Valódi királyi vérből származó brit főúr, őfelsége házi ezredének huszonkét éves ezredese, aki külsőre legfeljebb piperkőc, szalonokba való betegeskedő díszpéldánynak hat. Ám amint a trópusi fogság és a felkelők pokla zúdul a nyakába, kiderül, hogy a főnemesi modor nála nem máz: fölényes derűvel, megingathatatlan hidegvérrel és gyilkos iróniával viseli a legvéresebb viszontagságokat is, bizonyítva, hogy az igazi arisztokrata a veszedelemben válik a legveszélyesebb katonává.
+
+Fő ellentmondás (Komikus / Pszichológiai mag):
+A brit arisztokrácia piperkőc, szalonokba való, látszólag betegeskedő díszpéldánya. Ám amint a trópusi fogság és a véres viszontagságok poklába kerül, kiderül, hogy a főnemesi tartása nem díszlet: fensőbbséges derűvel, megingathatatlan bátorsággal és gyilkos iróniával viseli a legsúlyosabb megpróbáltatásokat is.
+
+Főbb cselekedetek a regényben:
+  • Díszuniformisban, Bradford vezérkari százados társaságában a „Radzeer” fedélzetén jelent meg Rangoonnál, és már puszta jelenlétével is azt a benyomást keltette, hogy itt a birodalom személyesen hajózik el a bennszülöttek előtt.
+  • A Kölyök küldetésén maga is részt vett matróznak beosztva Bradford mellett, vagyis egy angol főrend meglehetős természetességgel vállalta, hogy rangjelzés ide vagy oda, belemenjen a piszkos és veszélyes vállalkozásba.
+  • Az Irrawaddy vidékén a Főorvossal együtt dzsunkában menekült, majd amikor cirkálóra kerültek, azonnal észak felé indították a hajót, hogy a többieket összeszedjék; ebből is látszik, hogy nemcsak utasa, hanem súlyos tekintélyű résztvevője volt az eseményeknek.
+  • A zűrzavaros történet során az ő neve szolgált hivatalos fedezetül és jelszóul is: a rádión azt jelentették, hogy a „Radzeer” Earl of Sudessexszel és Bradforddal Calcutta felé tart, mert egy ilyen név még a legkétesebb helyzetnek is ad némi birodalmi fényt.
+  • Később hosszan tárgyalt a hadügyminiszterrel, sőt a királytól érkezett, ami világosan mutatja, hogy a kaland végén sem egyszerű túlélő maradt, hanem olyan ember, akinek a szava odafönt is többet nyomott, mint másnak egy teljes hadijelentés.
 
 ==================================================
    NARRATÍV LORE & KARAKTER-DINAMIKA (Rejtő Archívum)

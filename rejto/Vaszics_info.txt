@@ -1,39 +1,52 @@
-======================================================================
-   06. VASZICS - HANG PROFIL (V22_REJTO_PISZKOS_FRED_KOZBELEP_GOOGLE)
-======================================================================
+==================================================
+   REJTŐ JENŐ - 3 KÖNYV MESTERKÖNYVTÁR (V38)
+   VÉGLEGES KARAKTER MESTERHANG (ElevenLabs v4 TTS)
+   24 kHz 16-bit Mono RIFF WAV
+==================================================
 
-Karakter: 06. Vaszics
-Regény: Piszkos Fred közbelép
-Nem: Férfi
-Kategória: Tier 1 Főszereplő
-Szerep: Deck Master / Sailor
-Demográfia: Male, Mature Adult (45–55)
-Modell: gemini-3.8-flash-tts (Google Voice Design + Interactions API)
-Voice ID: voice_z4gu5ju2d6lo
+Azonosító: V39_16_VASZICS
+Karakter neve: Vaszics
+Szerepkör / Funkció: Tier 1 Karakter
+Neme: male
+Korcsoport: late 30s to mid-40s
+Státusz: APPROVED_MASTER (ElevenLabs v4 TTS, v38)
+Kiválasztott variáció: Var 1
+ElevenLabs Voice ID: skp5mIG4y0ygwaKBublS
 
-Voice Description:
-Native Hungarian. Male, weathered mature adult 45–55. Deep gravelly bass-baritone register with low fundamental pitch, heavy chest-pharyngeal resonance, dark masculine timbre scarred by maritime weather, firm glottal onset, coarse consonants and heavy forward acoustic drive; direct dry close-mic studio, zero reverb.
+ElevenLabs Voice Settings:
+- Modell: eleven_v4_turbo
+- Stability: 0.4
+- Similarity Boost: 0.85
+- Style: 0.25
+- Use Speaker Boost: True
+- Speed: 1.0
 
-----------------------------------------------------------------------
-Tervezési Indoklás (OpenAI gpt-5.4):
-----------------------------------------------------------------------
-Vaszics alapellentéte az, hogy a fedélzeten rideg, szakmai bizonyosságot sugároz, miközben mélyen hisz a balszerencse és a „rossz csillagzat” erejében. Ezért a hangkép állandóan mély, érdes, mellkasi súlyú és előretoló, minden fölösleges lágyság nélkül. A fordulókban előbb gúnyos leértékelés szólal meg, aztán a matrózszakma nyers tekintélye, majd a halálesetekre hivatkozó sötét tényközlés, végül a végzetérzet parancsoló kitörésbe csap át.
+Akusztikai Profil (Voice Description Prompt):
+Native Hungarian. Middle-aged male, late 40s, a bony, angular, one-eyed mariner with weathered grit and a cynical, attack-ready swagger. Raspy, gravelly baritone with dry throatiness, fast snappy pacing, and crisp, intelligible consonants. Wide dynamic range with brisk, impatient dockside drive, snapping rapidly from curt sarcasm into harsh, explosive warning in peril. Direct close-mic dry studio presence, zero reverb.
 
-----------------------------------------------------------------------
-Személyre Szabott Dramaturgiai Ív:
-----------------------------------------------------------------------
-Vaszics íve a kérlelhetetlen szakmai tekintély és a babonás végzetérzet ütközéséből épül: előbb lealázza a bámészkodót, aztán szakmai axiómát mond ki, végül fenyegető parancsba sűríti a közelgő baj tudását.
+Elküldött Teljes Audio-Tagelt Szöveg (Vágatlan):
+[calm] Mindegy. [amused] Csak édes ne legyen. [annoyed] Nem szeretem a likőrt. [assertive] Nevem Vaszics, fedélzetmester voltam a Részeges Bálna cethalászhajón, de állás nélkül vagyok. [inhales] [furious] A kapitány, egy BRUTÁLIS barom, kiütötte a fél szememet! [sheepish] Sajnos, ez igaz... [boastful] Különösen most, hogy fél évet börtönben voltam, mert az a rabiátus fráter két pofonba belehalt. [tense] Volna a házban vöröshagyma? [dignified] Nagyon megköszönném. [wry] Mert itt van a löncs ideje.
 
-----------------------------------------------------------------------
-Transzkripció (Audio Tagekkel és Instrukciókkal):
-----------------------------------------------------------------------
-[harsh scornful low gravelly bark] – Mit bámulsz a képembe? <breath> – A hajó nem attól úszik, hogy egy finom úr szépen kéri. [dark grim ominous bass warning] – Mondtam már: ez a hajó rossz csillagzattal indult. <short pause> – Ki ért itt a kötélhez, he? [rough callous matter-of-fact command] – Két ember már a vízben végezte a héten, mert sokat ugrált. <sigh> – Ha senki, akkor kuss legyen, és dolgozz! [thunderous commanding deep nautical roar] – ÁLLJ el a lépcsőtől, de azonnal! <gasp> – Mert amikor baj jön, nem a duma tart fenn benneteket.
+Tisztított Referencia (TTS / Kényszerített Illesztő):
+Mindegy. Csak édes ne legyen. Nem szeretem a likőrt. Nevem Vaszics, fedélzetmester voltam a Részeges Bálna cethalászhajón, de állás nélkül vagyok. A kapitány, egy BRUTÁLIS barom, kiütötte a fél szememet! Sajnos, ez igaz... Különösen most, hogy fél évet börtönben voltam, mert az a rabiátus fráter két pofonba belehalt. Volna a házban vöröshagyma? Nagyon megköszönném. Mert itt van a löncs ideje.
 
-----------------------------------------------------------------------
-Generált Variációk:
-----------------------------------------------------------------------
-Variáció 1: Voice ID = voice_z4gu5ju2d6lo (Vaszics.wav)
 
+==================================================
+   NARRATÍV LORE & KARAKTER-DINAMIKA (Rejtő Archívum)
+==================================================
+
+Ki ő valójában (Narratív profil):
+A fedélzeten csak Vörös Vaszics néven emlegetett tengeri bútor, aki első pillantásra afféle félszemű, pálinkagőzös hajóroncs benyomását kelti, akit a leltározó biztos inkább a selejtes hordók közé sorolna. Ám e dülöngélő külső mögött a legkeményebb sanghaji és szingapúri csetepatékban edzett veterán lapul: Tejo zsoldjában hajózik, saját lázadó legénységével külön kis hatalmi frakciót képez, s mikor a szükség úgy hozza, a kormánykerék mögött vagy a kézitusában olyan rideg józansággal dirigál, ami bármely flottatisztnek becsületére válna.
+
+Fő ellentmondás (Komikus / Pszichológiai mag):
+Félszemű, dülöngélő roncs, akinek a megjelenése a legrosszabb külvárosi lebujok emlékét idézi, ám amint a hajó kormánykerekéhez lép, kiderül, hogy a fedélzet legjózanabb elméje. Komikus nyomorúsága csupán kontraszt a halálosan precíz tengeri szaktudásához.
+
+Főbb cselekedetek a regényben:
+  • Leszerződött Tejo expedíciójára, majd már az indulás körül is a legénység hiánya, a gyanús utasok és az általános felfordulás közepette mozgott, miközben embereivel a fedélközben tanakodott.
+  • Korábban Tejo közelében egy arany cigarettatárcát talált, ami jól mutatja, hogy nemcsak botorkálni tud, hanem észreveszi azt is, ami más zsebéből vagy a padlóról a sors jóvoltából kiesik.
+  • Az ő martalócai titokban, éjjel a vízbe hajigálták a hajó kettős bordázata közé rejtett fegyvereket, amivel alaposan felkavarták a fedélzeti erőviszonyokat és összeakasztották a bajuszt a másik banda embereivel.
+  • A fedélzeti verekedésekből is kivette a részét: Borckot megszúrta, és jelenléte körül rendre balhék, sérülések és fenyegető hangulat támadt.
+  • Amikor a hajón már minden recsegett-ropogott a balszerencsétől, ő mondta ki a matrózbölcsesség lényegét: hogy ez a hajó bizony rossz csillagzat alatt indult; később Theo után is osont, míg végül őt is leütötték egy karosszékkel, ahogy az az ilyen előkelő expedíciókon illik.
 
 ==================================================
    NARRATÍV LORE & KARAKTER-DINAMIKA (Rejtő Archívum)

@@ -3,8 +3,17 @@
    Harmonized with the authentic Rejtő Dossier design (var(--paper), var(--red), etc.)
    ========================================================================== */
 
+/* Intro page narrower reading width */
+body[data-active-tab="intro"] header {
+  max-width: 1000px;
+}
+
+body[data-active-tab="intro"] main#gallery {
+  max-width: 1090px;
+}
+
 .intro-layout {
-  max-width: 1460px;
+  max-width: 1090px;
   margin: 0 auto;
   padding: 10px 0 30px;
 }

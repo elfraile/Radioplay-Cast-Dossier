@@ -1,39 +1,22 @@
-======================================================================
-   07. SZWACHTA SZÓKRATÉSZ - HANG PROFIL (V22_REJTO_PISZKOS_FRED_KOZBELEP_GOOGLE)
-======================================================================
+==================================================
+   REJTŐ JENŐ 3 KÖNYV - V39 VOICE DESIGN PREVIEW
+   24 kHz 16-bit Mono RIFF WAV (eleven_ttv_v3)
+==================================================
 
-Karakter: 07. Szwachta Szókratész
-Regény: Piszkos Fred közbelép
-Nem: Férfi
-Kategória: Tier 1 Főszereplő
-Szerep: Retired Executioner
-Demográfia: Male, Middle-aged
-Modell: gemini-3.8-flash-tts (Google Voice Design + Interactions API)
-Voice ID: voice_iojk0h2tzopf
+Azonosító: V39_22_SZWACHTA_SZOKRATESZ
+Karakter neve: Szwachta Szókratész
+Demográfia: male, mid-40s
 
-Voice Description:
-Native Hungarian. Male, middle-aged; mid-range register with slightly back-mid formants, chest-pharyngeal resonance, restrained cranial lift, and controlled clean glottal onset. Crisp consonants, light dental friction, measured forward placement; direct dry close-mic studio capture, zero reverb.
+Akusztikai Profil (V33 Voice Description):
+Native Hungarian. Mid-40s male, energetic and solidly built eccentric with sharp features, theatrical poise, and a fast mind cloaked in pompous pseudo-logic. Bright, resonant baritenor with dryly pedantic projection, slightly over-pressed initial consonants on formal turns, and clear, crisp diction. Wide dynamic range with spirited, unpredictable phrasing, shifting from affected self-assurance into booming dominance under pressure. Direct close-mic dry studio presence, zero reverb.
 
-----------------------------------------------------------------------
-Tervezési Indoklás (OpenAI gpt-5.4):
-----------------------------------------------------------------------
-Szwachta alapellentmondása, hogy a józan szakértő szerepét játssza, miközben beszéde egyre abszurdabb, ezért a maradandó hangkép nem érzelmi szélsőségekre, hanem kontrollált, középregiszterű, tisztán artikulált, száraz hivatalosságra épül. A jelenet íve ennek megfelelően udvarias bemutatkozásból különös társalgási ajánlaton át pszeudoszakmai okoskodásig halad, majd egyetlen csúcspontban robban ki a groteszk önleleplezés.
+Preview Szöveg (V33 Audio-Tagelt):
+[steady] Én Schwachta Szókratész vagyok, vagy Knapp, ahogy tetszik, és a nyugalmát teszem helyre. [ironical] Aki vödörrel és létrával hadonászik, az nem ment, csak ront a helyzeten. [alert] Minek köllött a létrát belekeverni, amikor maga nélküle is ilyen szépen gyártja a zűrzavart? [inhales] [commanding] MOST leteszi azt a vödröt, és szépen ott marad, ahol van! [amused] Csak nyugalom, kérem, mert az ostobák mindig előbb kapkodnak, észt meg csak utána keresnek.
 
-----------------------------------------------------------------------
-Személyre Szabott Dramaturgiai Ív:
-----------------------------------------------------------------------
-Áltekintélyes józanságba csomagolja az abszurdumot: udvarias önbemutatásból szakszerűnek tett rendmániába emelkedik, majd sértett szakmai pátoszban vallja be, hogy épp a túlzott „józansága” teszi groteszkké.
-
-----------------------------------------------------------------------
-Transzkripció (Audio Tagekkel és Instrukciókkal):
-----------------------------------------------------------------------
-[formal poised moderate] – Uram, nevem Szwachta Szókratész vagy Knapp, ahogy tetszik; rendelkezésére állok. <short pause> [curious clipped lightly] – Apropó felvillanyoz: itt éppen van két szék, nem ülnénk le? <breath> [authoritative dry measured] – Kötelességem megjegyezni, hogy a kötél minősége mindent eldönt a szakmában, és nincs visszataszítóbb az udvariatlan eljárásnál. <short pause> [desperate emphatic steady] – Úgy van, azt hiszik az ostobák, és sajnos igazuk van: VÉGZETESEN józan vagyok! <gasp>
-
-----------------------------------------------------------------------
-Generált Variációk:
-----------------------------------------------------------------------
-Variáció 1: Voice ID = voice_iojk0h2tzopf (V21_07_SZWACHTA_SZOKRATESZ_var1_voice_iojk0h2tzopf.wav)
-
+Tiszta Referencia:
+Én Schwachta Szókratész vagyok, vagy Knapp, ahogy tetszik, és a nyugalmát teszem helyre. Aki vödörrel és létrával hadonászik, az nem ment, csak ront a helyzeten. Minek köllött a létrát belekeverni, amikor maga nélküle is ilyen szépen gyártja a zűrzavart? MOST leteszi azt a vödröt, és szépen ott marad, ahol van! Csak nyugalom, kérem, mert az ostobák mindig előbb kapkodnak, észt meg csak utána keresnek.
+Kiválasztott variáció: V3_PREVIEW_VAR2
+ElevenLabs Voice ID: fmmseAQFkIbGpO2JWDuv
 
 ==================================================
    NARRATÍV LORE & KARAKTER-DINAMIKA (Rejtő Archívum)

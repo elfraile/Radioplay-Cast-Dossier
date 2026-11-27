@@ -1,35 +1,22 @@
 ==================================================
-   REJTŐ JENŐ - PISZKOS FRED, A KAPITÁNY
-   VÉGLEGES KARAKTER MESTERHANG (ElevenLabs v4 TTS)
-   24 kHz 16-bit Mono RIFF WAV
+   REJTŐ JENŐ 3 KÖNYV - V39 VOICE DESIGN PREVIEW
+   24 kHz 16-bit Mono RIFF WAV (eleven_ttv_v3)
 ==================================================
 
-Azonosító: V21_07_KEGYELMES_UR
+Azonosító: V39_10_KEGYELMES_UR
 Karakter neve: Kegyelmes úr
-Szerepkör / Funkció: Underworld Official
-Neme: Male
-Korcsoport: Senior Adult
-Státusz: APPROVED_MASTER (ElevenLabs v4 TTS Mesterhang)
-Kiválasztott variáció: Var 1
-ElevenLabs Voice ID: KO732V5MzkitJi5GiU2p
+Demográfia: male, late 50s to elderly
 
-ElevenLabs Voice Settings:
-- Modell: eleven_v4
-- Stability: 0.4
-- Similarity Boost: 0.85
-- Style: 0.25
-- Use Speaker Boost: True
-- Speed: 1.0
+Akusztikai Profil (V33 Voice Description):
+Native Hungarian. Male, late 50s to elderly, lean, high-browed elder statesman whose swift procedural mind classifies facts to enforce execution. Deep bass with dry resonant gravitas and a faintly gravelled sentence-final drop, keeping articulation crisp and fully intelligible. Wide dynamic range with forward-driven pacing, cutting from aloof urbane poise into biting, impatient command when control fractures. Direct close-mic dry studio presence, zero reverb.
 
-Akusztikai Profil (Voice Description Prompt):
-Native Hungarian. Male, senior adult, late 60s; polished, bureaucratic, strategically dominant, outwardly civilized yet quietly dangerous. Pleasant-deep mid-range voice with steady chest-led resonance and controlled throat support; stable fundamental pitch, low drift, restrained vibrato, light articulatory friction, crisp consonants, deliberate vowel shaping, slow precise pacing. Calm procedural authority first, then deliberate escalation into menacing decisiveness without raising tempo unnecessarily. Close-mic studio presence, intimate and detailed, zero reverberation, dry broadcast capture. Maintain formal administrative diction, poised gravity, and covert underworld command. Avoid caricature, exaggerated slurring, theatrical villain tropes, breathy fatigue, apathy, sluggishness, or flattened dynamics; never sound exhausted or unnatural.
+Preview Szöveg (V33 Audio-Tagelt):
+[explain] Én előbb ennek az embernek a kilétét és a körülményeket akarom tisztán hallani. [dignified] A szóbeszéd itt nem segít, maga röviden, sorrendben és fölösleges kitérők nélkül felel. [curious] Ki ez az ember, és részeg, vagy csupán abban bízik, hogy a zűrzavar majd eltakarja? [inhales] [impatient] Csendet kérek, MOST beszéljen már, az Istenért! [firm] Ha végre értjük egymást, vezesse be hozzám, aztán rakasson ki vele mindent a zsebéből.
 
-Elküldött Teljes Audio-Tagelt Szöveg (Vágatlan):
-[firm] – Ki ez az ember? [matter-of-fact] – Rakjon ki mindent a zsebéből; a tények érdekelnek, nem a zűrzavar. [narrating] Az óralánca megcsillan, ahogy kissé előrehajol. [inhales] [curious] – Mi van a kabátjában, és kinek dolgozik? [tense] – Hallgassanak, ennek nincs semmi értelme. Inkább arról beszéljünk, mi a tennivaló! [commanding] – MOST eldől, ki marad hasznos, és ki tűnik el.
-
-Tisztított Referencia (TTS / Kényszerített Illesztő):
-– Ki ez az ember? – Rakjon ki mindent a zsebéből; a tények érdekelnek, nem a zűrzavar. Az óralánca megcsillan, ahogy kissé előrehajol. – Mi van a kabátjában, és kinek dolgozik? – Hallgassanak, ennek nincs semmi értelme. Inkább arról beszéljünk, mi a tennivaló! – MOST eldől, ki marad hasznos, és ki tűnik el.
-
+Tiszta Referencia:
+Én előbb ennek az embernek a kilétét és a körülményeket akarom tisztán hallani. A szóbeszéd itt nem segít, maga röviden, sorrendben és fölösleges kitérők nélkül felel. Ki ez az ember, és részeg, vagy csupán abban bízik, hogy a zűrzavar majd eltakarja? Csendet kérek, MOST beszéljen már, az Istenért! Ha végre értjük egymást, vezesse be hozzám, aztán rakasson ki vele mindent a zsebéből.
+Kiválasztott variáció: V3_PREVIEW_VAR1
+ElevenLabs Voice ID: 7PjTnTqRx3q2YlIWjES3
 
 ==================================================
    NARRATÍV LORE & KARAKTER-DINAMIKA (Rejtő Archívum)

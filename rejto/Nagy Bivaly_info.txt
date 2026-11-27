@@ -1,35 +1,22 @@
 ==================================================
-   REJTŐ JENŐ - PISZKOS FRED, A KAPITÁNY
-   VÉGLEGES KARAKTER MESTERHANG (ElevenLabs v4 TTS)
-   24 kHz 16-bit Mono RIFF WAV
+   REJTŐ JENŐ 3 KÖNYV - V39 VOICE DESIGN PREVIEW
+   24 kHz 16-bit Mono RIFF WAV (V38 -> V39 Final)
 ==================================================
 
-Azonosító: V21_08_NAGY_BIVALY
+Azonosító: V39_09_NAGY_BIVALY
 Karakter neve: Nagy Bivaly
-Szerepkör / Funkció: Underworld Figure
-Neme: Male
-Korcsoport: Adult (35-50 years old)
-Státusz: APPROVED_MASTER (ElevenLabs v4 TTS Mesterhang)
-Kiválasztott variáció: Var 2
-ElevenLabs Voice ID: PmxJaBf1lpNVLSNYk5QF
+Demográfia: 
 
-ElevenLabs Voice Settings:
-- Modell: eleven_v4
-- Stability: 0.4
-- Similarity Boost: 0.85
-- Style: 0.25
-- Use Speaker Boost: True
-- Speed: 1.0
+Akusztikai Profil (V33 Voice Description):
+Native Hungarian. Adult male, 40s, a towering, burly giant with a simple-minded, earnest heart. Thick, booming bass voice with a dull, dopey chest resonance and slightly heavy-tongued diction—never rushed or overly polished, yet intelligible. Wide dynamic range with reactive inflections: shifts naturally from bewildered, heartfelt hesitation into a massive, protective roar when provoked. Direct close-mic dry studio presence, zero reverb.
 
-Akusztikai Profil (Voice Description Prompt):
-Native Hungarian. Male, 38–45. Behavioral posture: taciturn underworld enforcer, physically dominant, emotionally blunt, outwardly impassive and menacing, but capable of sudden protective loyalty. Voice architecture: low chest-led resonance with deep, heavy body; stable low fundamental, slow-to-medium pacing, firm breath support, dark throat presence, moderate articulatory friction, and hard, precise consonant edges without mumbling. Dynamics: restrained baseline control that can surge into forceful threat or rough devotion in an instant; keep intensity grounded, not theatrical. Record as intimate studio close-mic, dry presence, zero reverberation, high detail. Avoid caricature, exaggerated slurring, comic brutishness, vocal fatigue, apathy, sluggishness, or flattened dynamics; maintain natural authority and dangerous simplicity.
+Preview Szöveg (V38 Audio-Tagelt):
+[calm] Vöröskarom meg a Kegyelmes döntenek arról, hogy mi legyen, de ő mindenkinek parancsol. [anxious] Elpusztít, ha akar, és olyan szeme van, hogy nem lehet bírni... [curious] Hohó! Lefegyvereztek?! Ez eddig nem volt itt szokás! [inhales] [furious] El innen! Aki közeledik vagy a fiúhoz nyúl, annak VÉGE! [steady] Tudni akarom, hogy mit terveztek a kölyökkel.
 
-Elküldött Teljes Audio-Tagelt Szöveg (Vágatlan):
-[firm] – Mit akartok a kölyöktől? [narrating] A kopasz óriás előrelépett, és árnyéka ráborult az ajtóra. [tense] – Semmi közöd hozzá? De most már van. [inhales] – Két nap múlva csónakba ülsz velem, érted? [matter-of-fact] – Egy haja szála se görbüljön meg. [shouts] – Aki a fiúhoz nyúl, annak VÉGE!
-
-Tisztított Referencia (TTS / Kényszerített Illesztő):
-– Mit akartok a kölyöktől? A kopasz óriás előrelépett, és árnyéka ráborult az ajtóra. – Semmi közöd hozzá? De most már van. – Két nap múlva csónakba ülsz velem, érted? – Egy haja szála se görbüljön meg. – Aki a fiúhoz nyúl, annak VÉGE!
-
+Tiszta Referencia:
+Vöröskarom meg a Kegyelmes döntenek arról, hogy mi legyen, de ő mindenkinek parancsol. Elpusztít, ha akar, és olyan szeme van, hogy nem lehet bírni... Hohó! Lefegyvereztek?! Ez eddig nem volt itt szokás! El innen! Aki közeledik vagy a fiúhoz nyúl, annak VÉGE! Tudni akarom, hogy mit terveztek a kölyökkel.
+Kiválasztott variáció: V3_PREVIEW_VAR2
+ElevenLabs Voice ID: t1rWRJsyc1Yd3UnPcgKh
 
 ==================================================
    NARRATÍV LORE & KARAKTER-DINAMIKA (Rejtő Archívum)

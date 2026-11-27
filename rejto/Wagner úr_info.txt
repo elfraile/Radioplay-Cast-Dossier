@@ -1,39 +1,52 @@
-======================================================================
-   02. WAGNER ÚR - HANG PROFIL (V22_REJTO_PISZKOS_FRED_KOZBELEP_GOOGLE)
-======================================================================
+==================================================
+   REJTŐ JENŐ - 3 KÖNYV MESTERKÖNYVTÁR (V38)
+   VÉGLEGES KARAKTER MESTERHANG (ElevenLabs v4 TTS)
+   24 kHz 16-bit Mono RIFF WAV
+==================================================
 
-Karakter: 02. Wagner úr
-Regény: Piszkos Fred közbelép
-Nem: Férfi
-Kategória: Tier 1 Főszereplő
-Szerep: 
-Demográfia: Male, Senior (60+)
-Modell: gemini-3.8-flash-tts (Google Voice Design + Interactions API)
-Voice ID: voice_9jm2juqv7p9e
+Azonosító: V39_05_WAGNER_UR
+Karakter neve: Wagner úr
+Szerepkör / Funkció: Tier 1 Karakter
+Neme: male
+Korcsoport: older adult
+Státusz: APPROVED_MASTER (ElevenLabs v4 TTS, v38)
+Kiválasztott variáció: Var 2
+ElevenLabs Voice ID: tLFKZzO2Z7ZhtPr5QT1d
 
-Voice Description:
-Native Hungarian. Male, senior 60+; low register with dry neutral timbre, slightly back formant placement, chest-pharyngeal resonance, firm clean glottal onset. Clear but uneven consonants, light dental friction, pragmatic forward drive; direct dry close-mic studio capture, zero reverb.
+ElevenLabs Voice Settings:
+- Modell: eleven_v4_turbo
+- Stability: 0.4
+- Similarity Boost: 0.85
+- Style: 0.25
+- Use Speaker Boost: True
+- Speed: 1.0
 
-----------------------------------------------------------------------
-Tervezési Indoklás (OpenAI gpt-5.4):
-----------------------------------------------------------------------
-A figura lényege, hogy lecsúszott és kiszolgáltatott, mégis változatlan önfényezéssel, régi cimborás közvetlenséggel és tévesen fényűző műveltséggel szólal meg. Ezért a maradandó hangtest alacsony, száraz, direkt és pragmatikusan előretolt: nem lírai, hanem tapinthatóan testi és tolakodó. A fordulókban előbb a bizalmaskodó megszólítás, majd az asszociatív önmitológia, aztán a bizalmas rámenősség, végül a komikusan felhabzó követelés rajzolja ki ezt az ellentmondást.
+Akusztikai Profil (Voice Description Prompt):
+Native Hungarian. Older adult male, heavy-set, weather-beaten drifter whose erratically associative mind snaps from rambling thoughts into sudden certainty. Gravelly baritone with rough chesty weight that lightly smears final consonants half a beat late, yet keeps speech clear and intelligible. Wide dynamic range with unpredictable pacing, swinging from smug jovial warmth over buried gloom into barking self-justification when slighted. Direct close-mic dry studio presence, zero reverb.
 
-----------------------------------------------------------------------
-Személyre Szabott Dramaturgiai Ív:
-----------------------------------------------------------------------
-Wagner úr ellentmondása: nyomorúságos helyzetét természetes világfi-nagysággal adja elő. Az ív a bizalmaskodó kocsmai odadörgölőzéstől a csapongó önmitológián át a sértett bizalmas követelőzésig fut, majd egy harsány, komikusan túlméretezett üzleti csúcspontban robban ki.
+Elküldött Teljes Audio-Tagelt Szöveg (Vágatlan):
+[explain] Becsületszavam dacára mondom, ott az én öreg hajóm. [tense] Ha ez tévedés, akkor itt vágatom el a nyakamat. [proud] Az ott a Corporation gőzöse. [curious] Hát egy vezérigazgató csak megismeri a hajóját? [assertive] Megismerem, mert biceg az egyik gőzcsavarja, és kettő nincs neki. [annoyed] Nagy kunszt. [wry] Hát nézze meg, most a hold is rásüt. [inhales] [shouts] MOST az én hajóm, Halló, my old Piszkos Fred!
 
-----------------------------------------------------------------------
-Transzkripció (Audio Tagekkel és Instrukciókkal):
-----------------------------------------------------------------------
-[boozy familiar tease] – Na, mi újság, öreg matróz, hát nem ismer meg? <breath> [rambling grandiose lament] – Oda nézzen: az ott majdnem az én hajóm volt, csak a múzsák elpártoltak tőlem! <short pause> – Egy költeményért bárhol adnak egy tál levest, de maguk érzéketlenek a művészetre. <sigh> [nosy confidential press] – Tehát nincs köze a nagy zeneszerzőhöz? <short pause> – Négyszemközt akarok önnel beszélni. <breath> [blustering needy burst] – POMPÁS üzlet lesz, ha nem keverik bele megint azt a létrát! <gasp> – Két dollárt kérek kölcsön a megélhetéshez! <chuckle>
+Tisztított Referencia (TTS / Kényszerített Illesztő):
+Becsületszavam dacára mondom, ott az én öreg hajóm. Ha ez tévedés, akkor itt vágatom el a nyakamat. Az ott a Corporation gőzöse. Hát egy vezérigazgató csak megismeri a hajóját? Megismerem, mert biceg az egyik gőzcsavarja, és kettő nincs neki. Nagy kunszt. Hát nézze meg, most a hold is rásüt. MOST az én hajóm, Halló, my old Piszkos Fred!
 
-----------------------------------------------------------------------
-Generált Variációk:
-----------------------------------------------------------------------
-Variáció 1: Voice ID = voice_9jm2juqv7p9e (V21_02_WAGNER_UR_var1_voice_9jm2juqv7p9e.wav)
 
+==================================================
+   NARRATÍV LORE & KARAKTER-DINAMIKA (Rejtő Archívum)
+==================================================
+
+Ki ő valójában (Narratív profil):
+A nemzetközi bohémvilág és az akut alkoholizmus két lábon járó emlékműve, aki a Wagner Corporation vezérigazgatójaként tekint önmagára, dacára annak, hogy a cég vagyona egy kalapra rögzített gyertyacsonkban és Arnold nevű házi verebében merül ki. Piszkos Fred régi, kipróbált üzlettársa a legsötétebb kalózakciókban; az ünnepélyes marhaságok és a virágokkal kitömött zsebek mögött egy meglepően szívós, sokat próbált kikötői túlélőművész kacsintgat a börtönrácsok mögül.
+
+Fő ellentmondás (Komikus / Pszichológiai mag):
+Meglehetősen leharcolt, alkoholgőzös figura, akinek a ruházata már a textilipar előtti korszakot idézi, mégis olyan mély és operatív ismeretekkel bír a kikötői üzelmekről, hogy az bármely államrendőrség dicsőségére válna. Züllöttsége csupán zseniális álca, amellyel a puszta túlélés tudományát gyakorolja.
+
+Főbb cselekedetek a regényben:
+  • Gustav Bahr nyakába borult a kikötőben, régi fegyházi és toloncházi ismeretségekre hivatkozva bizalmába férkőzött, majd nagy mellénnyel elvállalta, hogy titokban feljuttatja Mr. Theóhoz a hajóra.
+  • A tudóst egy ládában csempésztette fel, csakhogy Bahr végül rossz hajóra került, és a „mutatvány” majdnem végzetesre sikerült – ez Wagner úr szervezőkészségének iskolapéldája, ahol a lelkesedés rendszerint gyorsabb, mint az ész.
+  • Fennkölt-komikus előadásban elmesélte a Brigitta históriáját: Piszkos Freddel együtt nem elégették a pestises hajót, hanem kijátszották a hatóságokat, a hajót megmentették, a fertőzött holtakat a tengerbe dobták, és ebből a kétes dicsőségből megszületett a „Wagner Corporation”.
+  • A hajó körül úgy viselkedett, mint tulajdonos, szakértő és díszbolond egyszerre: dicsekedett a saját gőzösével, a hosszú hajónevekkel, a hajók korával és állapotával, miközben mindenki számára nyilvánvaló volt, hogy a valóságot kissé pálinkában oldva érzékeli.
+  • Mr. Theo közelében is ott lebzselt rendíthetetlen jámborsággal, Arnold verebet nevelgette, morzsával idomította, és a legsúlyosabb fenyegetések közepette is megőrizte azt a derűs, harsány, abszurd magabiztosságot, amely csak a nagyon részeg és nagyon gyakorlott kikötői túlélők sajátja.
 
 ==================================================
    NARRATÍV LORE & KARAKTER-DINAMIKA (Rejtő Archívum)
